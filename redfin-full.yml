@@ -1,0 +1,2071 @@
+- generic [ref=f317e2]:
+  - generic [ref=f317e5]:
+    - banner [ref=f317e6]:
+      - generic [ref=f317e7]:
+        - button "Redfin Homepage Link" [ref=f317e9] [cursor=pointer]
+        - generic [ref=f317e19]:
+          - searchbox "Search for properties" [ref=f317e21]
+          - button "submit search" [ref=f317e22] [cursor=pointer]
+      - generic [ref=f317e26]:
+        - button "Join / Sign in" [ref=f317e28] [cursor=pointer]
+        - button "Redfin Navigation Menu" [ref=f317e30] [cursor=pointer]
+    - generic:
+      - generic [ref=f317e36]:
+        - link [ref=f317e37] [cursor=pointer]:
+          - /url: /
+        - button [ref=f317e43] [cursor=pointer]
+      - generic [ref=f317e48]:
+        - button [ref=f317e50] [cursor=pointer]: Join / Sign in
+        - separator [ref=f317e51]
+        - searchbox [ref=f317e60]
+        - list [ref=f317e61]:
+          - listitem [ref=f317e62]:
+            - button [ref=f317e63] [cursor=pointer]:
+              - generic [ref=f317e64]: Buy
+          - listitem [ref=f317e68]:
+            - button [ref=f317e69] [cursor=pointer]:
+              - generic [ref=f317e70]: Rent
+          - listitem [ref=f317e74]:
+            - button [ref=f317e75] [cursor=pointer]:
+              - generic [ref=f317e76]: Sell
+          - listitem [ref=f317e80]:
+            - button [ref=f317e81] [cursor=pointer]:
+              - generic [ref=f317e82]: Mortgage
+          - listitem [ref=f317e86]:
+            - button [ref=f317e87] [cursor=pointer]:
+              - generic [ref=f317e88]: Real estate agents
+        - link [ref=f317e93] [cursor=pointer]:
+          - /url: https://redfin.onelink.me/iy7h?browserId=e0F2NosHShSwaP-mB91Wjw
+          - generic [ref=f317e104]:
+            - generic [ref=f317e105]: Explore homes easier in the app
+            - generic [ref=f317e106]: (1.3M+)
+  - generic [ref=f317e129]:
+    - tablist [ref=f317e131]:
+      - tab [ref=f317e132] [cursor=pointer]:
+        - link "Feed" [ref=f317e134]:
+          - /url: /feed
+      - tab "Overview" [ref=f317e139] [cursor=pointer]
+      - tab "Sale & tax history" [ref=f317e141] [cursor=pointer]
+      - tab "Property details" [ref=f317e143] [cursor=pointer]
+      - tab "Neighborhood" [ref=f317e145] [cursor=pointer]
+      - tab "Climate" [ref=f317e147] [cursor=pointer]
+    - generic [ref=f317e151]:
+      - button "Favorite this home" [ref=f317e154] [cursor=pointer]: Favorite
+      - button "Edit Facts" [ref=f317e161] [cursor=pointer]
+      - button "Share" [ref=f317e168] [cursor=pointer]
+  - generic [ref=f317e173]:
+    - button "OFF MARKET 1216 Cascade Rd SW Street View Redesign" [ref=f317e177]:
+      - generic [ref=f317e180]:
+        - generic [ref=f317e181]: OFF MARKET
+        - img "1216 Cascade Rd SW" [ref=f317e186] [cursor=pointer]
+      - generic [ref=f317e187]:
+        - button "Street View" [ref=f317e189] [cursor=pointer]
+        - button "Redesign" [ref=f317e195] [cursor=pointer]
+    - generic [ref=f317e200]:
+      - generic [ref=f317e201]:
+        - generic [ref=f317e206]:
+          - generic [ref=f317e207]:
+            - generic [ref=f317e208]: Off market - Sold Feb 2009 for $65K
+            - generic [ref=f317e214]:
+              - generic [ref=f317e215]:
+                - generic [ref=f317e216]:
+                  - generic [ref=f317e217]: —
+                  - generic [ref=f317e219]:
+                    - generic [ref=f317e220]:
+                      - generic [ref=f317e221]: Est. refi payment
+                      - generic [ref=f317e222]:
+                        - generic [ref=f317e223]: $640
+                        - text: /mo
+                      - link [ref=f317e224] [cursor=pointer]
+                    - button "See my rate ❯" [ref=f317e229] [cursor=pointer]
+                - generic [ref=f317e230]:
+                  - generic [ref=f317e231]:
+                    - generic [ref=f317e232]: —
+                    - generic [ref=f317e233]: bd
+                  - generic [ref=f317e234]: •
+                  - generic [ref=f317e235]: — ba
+                  - generic [ref=f317e237]: •
+                  - generic [ref=f317e238]:
+                    - generic [ref=f317e239]: —
+                    - generic [ref=f317e240]: sq ft
+              - heading "1216 Cascade Rd SW, Atlanta, GA 30311" [level=1] [ref=f317e243]
+          - button [ref=f317e244] [cursor=pointer]:
+            - img "map-entry" [ref=f317e245]
+        - generic [ref=f317e253]:
+          - button "Claim home Claim home to manage this property" [ref=f317e255] [cursor=pointer]:
+            - generic [ref=f317e256]:
+              - text: Claim home
+              - generic [ref=f317e257]: Claim home to manage this property
+          - generic [ref=f317e259]:
+            - button "View dashboard" [ref=f317e260] [cursor=pointer]
+            - button "Edit facts" [ref=f317e266] [cursor=pointer]
+        - generic [ref=f317e274]:
+          - heading "About this home" [level=2] [ref=f317e275]
+          - generic [ref=f317e277]:
+            - paragraph [ref=f317e283]: BANK OWNED BRICK DUPLEX, HARDWOOD FLOORS, NEEDS SOME REPAIRS...SOLD AS IS..NO DISCLOSURE ..NO TERMITE...MUST USE SELLERS' ATTORNEY...HURRY !!!!!!!!
+            - generic [ref=f317e288]:
+              - generic [ref=f317e295]:
+                - generic [ref=f317e296]: Multi-family
+                - generic [ref=f317e297]: Property Type
+              - generic [ref=f317e303]:
+                - generic [ref=f317e304]: "1919"
+                - generic [ref=f317e305]: Year Built
+              - generic [ref=f317e311]:
+                - generic [ref=f317e312]: 0.5 acres
+                - generic [ref=f317e313]: Lot Size
+            - generic [ref=f317e316]:
+              - generic [ref=f317e320]:
+                - generic [ref=f317e321]: Listed by RONALD DICKERSON
+                - generic [ref=f317e322]: • Brookhaven Realty, Inc.
+              - generic [ref=f317e327]:
+                - generic [ref=f317e328]: Bought with SHAWNE RICKS
+                - generic [ref=f317e329]: • SIMPLYSOLD RE OF WEST COBB
+              - generic [ref=f317e333]:
+                - text: "Source:"
+                - generic [ref=f317e334]: FMLS
+                - generic [ref=f317e335]: "#3840698"
+                - button [ref=f317e336]:
+                  - img "Listing provided courtesy of First Multiple Listing Service (FMLS)" [ref=f317e337]
+        - generic [ref=f317e340]:
+          - heading "Redfin Estimate" [level=2] [ref=f317e341]
+          - generic [ref=f317e342]: Unfortunately, we don't have enough data to generate an accurate Estimate at this time.
+        - generic [ref=f317e347]:
+          - heading "Market trends in Cascade Avenue, GA" [level=2] [ref=f317e348]
+          - generic [ref=f317e349]:
+            - generic [ref=f317e350]:
+              - paragraph [ref=f317e351]: Last updated November 2026
+              - generic [ref=f317e352]:
+                - generic [ref=f317e354]:
+                  - generic [ref=f317e355]:
+                    - paragraph [ref=f317e356]: Buyer's Market
+                    - paragraph [ref=f317e364]: Seller's Market
+                  - paragraph [ref=f317e365]:
+                    - link "Balanced market" [ref=f317e366] [cursor=pointer]
+                - generic [ref=f317e367]:
+                  - generic [ref=f317e368]:
+                    - generic [ref=f317e369]: Sale-to-list price
+                    - generic [ref=f317e370]:
+                      - generic [ref=f317e371]: 100.2%
+                      - paragraph [ref=f317e372]:
+                        - generic [ref=f317e376]: +1.7%
+                        - generic [ref=f317e377]: MoM
+                  - generic [ref=f317e378]:
+                    - generic [ref=f317e379]: Median sale price
+                    - generic [ref=f317e380]:
+                      - generic [ref=f317e381]: $255K
+                      - paragraph [ref=f317e382]:
+                        - generic [ref=f317e386]: $134
+                        - generic [ref=f317e387]: MoM
+                  - generic [ref=f317e388]:
+                    - generic [ref=f317e389]: Avg. days on market
+                    - generic [ref=f317e390]:
+                      - generic [ref=f317e391]: 93d
+                      - paragraph [ref=f317e392]:
+                        - generic [ref=f317e396]: 43 days
+                        - generic [ref=f317e397]: MoM
+                  - generic [ref=f317e398]:
+                    - generic [ref=f317e399]: Recently sold homes
+                    - generic [ref=f317e400]:
+                      - generic [ref=f317e401]: "7"
+                      - paragraph [ref=f317e402]:
+                        - generic [ref=f317e406]: "2"
+                        - generic [ref=f317e407]: MoM
+            - generic [ref=f317e409]:
+              - text: New listings for sale
+              - group "carousel" [ref=f317e410]:
+                - generic [ref=f317e411]:
+                  - list [ref=f317e412]:
+                    - listitem [aria-hidden] [ref=f317e413]:
+                      - button [ref=f317e414] [cursor=pointer]:
+                        - generic [ref=f317e415]: NEW 17 HRS AGO
+                        - group [ref=f317e420]:
+                          - generic [ref=f317e421]:
+                            - list [ref=f317e422]:
+                              - listitem [aria-hidden] [ref=f317e423]:
+                                - link [aria-hidden] [ref=f317e425]:
+                                  - /url: /GA/Atlanta/3155-Delmar-Ln-NW-30311/home/24688035
+                              - listitem [aria-hidden] [ref=f317e426]:
+                                - link [aria-hidden] [ref=f317e428]:
+                                  - /url: /GA/Atlanta/3155-Delmar-Ln-NW-30311/home/24688035
+                              - listitem [aria-hidden] [ref=f317e429]
+                              - listitem [aria-hidden] [ref=f317e430]
+                              - listitem [aria-hidden] [ref=f317e431]
+                              - listitem [aria-hidden] [ref=f317e432]
+                              - listitem [aria-hidden] [ref=f317e433]
+                              - listitem [aria-hidden] [ref=f317e434]
+                              - listitem [aria-hidden] [ref=f317e435]
+                              - listitem [aria-hidden] [ref=f317e436]
+                              - listitem [aria-hidden] [ref=f317e437]
+                              - listitem [aria-hidden] [ref=f317e438]
+                              - listitem [aria-hidden] [ref=f317e439]
+                              - listitem [aria-hidden] [ref=f317e440]
+                              - listitem [aria-hidden] [ref=f317e441]
+                              - listitem [aria-hidden] [ref=f317e442]
+                              - listitem [aria-hidden] [ref=f317e443]
+                              - listitem [aria-hidden] [ref=f317e444]
+                              - listitem [aria-hidden] [ref=f317e445]
+                              - listitem [aria-hidden] [ref=f317e446]
+                              - listitem [aria-hidden] [ref=f317e447]
+                              - listitem [aria-hidden] [ref=f317e448]
+                              - listitem [aria-hidden] [ref=f317e449]
+                              - listitem [aria-hidden] [ref=f317e450]
+                              - listitem [aria-hidden] [ref=f317e451]
+                              - listitem [aria-hidden] [ref=f317e452]
+                              - listitem [aria-hidden] [ref=f317e453]
+                              - listitem [aria-hidden] [ref=f317e454]
+                              - listitem [aria-hidden] [ref=f317e455]
+                              - listitem [aria-hidden] [ref=f317e456]
+                              - listitem [aria-hidden] [ref=f317e457]
+                              - listitem [aria-hidden] [ref=f317e458]
+                              - listitem [aria-hidden] [ref=f317e459]
+                              - listitem [aria-hidden] [ref=f317e460]
+                              - listitem [aria-hidden] [ref=f317e461]:
+                                - link [aria-hidden] [ref=f317e463]:
+                                  - /url: /GA/Atlanta/3155-Delmar-Ln-NW-30311/home/24688035
+                            - button [ref=f317e464]
+                            - button [ref=f317e468]
+                        - generic [ref=f317e472]:
+                          - generic [ref=f317e473]: $269,500
+                          - generic [ref=f317e475]:
+                            - generic [ref=f317e476]: 4 beds
+                            - generic [ref=f317e477]: 3 baths
+                            - generic [ref=f317e478]:
+                              - generic [ref=f317e479]: 1,600
+                              - text: sq ft
+                          - link [ref=f317e480]:
+                            - /url: /GA/Atlanta/3155-Delmar-Ln-NW-30311/home/24688035
+                            - text: 3155 Delmar Ln NW, Atlanta, GA 30311
+                    - listitem [aria-hidden] [ref=f317e481]:
+                      - button [ref=f317e482] [cursor=pointer]:
+                        - generic [ref=f317e483]: NEW 19 HRS AGO
+                        - group [ref=f317e488]:
+                          - generic [ref=f317e489]:
+                            - list [ref=f317e490]:
+                              - listitem [aria-hidden] [ref=f317e491]:
+                                - link [aria-hidden] [ref=f317e493]:
+                                  - /url: /GA/Atlanta/178-Stratford-Dr-NW-30311/home/24650941
+                              - listitem [aria-hidden] [ref=f317e494]:
+                                - link [aria-hidden] [ref=f317e496]:
+                                  - /url: /GA/Atlanta/178-Stratford-Dr-NW-30311/home/24650941
+                              - listitem [aria-hidden] [ref=f317e497]
+                              - listitem [aria-hidden] [ref=f317e498]
+                              - listitem [aria-hidden] [ref=f317e499]
+                              - listitem [aria-hidden] [ref=f317e500]
+                              - listitem [aria-hidden] [ref=f317e501]
+                              - listitem [aria-hidden] [ref=f317e502]
+                              - listitem [aria-hidden] [ref=f317e503]
+                              - listitem [aria-hidden] [ref=f317e504]
+                              - listitem [aria-hidden] [ref=f317e505]
+                              - listitem [aria-hidden] [ref=f317e506]
+                              - listitem [aria-hidden] [ref=f317e507]
+                              - listitem [aria-hidden] [ref=f317e508]
+                              - listitem [aria-hidden] [ref=f317e509]
+                              - listitem [aria-hidden] [ref=f317e510]
+                              - listitem [aria-hidden] [ref=f317e511]
+                              - listitem [aria-hidden] [ref=f317e512]
+                              - listitem [aria-hidden] [ref=f317e513]
+                              - listitem [aria-hidden] [ref=f317e514]
+                              - listitem [aria-hidden] [ref=f317e515]
+                              - listitem [aria-hidden] [ref=f317e516]
+                              - listitem [aria-hidden] [ref=f317e517]
+                              - listitem [aria-hidden] [ref=f317e518]
+                              - listitem [aria-hidden] [ref=f317e519]
+                              - listitem [aria-hidden] [ref=f317e520]
+                              - listitem [aria-hidden] [ref=f317e521]
+                              - listitem [aria-hidden] [ref=f317e522]
+                              - listitem [aria-hidden] [ref=f317e523]
+                              - listitem [aria-hidden] [ref=f317e524]
+                              - listitem [aria-hidden] [ref=f317e525]
+                              - listitem [aria-hidden] [ref=f317e526]
+                              - listitem [aria-hidden] [ref=f317e527]
+                              - listitem [aria-hidden] [ref=f317e528]
+                              - listitem [aria-hidden] [ref=f317e529]
+                              - listitem [aria-hidden] [ref=f317e530]
+                              - listitem [aria-hidden] [ref=f317e531]:
+                                - link [aria-hidden] [ref=f317e533]:
+                                  - /url: /GA/Atlanta/178-Stratford-Dr-NW-30311/home/24650941
+                            - button [ref=f317e534]
+                            - button [ref=f317e538]
+                        - generic [ref=f317e542]:
+                          - generic [ref=f317e543]: $349,990
+                          - generic [ref=f317e545]:
+                            - generic [ref=f317e546]: 4 beds
+                            - generic [ref=f317e547]: 3 baths
+                            - generic [ref=f317e548]:
+                              - generic [ref=f317e549]: 2,504
+                              - text: sq ft
+                          - link [ref=f317e550]:
+                            - /url: /GA/Atlanta/178-Stratford-Dr-NW-30311/home/24650941
+                            - text: 178 Stratford Dr NW, Atlanta, GA 30311
+                    - listitem [aria-hidden] [ref=f317e551]:
+                      - button [ref=f317e552] [cursor=pointer]:
+                        - generic [ref=f317e553]: NEW 30 HRS AGO
+                        - group [ref=f317e558]:
+                          - generic [ref=f317e559]:
+                            - list [ref=f317e560]:
+                              - listitem [aria-hidden] [ref=f317e561]:
+                                - link [aria-hidden] [ref=f317e563]:
+                                  - /url: /GA/Atlanta/2287-Meadowlane-Dr-SW-30311/home/24651607
+                              - listitem [aria-hidden] [ref=f317e564]:
+                                - link [aria-hidden] [ref=f317e566]:
+                                  - /url: /GA/Atlanta/2287-Meadowlane-Dr-SW-30311/home/24651607
+                              - listitem [aria-hidden] [ref=f317e567]
+                              - listitem [aria-hidden] [ref=f317e568]
+                              - listitem [aria-hidden] [ref=f317e569]
+                              - listitem [aria-hidden] [ref=f317e570]
+                              - listitem [aria-hidden] [ref=f317e571]
+                              - listitem [aria-hidden] [ref=f317e572]
+                              - listitem [aria-hidden] [ref=f317e573]
+                              - listitem [aria-hidden] [ref=f317e574]
+                              - listitem [aria-hidden] [ref=f317e575]
+                              - listitem [aria-hidden] [ref=f317e576]
+                              - listitem [aria-hidden] [ref=f317e577]
+                              - listitem [aria-hidden] [ref=f317e578]
+                              - listitem [aria-hidden] [ref=f317e579]
+                              - listitem [aria-hidden] [ref=f317e580]
+                              - listitem [aria-hidden] [ref=f317e581]
+                              - listitem [aria-hidden] [ref=f317e582]
+                              - listitem [aria-hidden] [ref=f317e583]
+                              - listitem [aria-hidden] [ref=f317e584]
+                              - listitem [aria-hidden] [ref=f317e585]
+                              - listitem [aria-hidden] [ref=f317e586]
+                              - listitem [aria-hidden] [ref=f317e587]
+                              - listitem [aria-hidden] [ref=f317e588]
+                              - listitem [aria-hidden] [ref=f317e589]
+                              - listitem [aria-hidden] [ref=f317e590]
+                              - listitem [aria-hidden] [ref=f317e591]
+                              - listitem [aria-hidden] [ref=f317e592]
+                              - listitem [aria-hidden] [ref=f317e593]
+                              - listitem [aria-hidden] [ref=f317e594]
+                              - listitem [aria-hidden] [ref=f317e595]
+                              - listitem [aria-hidden] [ref=f317e596]:
+                                - link [aria-hidden] [ref=f317e598]:
+                                  - /url: /GA/Atlanta/2287-Meadowlane-Dr-SW-30311/home/24651607
+                            - button [ref=f317e599]
+                            - button [ref=f317e603]
+                        - generic [ref=f317e607]:
+                          - generic [ref=f317e608]: $181,900
+                          - generic [ref=f317e610]:
+                            - generic [ref=f317e611]: 4 beds
+                            - generic [ref=f317e612]: 2 baths
+                            - generic [ref=f317e613]:
+                              - generic [ref=f317e614]: 1,102
+                              - text: sq ft
+                          - link [ref=f317e615]:
+                            - /url: /GA/Atlanta/2287-Meadowlane-Dr-SW-30311/home/24651607
+                            - text: 2287 Meadowlane Dr SW, Atlanta, GA 30311
+                    - listitem [aria-hidden] [ref=f317e616]:
+                      - button [ref=f317e617] [cursor=pointer]:
+                        - group [ref=f317e619]:
+                          - generic [ref=f317e620]:
+                            - list [ref=f317e621]:
+                              - listitem [aria-hidden] [ref=f317e622]:
+                                - link [aria-hidden] [ref=f317e624]:
+                                  - /url: /GA/Atlanta/1660-Stanton-Rd-SW-30311/unit-5C/home/110127990
+                              - listitem [aria-hidden] [ref=f317e625]:
+                                - link [aria-hidden] [ref=f317e627]:
+                                  - /url: /GA/Atlanta/1660-Stanton-Rd-SW-30311/unit-5C/home/110127990
+                              - listitem [aria-hidden] [ref=f317e628]
+                              - listitem [aria-hidden] [ref=f317e629]:
+                                - link [aria-hidden] [ref=f317e631]:
+                                  - /url: /GA/Atlanta/1660-Stanton-Rd-SW-30311/unit-5C/home/110127990
+                            - button [ref=f317e632]
+                            - button [ref=f317e636]
+                        - generic [ref=f317e640]:
+                          - generic [ref=f317e641]: $300,000
+                          - generic [ref=f317e643]:
+                            - generic [ref=f317e644]: 3 beds
+                            - generic [ref=f317e645]: 2.5 baths
+                            - generic [ref=f317e646]:
+                              - generic [ref=f317e647]: 1,280
+                              - text: sq ft
+                          - link [ref=f317e648]:
+                            - /url: /GA/Atlanta/1660-Stanton-Rd-SW-30311/unit-5C/home/110127990
+                            - text: 1660 SW Stanton Rd Unit 5C, Atlanta, GA 30311
+                    - listitem [aria-hidden] [ref=f317e649]:
+                      - button [ref=f317e650] [cursor=pointer]:
+                        - group [ref=f317e652]:
+                          - generic [ref=f317e653]:
+                            - list [ref=f317e654]:
+                              - listitem [aria-hidden] [ref=f317e655]:
+                                - link [aria-hidden] [ref=f317e657]:
+                                  - /url: /GA/Atlanta/1978-Dodson-Dr-SW-30311/home/24720682
+                              - listitem [aria-hidden] [ref=f317e658]:
+                                - link [aria-hidden] [ref=f317e660]:
+                                  - /url: /GA/Atlanta/1978-Dodson-Dr-SW-30311/home/24720682
+                              - listitem [aria-hidden] [ref=f317e661]
+                              - listitem [aria-hidden] [ref=f317e662]
+                              - listitem [aria-hidden] [ref=f317e663]
+                              - listitem [aria-hidden] [ref=f317e664]
+                              - listitem [aria-hidden] [ref=f317e665]
+                              - listitem [aria-hidden] [ref=f317e666]
+                              - listitem [aria-hidden] [ref=f317e667]
+                              - listitem [aria-hidden] [ref=f317e668]
+                              - listitem [aria-hidden] [ref=f317e669]
+                              - listitem [aria-hidden] [ref=f317e670]
+                              - listitem [aria-hidden] [ref=f317e671]
+                              - listitem [aria-hidden] [ref=f317e672]
+                              - listitem [aria-hidden] [ref=f317e673]
+                              - listitem [aria-hidden] [ref=f317e674]:
+                                - link [aria-hidden] [ref=f317e676]:
+                                  - /url: /GA/Atlanta/1978-Dodson-Dr-SW-30311/home/24720682
+                            - button [ref=f317e677]
+                            - button [ref=f317e681]
+                        - generic [ref=f317e685]:
+                          - generic [ref=f317e686]: $109,900
+                          - generic [ref=f317e688]:
+                            - generic [ref=f317e689]: 2 beds
+                            - generic [ref=f317e690]: 1 bath
+                            - generic [ref=f317e691]:
+                              - generic [ref=f317e692]: 1,144
+                              - text: sq ft
+                          - link [ref=f317e693]:
+                            - /url: /GA/Atlanta/1978-Dodson-Dr-SW-30311/home/24720682
+                            - text: 1978 Dodson Dr SW, Atlanta, GA 30311
+                    - listitem [aria-hidden] [ref=f317e694]:
+                      - button [ref=f317e695] [cursor=pointer]:
+                        - group [ref=f317e697]:
+                          - generic [ref=f317e698]:
+                            - list [ref=f317e699]:
+                              - listitem [aria-hidden] [ref=f317e700]:
+                                - link [aria-hidden] [ref=f317e702]:
+                                  - /url: /GA/Atlanta/3209-W-Manor-Cir-SW-30311/home/24721252
+                              - listitem [aria-hidden] [ref=f317e703]:
+                                - link [aria-hidden] [ref=f317e705]:
+                                  - /url: /GA/Atlanta/3209-W-Manor-Cir-SW-30311/home/24721252
+                              - listitem [aria-hidden] [ref=f317e706]
+                              - listitem [aria-hidden] [ref=f317e707]
+                              - listitem [aria-hidden] [ref=f317e708]
+                              - listitem [aria-hidden] [ref=f317e709]
+                              - listitem [aria-hidden] [ref=f317e710]
+                              - listitem [aria-hidden] [ref=f317e711]
+                              - listitem [aria-hidden] [ref=f317e712]
+                              - listitem [aria-hidden] [ref=f317e713]
+                              - listitem [aria-hidden] [ref=f317e714]
+                              - listitem [aria-hidden] [ref=f317e715]
+                              - listitem [aria-hidden] [ref=f317e716]
+                              - listitem [aria-hidden] [ref=f317e717]
+                              - listitem [aria-hidden] [ref=f317e718]
+                              - listitem [aria-hidden] [ref=f317e719]
+                              - listitem [aria-hidden] [ref=f317e720]
+                              - listitem [aria-hidden] [ref=f317e721]
+                              - listitem [aria-hidden] [ref=f317e722]
+                              - listitem [aria-hidden] [ref=f317e723]
+                              - listitem [aria-hidden] [ref=f317e724]
+                              - listitem [aria-hidden] [ref=f317e725]
+                              - listitem [aria-hidden] [ref=f317e726]
+                              - listitem [aria-hidden] [ref=f317e727]
+                              - listitem [aria-hidden] [ref=f317e728]
+                              - listitem [aria-hidden] [ref=f317e729]
+                              - listitem [aria-hidden] [ref=f317e730]
+                              - listitem [aria-hidden] [ref=f317e731]
+                              - listitem [aria-hidden] [ref=f317e732]
+                              - listitem [aria-hidden] [ref=f317e733]
+                              - listitem [aria-hidden] [ref=f317e734]
+                              - listitem [aria-hidden] [ref=f317e735]
+                              - listitem [aria-hidden] [ref=f317e736]
+                              - listitem [aria-hidden] [ref=f317e737]
+                              - listitem [aria-hidden] [ref=f317e738]
+                              - listitem [aria-hidden] [ref=f317e739]
+                              - listitem [aria-hidden] [ref=f317e740]:
+                                - link [aria-hidden] [ref=f317e742]:
+                                  - /url: /GA/Atlanta/3209-W-Manor-Cir-SW-30311/home/24721252
+                            - button [ref=f317e743]
+                            - button [ref=f317e747]
+                        - generic [ref=f317e751]:
+                          - generic [ref=f317e752]: $349,900
+                          - generic [ref=f317e754]:
+                            - generic [ref=f317e755]: 3 beds
+                            - generic [ref=f317e756]: 2 baths
+                            - generic [ref=f317e757]:
+                              - generic [ref=f317e758]: 1,389
+                              - text: sq ft
+                          - link [ref=f317e759]:
+                            - /url: /GA/Atlanta/3209-W-Manor-Cir-SW-30311/home/24721252
+                            - text: 3209 W Manor Cir SW, Atlanta, GA 30311
+                    - listitem [aria-hidden] [ref=f317e760]:
+                      - button [ref=f317e761] [cursor=pointer]:
+                        - generic [ref=f317e762]: 3D WALKTHROUGH
+                        - group [ref=f317e767]:
+                          - generic [ref=f317e768]:
+                            - list [ref=f317e769]:
+                              - listitem [aria-hidden] [ref=f317e770]:
+                                - link [aria-hidden] [ref=f317e772]:
+                                  - /url: /GA/Atlanta/1599-Boulevard-Lorraine-SW-30311/home/24642697
+                              - listitem [aria-hidden] [ref=f317e773]:
+                                - link [aria-hidden] [ref=f317e775]:
+                                  - /url: /GA/Atlanta/1599-Boulevard-Lorraine-SW-30311/home/24642697
+                              - listitem [aria-hidden] [ref=f317e776]
+                              - listitem [aria-hidden] [ref=f317e777]
+                              - listitem [aria-hidden] [ref=f317e778]
+                              - listitem [aria-hidden] [ref=f317e779]
+                              - listitem [aria-hidden] [ref=f317e780]
+                              - listitem [aria-hidden] [ref=f317e781]
+                              - listitem [aria-hidden] [ref=f317e782]
+                              - listitem [aria-hidden] [ref=f317e783]
+                              - listitem [aria-hidden] [ref=f317e784]
+                              - listitem [aria-hidden] [ref=f317e785]
+                              - listitem [aria-hidden] [ref=f317e786]
+                              - listitem [aria-hidden] [ref=f317e787]
+                              - listitem [aria-hidden] [ref=f317e788]
+                              - listitem [aria-hidden] [ref=f317e789]
+                              - listitem [aria-hidden] [ref=f317e790]
+                              - listitem [aria-hidden] [ref=f317e791]
+                              - listitem [aria-hidden] [ref=f317e792]
+                              - listitem [aria-hidden] [ref=f317e793]
+                              - listitem [aria-hidden] [ref=f317e794]
+                              - listitem [aria-hidden] [ref=f317e795]
+                              - listitem [aria-hidden] [ref=f317e796]
+                              - listitem [aria-hidden] [ref=f317e797]
+                              - listitem [aria-hidden] [ref=f317e798]
+                              - listitem [aria-hidden] [ref=f317e799]
+                              - listitem [aria-hidden] [ref=f317e800]
+                              - listitem [aria-hidden] [ref=f317e801]
+                              - listitem [aria-hidden] [ref=f317e802]
+                              - listitem [aria-hidden] [ref=f317e803]:
+                                - link [aria-hidden] [ref=f317e805]:
+                                  - /url: /GA/Atlanta/1599-Boulevard-Lorraine-SW-30311/home/24642697
+                            - button [ref=f317e806]
+                            - button [ref=f317e810]
+                        - generic [ref=f317e814]:
+                          - generic [ref=f317e815]: $339,000
+                          - generic [ref=f317e817]:
+                            - generic [ref=f317e818]: 4 beds
+                            - generic [ref=f317e819]: 3 baths
+                            - generic [ref=f317e820]:
+                              - generic [ref=f317e821]: 1,850
+                              - text: sq ft
+                          - link [ref=f317e822]:
+                            - /url: /GA/Atlanta/1599-Boulevard-Lorraine-SW-30311/home/24642697
+                            - text: 1599 Boulevard Lorraine SW, Atlanta, GA 30311
+                    - listitem [aria-hidden] [ref=f317e823]:
+                      - button [ref=f317e824] [cursor=pointer]:
+                        - group [ref=f317e826]:
+                          - generic [ref=f317e827]:
+                            - list [ref=f317e828]:
+                              - listitem [aria-hidden] [ref=f317e829]:
+                                - link [aria-hidden] [ref=f317e831]:
+                                  - /url: /GA/Atlanta/1846-Avon-Ave-SW-30311/home/24843958
+                              - listitem [aria-hidden] [ref=f317e832]:
+                                - link [aria-hidden] [ref=f317e834]:
+                                  - /url: /GA/Atlanta/1846-Avon-Ave-SW-30311/home/24843958
+                            - button [ref=f317e835]
+                            - button [ref=f317e839]
+                        - generic [ref=f317e843]:
+                          - generic [ref=f317e844]: $90,000
+                          - generic [ref=f317e846]:
+                            - generic [ref=f317e847]: 3 beds
+                            - generic [ref=f317e848]: 2 baths
+                            - generic [ref=f317e849]:
+                              - generic [ref=f317e850]: 1,400
+                              - text: sq ft
+                          - link [ref=f317e851]:
+                            - /url: /GA/Atlanta/1846-Avon-Ave-SW-30311/home/24843958
+                            - text: 1846 Avon Ave SW, Atlanta, GA 30311
+                    - listitem [aria-hidden] [ref=f317e852]:
+                      - button [ref=f317e853] [cursor=pointer]:
+                        - group [ref=f317e855]:
+                          - generic [ref=f317e856]:
+                            - list [ref=f317e857]:
+                              - listitem [aria-hidden] [ref=f317e858]:
+                                - link [aria-hidden] [ref=f317e860]:
+                                  - /url: /GA/Atlanta/960-Lynhurst-Dr-SW-30311/home/24651015
+                              - listitem [aria-hidden] [ref=f317e861]:
+                                - link [aria-hidden] [ref=f317e863]:
+                                  - /url: /GA/Atlanta/960-Lynhurst-Dr-SW-30311/home/24651015
+                              - listitem [aria-hidden] [ref=f317e864]
+                              - listitem [aria-hidden] [ref=f317e865]
+                              - listitem [aria-hidden] [ref=f317e866]
+                              - listitem [aria-hidden] [ref=f317e867]
+                              - listitem [aria-hidden] [ref=f317e868]
+                              - listitem [aria-hidden] [ref=f317e869]
+                              - listitem [aria-hidden] [ref=f317e870]
+                              - listitem [aria-hidden] [ref=f317e871]
+                              - listitem [aria-hidden] [ref=f317e872]
+                              - listitem [aria-hidden] [ref=f317e873]
+                              - listitem [aria-hidden] [ref=f317e874]
+                              - listitem [aria-hidden] [ref=f317e875]
+                              - listitem [aria-hidden] [ref=f317e876]
+                              - listitem [aria-hidden] [ref=f317e877]
+                              - listitem [aria-hidden] [ref=f317e878]:
+                                - link [aria-hidden] [ref=f317e880]:
+                                  - /url: /GA/Atlanta/960-Lynhurst-Dr-SW-30311/home/24651015
+                            - button [ref=f317e881]
+                            - button [ref=f317e885]
+                        - generic [ref=f317e889]:
+                          - generic [ref=f317e890]: $175,000
+                          - generic [ref=f317e892]:
+                            - generic [ref=f317e893]: 2 beds
+                            - generic [ref=f317e894]: 1 bath
+                            - generic [ref=f317e895]:
+                              - generic [ref=f317e896]: 1,490
+                              - text: sq ft
+                          - link [ref=f317e897]:
+                            - /url: /GA/Atlanta/960-Lynhurst-Dr-SW-30311/home/24651015
+                            - text: 960 Lynhurst Dr SW, Atlanta, GA 30311
+                    - listitem [aria-hidden] [ref=f317e898]:
+                      - button [ref=f317e899] [cursor=pointer]:
+                        - generic [ref=f317e900]: OPEN TODAY, 2AM TO 4PM
+                        - group [ref=f317e905]:
+                          - generic [ref=f317e906]:
+                            - list [ref=f317e907]:
+                              - listitem [aria-hidden] [ref=f317e908]:
+                                - link [aria-hidden] [ref=f317e910]:
+                                  - /url: /GA/Atlanta/2600-Lisa-Dr-SW-30311/home/24812736
+                              - listitem [aria-hidden] [ref=f317e911]:
+                                - link [aria-hidden] [ref=f317e913]:
+                                  - /url: /GA/Atlanta/2600-Lisa-Dr-SW-30311/home/24812736
+                              - listitem [aria-hidden] [ref=f317e914]
+                              - listitem [aria-hidden] [ref=f317e915]
+                              - listitem [aria-hidden] [ref=f317e916]
+                              - listitem [aria-hidden] [ref=f317e917]
+                              - listitem [aria-hidden] [ref=f317e918]
+                              - listitem [aria-hidden] [ref=f317e919]
+                              - listitem [aria-hidden] [ref=f317e920]
+                              - listitem [aria-hidden] [ref=f317e921]
+                              - listitem [aria-hidden] [ref=f317e922]
+                              - listitem [aria-hidden] [ref=f317e923]
+                              - listitem [aria-hidden] [ref=f317e924]
+                              - listitem [aria-hidden] [ref=f317e925]
+                              - listitem [aria-hidden] [ref=f317e926]
+                              - listitem [aria-hidden] [ref=f317e927]
+                              - listitem [aria-hidden] [ref=f317e928]
+                              - listitem [aria-hidden] [ref=f317e929]
+                              - listitem [aria-hidden] [ref=f317e930]
+                              - listitem [aria-hidden] [ref=f317e931]
+                              - listitem [aria-hidden] [ref=f317e932]
+                              - listitem [aria-hidden] [ref=f317e933]
+                              - listitem [aria-hidden] [ref=f317e934]
+                              - listitem [aria-hidden] [ref=f317e935]
+                              - listitem [aria-hidden] [ref=f317e936]
+                              - listitem [aria-hidden] [ref=f317e937]
+                              - listitem [aria-hidden] [ref=f317e938]
+                              - listitem [aria-hidden] [ref=f317e939]
+                              - listitem [aria-hidden] [ref=f317e940]
+                              - listitem [aria-hidden] [ref=f317e941]
+                              - listitem [aria-hidden] [ref=f317e942]
+                              - listitem [aria-hidden] [ref=f317e943]
+                              - listitem [aria-hidden] [ref=f317e944]
+                              - listitem [aria-hidden] [ref=f317e945]
+                              - listitem [aria-hidden] [ref=f317e946]
+                              - listitem [aria-hidden] [ref=f317e947]
+                              - listitem [aria-hidden] [ref=f317e948]
+                              - listitem [aria-hidden] [ref=f317e949]
+                              - listitem [aria-hidden] [ref=f317e950]
+                              - listitem [aria-hidden] [ref=f317e951]
+                              - listitem [aria-hidden] [ref=f317e952]
+                              - listitem [aria-hidden] [ref=f317e953]
+                              - listitem [aria-hidden] [ref=f317e954]
+                              - listitem [aria-hidden] [ref=f317e955]
+                              - listitem [aria-hidden] [ref=f317e956]
+                              - listitem [aria-hidden] [ref=f317e957]
+                              - listitem [aria-hidden] [ref=f317e958]
+                              - listitem [aria-hidden] [ref=f317e959]
+                              - listitem [aria-hidden] [ref=f317e960]
+                              - listitem [aria-hidden] [ref=f317e961]
+                              - listitem [aria-hidden] [ref=f317e962]
+                              - listitem [aria-hidden] [ref=f317e963]
+                              - listitem [aria-hidden] [ref=f317e964]
+                              - listitem [aria-hidden] [ref=f317e965]
+                              - listitem [aria-hidden] [ref=f317e966]
+                              - listitem [aria-hidden] [ref=f317e967]
+                              - listitem [aria-hidden] [ref=f317e968]
+                              - listitem [aria-hidden] [ref=f317e969]
+                              - listitem [aria-hidden] [ref=f317e970]
+                              - listitem [aria-hidden] [ref=f317e971]
+                              - listitem [aria-hidden] [ref=f317e972]
+                              - listitem [aria-hidden] [ref=f317e973]
+                              - listitem [aria-hidden] [ref=f317e974]:
+                                - link [aria-hidden] [ref=f317e976]:
+                                  - /url: /GA/Atlanta/2600-Lisa-Dr-SW-30311/home/24812736
+                            - button [ref=f317e977]
+                            - button [ref=f317e981]
+                        - generic [ref=f317e985]:
+                          - generic [ref=f317e986]: $589,900
+                          - generic [ref=f317e988]:
+                            - generic [ref=f317e989]: 5 beds
+                            - generic [ref=f317e990]: 3.5 baths
+                            - generic [ref=f317e991]:
+                              - generic [ref=f317e992]: 3,632
+                              - text: sq ft
+                          - link [ref=f317e993]:
+                            - /url: /GA/Atlanta/2600-Lisa-Dr-SW-30311/home/24812736
+                            - text: 2600 Lisa Dr SW, Atlanta, GA 30311
+                    - listitem [aria-hidden] [ref=f317e994]:
+                      - generic [ref=f317e995]:
+                        - paragraph [ref=f317e996]: See all
+                        - button [ref=f317e997] [cursor=pointer]:
+                          - generic [ref=f317e998]: More homes
+                  - button "next" [ref=f317e1002] [cursor=pointer]
+            - paragraph [ref=f317e1006]: Provided by Redfin
+        - generic [ref=f317e1010]:
+          - heading "Sale history for 1216 Cascade Rd SW" [level=2] [ref=f317e1015]
+          - generic [ref=f317e1019]:
+            - tabpanel [ref=f317e1020]:
+              - generic [ref=f317e1024]:
+                - generic [ref=f317e1025]:
+                  - generic [ref=f317e1026]: Date
+                  - generic [ref=f317e1027]: Event
+                  - generic [ref=f317e1028]: Price
+                - generic [ref=f317e1029]: "FMLS #3840698"
+                - generic [ref=f317e1032]:
+                  - generic [ref=f317e1033]: Feb 26, 2009
+                  - generic [ref=f317e1034]: Sold
+                  - generic [ref=f317e1035]: $65,000
+                - generic [ref=f317e1036]:
+                  - generic [ref=f317e1037]: Jan 12, 2009
+                  - generic [ref=f317e1038]: Listed
+                  - generic [ref=f317e1039]: $69,900
+                - generic [ref=f317e1040]: Public Records
+                - generic [ref=f317e1043]:
+                  - generic [ref=f317e1044]: Jun 8, 1988
+                  - generic [ref=f317e1045]: Sold
+                  - generic [ref=f317e1046]: $92,000
+            - text: =
+        - generic [ref=f317e1050]:
+          - heading "Tax history for 1216 Cascade Rd SW" [level=2] [ref=f317e1055]
+          - generic [ref=f317e1059]:
+            - generic [ref=f317e1060]:
+              - generic [ref=f317e1063]:
+                - generic [ref=f317e1064]:
+                  - generic [ref=f317e1065]: Year
+                  - generic [ref=f317e1066]: Property tax
+                  - generic [ref=f317e1067]: Land + Additions
+                  - generic [ref=f317e1068]: = Assessment*
+                - generic [ref=f317e1069]:
+                  - generic [ref=f317e1070]: "2026"
+                  - generic [ref=f317e1071]: $5,115
+                  - generic [ref=f317e1072]: $35,840 + $89,200
+                  - generic [ref=f317e1073]: $125,040
+                - generic [ref=f317e1074]:
+                  - generic [ref=f317e1075]: "2025"
+                  - generic [ref=f317e1076]:
+                    - text: $5,115
+                    - generic [ref=f317e1077]: (−17.6%)
+                  - generic [ref=f317e1078]: $35,840 + $89,200
+                  - generic [ref=f317e1079]: $125,040
+                - generic [ref=f317e1080]:
+                  - generic [ref=f317e1081]: "2024"
+                  - generic [ref=f317e1082]: $6,207
+                  - generic [ref=f317e1083]: $75,520 + $76,080
+                  - generic [ref=f317e1084]: $151,600
+                - generic [ref=f317e1085]:
+                  - generic [ref=f317e1086]: "2023"
+                  - generic [ref=f317e1087]:
+                    - text: $6,208
+                    - generic [ref=f317e1088]: (+30.8%)
+                  - generic [ref=f317e1089]: $75,520 + $76,080
+                  - generic [ref=f317e1090]: $151,600
+                - generic [ref=f317e1091]:
+                  - generic [ref=f317e1092]: "2022"
+                  - generic [ref=f317e1093]:
+                    - text: $4,748
+                    - generic [ref=f317e1094]: (+17.9%)
+                  - generic [ref=f317e1095]: $26,160 + $91,160
+                  - generic [ref=f317e1096]: $117,320
+                - generic [ref=f317e1097]:
+                  - generic [ref=f317e1098]: "2021"
+                  - generic [ref=f317e1099]:
+                    - text: $4,028
+                    - generic [ref=f317e1100]: (+14.3%)
+                  - generic [ref=f317e1101]: $17,760 + $81,680
+                  - generic [ref=f317e1102]: $99,440
+                - generic [ref=f317e1103]:
+                  - generic [ref=f317e1104]: "2020"
+                  - generic [ref=f317e1105]:
+                    - text: $3,523
+                    - generic [ref=f317e1106]: (+91.0%)
+                  - generic [ref=f317e1107]: $15,000 + $71,000
+                  - generic [ref=f317e1108]: $86,000
+                - generic [ref=f317e1109]:
+                  - generic [ref=f317e1110]: "2019"
+                  - generic [ref=f317e1111]:
+                    - text: $1,844
+                    - generic [ref=f317e1112]: (+32.9%)
+                  - generic [ref=f317e1113]: $12,400 + $32,480
+                  - generic [ref=f317e1114]: $44,880
+                - generic [ref=f317e1115]:
+                  - generic [ref=f317e1116]: "2018"
+                  - generic [ref=f317e1117]:
+                    - text: $1,388
+                    - generic [ref=f317e1118]: (+74.6%)
+                  - generic [ref=f317e1119]: $12,400 + $32,480
+                  - generic [ref=f317e1120]: $44,880
+                - generic [ref=f317e1121]:
+                  - generic [ref=f317e1122]: "2017"
+                  - generic [ref=f317e1123]:
+                    - text: $795
+                    - generic [ref=f317e1124]: (−0.3%)
+                  - generic [ref=f317e1125]: $3,760 + $29,760
+                  - generic [ref=f317e1126]: $33,520
+                - generic [ref=f317e1127]:
+                  - generic [ref=f317e1128]: "2016"
+                  - generic [ref=f317e1129]:
+                    - text: $797
+                    - generic [ref=f317e1130]: (−0.2%)
+                  - generic [ref=f317e1131]: $3,040 + $15,360
+                  - generic [ref=f317e1132]: $18,400
+                - generic [ref=f317e1133]:
+                  - generic [ref=f317e1134]: "2015"
+                  - generic [ref=f317e1135]:
+                    - text: $798
+                    - generic [ref=f317e1136]: (+12.9%)
+                  - generic [ref=f317e1137]: $3,040 + $15,360
+                  - generic [ref=f317e1138]: $18,400
+                - generic [ref=f317e1139]:
+                  - generic [ref=f317e1140]: "2014"
+                  - generic [ref=f317e1141]:
+                    - text: $707
+                    - generic [ref=f317e1142]: (+6.4%)
+                  - generic [ref=f317e1143]: $2,760 + $12,840
+                  - generic [ref=f317e1144]: $15,600
+                - generic [ref=f317e1145]:
+                  - generic [ref=f317e1146]: "2012"
+                  - generic [ref=f317e1147]:
+                    - text: $665
+                    - generic [ref=f317e1148]: (−15.2%)
+                  - generic [ref=f317e1149]: $2,720 + $12,600
+                  - generic [ref=f317e1150]: $15,320
+                - generic [ref=f317e1151]:
+                  - generic [ref=f317e1152]: "2011"
+                  - generic [ref=f317e1153]:
+                    - text: $784
+                    - generic [ref=f317e1154]: (−23.6%)
+                  - generic [ref=f317e1155]: $2,720 + $12,240
+                  - generic [ref=f317e1156]: $14,960
+                - generic [ref=f317e1157]:
+                  - generic [ref=f317e1158]: "2010"
+                  - generic [ref=f317e1159]:
+                    - text: $1,026
+                    - generic [ref=f317e1160]: (−38.4%)
+                  - generic [ref=f317e1161]: $3,760 + $19,480
+                  - generic [ref=f317e1162]: $23,240
+                - generic [ref=f317e1163]:
+                  - generic [ref=f317e1164]: "2009"
+                  - generic [ref=f317e1165]: $1,665
+                  - generic [ref=f317e1166]: $10,680 + $46,360
+                  - generic [ref=f317e1167]: $57,040
+                - generic [ref=f317e1168]:
+                  - generic [ref=f317e1169]: "2008"
+                  - generic [ref=f317e1170]: $1,665
+                  - generic [ref=f317e1171]: $10,680 + $46,360
+                  - generic [ref=f317e1172]: $57,040
+              - button "Show all content" [ref=f317e1175] [cursor=pointer]: Show more
+            - paragraph [ref=f317e1179]: "*Taxable value of land and structures on it (\"additions\") is determined regularly by local assessors and does not affect market price."
+        - generic [ref=f317e1184]:
+          - heading "Public record" [level=2] [ref=f317e1189]
+          - generic [ref=f317e1192]:
+            - tablist [ref=f317e1194]:
+              - tab "Public record" [ref=f317e1195] [cursor=pointer]
+              - tab "Zoning" [ref=f317e1197] [cursor=pointer]
+              - tab "Permits" [ref=f317e1199] [cursor=pointer]
+            - tabpanel [ref=f317e1203]:
+              - generic [ref=f317e1205]:
+                - generic [ref=f317e1207]:
+                  - generic [ref=f317e1208]:
+                    - generic [ref=f317e1209]: Beds
+                    - generic [ref=f317e1210]: "5"
+                  - generic [ref=f317e1211]:
+                    - generic [ref=f317e1212]: Baths
+                    - generic [ref=f317e1213]: "3"
+                  - generic [ref=f317e1214]:
+                    - generic [ref=f317e1215]: Stories
+                    - generic [ref=f317e1216]: "1"
+                  - generic [ref=f317e1217]:
+                    - generic [ref=f317e1218]: Lot width
+                    - generic [ref=f317e1219]: —
+                  - generic [ref=f317e1220]:
+                    - generic [ref=f317e1221]: Lot depth
+                    - generic [ref=f317e1222]: —
+                  - generic [ref=f317e1223]:
+                    - generic [ref=f317e1224]: Lot size
+                    - generic [ref=f317e1225]: 0.39 Acres
+                  - generic [ref=f317e1226]:
+                    - generic [ref=f317e1227]: Year renovated
+                    - generic [ref=f317e1228]: "1965"
+                  - generic [ref=f317e1229]:
+                    - generic [ref=f317e1230]: Sq. Ft.
+                    - generic [ref=f317e1231]: 2,107
+                  - generic [ref=f317e1232]:
+                    - generic [ref=f317e1233]: Year built
+                    - generic [ref=f317e1234]: "1945"
+                  - generic [ref=f317e1235]:
+                    - generic [ref=f317e1236]: Style
+                    - generic [ref=f317e1237]: Single Family Residential
+                  - generic [ref=f317e1238]:
+                    - generic [ref=f317e1239]: County
+                    - generic [ref=f317e1240]: Fulton County
+                  - generic [ref=f317e1241]:
+                    - generic [ref=f317e1242]: APN
+                    - generic [ref=f317e1243]: 14 016900040343
+                  - generic [ref=f317e1244]:
+                    - generic [ref=f317e1245]: Parking Spaces
+                    - generic [ref=f317e1246]: —
+                  - generic [ref=f317e1247]:
+                    - generic [ref=f317e1248]: Basement
+                    - generic [ref=f317e1249]: —
+                  - generic [ref=f317e1250]:
+                    - generic [ref=f317e1251]: Accessible
+                    - generic [ref=f317e1252]: —
+                  - generic [ref=f317e1253]:
+                    - generic [ref=f317e1254]: HOA Dues
+                    - generic [ref=f317e1255]: —
+                  - generic [ref=f317e1256]:
+                    - generic [ref=f317e1257]: Garage
+                    - generic [ref=f317e1258]: —
+                  - generic [ref=f317e1259]:
+                    - generic [ref=f317e1260]: Features
+                    - generic [ref=f317e1261]: —
+                - generic [ref=f317e1262]: Last updated by owner on Nov 19, 2026.
+        - generic [ref=f317e1266]:
+          - heading "Property details" [level=2] [ref=f317e1267]
+          - generic [ref=f317e1268]:
+            - generic [ref=f317e1270]:
+              - heading "Parking" [level=3] [ref=f317e2785]
+              - list [ref=f317e1273]:
+                - listitem [ref=f317e1274]: Parking Information
+                - listitem [ref=f317e1275]: "Parking Features: Driveway, Level Driveway"
+                - listitem [ref=f317e1276]: "Open Parking: Yes"
+              - heading "Exterior" [level=3] [ref=f317e2786]
+              - generic [ref=f317e1278]:
+                - list [ref=f317e1279]:
+                  - listitem [ref=f317e1280]: Property Information
+                  - listitem [ref=f317e1281]: "Construction Materials: Brick 4 Sides"
+                  - listitem [ref=f317e1282]: "Property Condition: Resale"
+                - list [ref=f317e1283]:
+                  - listitem [ref=f317e1284]: Lot Information
+                  - listitem [ref=f317e1285]: "Waterfrontage Length: 0"
+              - heading "Financial" [level=3] [ref=f317e2787]
+              - list [ref=f317e1288]:
+                - listitem [ref=f317e1289]: Financial Information
+                - listitem [ref=f317e1290]: "Buyer Financing: Conventional"
+              - heading "Utilities" [level=3] [ref=f317e2788]
+              - list [ref=f317e1293]:
+                - listitem [ref=f317e1294]: Utility Information
+                - listitem [ref=f317e1295]: "Heating: Forced Air, Natural Gas"
+                - listitem [ref=f317e1296]: "Water Source: Public"
+                - listitem [ref=f317e1297]: "Sewer: Public Sewer"
+              - heading "Location" [level=3] [ref=f317e2789]
+              - generic [ref=f317e1299]:
+                - list [ref=f317e1300]:
+                  - listitem [ref=f317e1301]: Multi-Family Information
+                  - listitem [ref=f317e1302]: "# Of Units Total: 2"
+                - list [ref=f317e1303]:
+                  - listitem [ref=f317e1304]: School Information
+                  - listitem [ref=f317e1305]: "Elementary School: Cascade"
+                  - listitem [ref=f317e1306]: "Middle Or Junior School: Sylvan Hills"
+                  - listitem [ref=f317e1307]: "High School: D. M. Therrell"
+                - list [ref=f317e1308]:
+                  - listitem [ref=f317e1309]: Location Information
+                  - listitem [ref=f317e1310]: "Directions: 285 TO CASCADE EXIT 3 MILES INSIDE PERIMETER TO 1216 ON RIGHT"
+                  - listitem [ref=f317e1311]: Fulton
+              - heading "Public facts" [level=3] [ref=f317e2790]
+              - generic [ref=f317e1313]:
+                - list [ref=f317e1314]:
+                  - listitem [ref=f317e1315]: "Beds: 5"
+                  - listitem [ref=f317e1316]: "Baths: 3.0"
+                  - listitem [ref=f317e1317]: "Sq. Ft.: 2,107"
+                  - listitem [ref=f317e1318]: "Stories: 1.0"
+                  - listitem [ref=f317e1319]: "Lot Size: 0.39 acres"
+                  - listitem [ref=f317e1320]: "Style: Single Family Residential"
+                  - listitem [ref=f317e1321]: "Year Built: 1945"
+                  - listitem [ref=f317e1322]: "Year Renovated: 1965"
+                  - listitem [ref=f317e1323]: "County: Fulton County"
+                  - listitem [ref=f317e1324]: "APN: 14 016900040343"
+                - generic [ref=f317e1325]: Home facts updated by county records on Nov 18, 2026
+            - button "Show less content" [expanded] [active] [ref=f317e2791] [cursor=pointer]: See less property details
+        - generic [ref=f317e1334]:
+          - heading "Around this home" [level=2] [ref=f317e1335]
+          - generic [ref=f317e2796]:
+            - generic:
+              - button "Full screen" [ref=f317e2797] [cursor=pointer]
+              - generic [ref=f317e2802]:
+                - button "Recenter map" [ref=f317e2803] [cursor=pointer]
+                - generic [ref=f317e2808]:
+                  - button "Zoom in" [ref=f317e2809] [cursor=pointer]
+                  - button "Zoom out" [ref=f317e2814] [cursor=pointer]
+            - generic [ref=f317e2819]:
+              - generic:
+                - button "Keyboard shortcuts"
+              - region "Map" [ref=f317e2820]
+              - generic [ref=f317e2821]:
+                - generic [ref=f317e2837]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Soul Food by Pixie Meals" [ref=f317e2843] [cursor=pointer]
+                        - button "Adams Recreation Center" [ref=f317e2851] [cursor=pointer]
+                        - button "Future Stars Academy" [ref=f317e2858] [cursor=pointer]
+                        - button "Adams Park" [ref=f317e2865] [cursor=pointer]
+                        - button "Thee Empress Kloset" [ref=f317e2872] [cursor=pointer]
+                        - button "Adams Park Mini-Pitch" [ref=f317e2880] [cursor=pointer]
+                        - button "Barka Corp Maraton Food Mart" [ref=f317e2887] [cursor=pointer]
+                        - button "Venetian Hills Elementary School" [ref=f317e2894] [cursor=pointer]
+                        - button "Alfred Tup Holmes Golf Course" [ref=f317e2901] [cursor=pointer]
+                        - button "Bah And Keybana Fashion" [ref=f317e2908] [cursor=pointer]
+                        - button "Pollard and Albany Beauty Spot" [ref=f317e2916] [cursor=pointer]
+                        - button "tri five Chevy 1955-1957 worldwide" [ref=f317e2923] [cursor=pointer]
+                        - button "Best sweets and things LLC" [ref=f317e2931] [cursor=pointer]
+                        - button "PrettyGirlz" [ref=f317e2939] [cursor=pointer]
+                        - button "Sandtown Triangle" [ref=f317e2947] [cursor=pointer]
+                        - button "Established Stoner" [ref=f317e2954] [cursor=pointer]
+                        - button "Barrio Atl" [ref=f317e2962] [cursor=pointer]
+                        - button "CURIO" [ref=f317e2970] [cursor=pointer]
+                        - button "Cascade Rd SW @ Boulevard Lorraine SW" [ref=f317e2978] [cursor=pointer]
+                        - button "Aiskrimu Ice Cream Bar" [ref=f317e2987] [cursor=pointer]
+                        - button "Avon Triangle" [ref=f317e2994] [cursor=pointer]
+                        - button "CVS Photo" [ref=f317e3001] [cursor=pointer]
+                        - button "Plus One Dental Associates." [ref=f317e3009] [cursor=pointer]
+                        - button "Cascade Ave SW @ Avon Ave SW" [ref=f317e3017] [cursor=pointer]
+                        - button "Barbara A. McCoy Park" [ref=f317e3026] [cursor=pointer]
+                        - button "Faebris" [ref=f317e3033] [cursor=pointer]
+                        - button "Cascade Ave SW @ 1120" [ref=f317e3041] [cursor=pointer]
+                        - button "APEC Learning Center" [ref=f317e3050] [cursor=pointer]
+                        - button "Cascade Ave SW @ Cascade Cir" [ref=f317e3057] [cursor=pointer]
+                        - button "Jobs2CreateJobs" [ref=f317e3066] [cursor=pointer]
+                        - button "John A. White Golf Course" [ref=f317e3073] [cursor=pointer]
+                        - button "His Royal Facez Total Skin and Body" [ref=f317e3080] [cursor=pointer]
+                        - button "Historic Atlanta Black Crackers Practice Field" [ref=f317e3088] [cursor=pointer]
+                        - button "Havilon Triangle" [ref=f317e3095] [cursor=pointer]
+                        - button "West Atlanta Watershed Alliance" [ref=f317e3102] [cursor=pointer]
+                        - button "Gracefully Crown Beauty Boutique" [ref=f317e3109] [cursor=pointer]
+                        - button "Tuskegee Airmen Global Academy" [ref=f317e3117] [cursor=pointer]
+                        - button "Beecher Park" [ref=f317e3124] [cursor=pointer]
+                        - button "Vicars Community Center | Community Church" [ref=f317e3131] [cursor=pointer]
+                        - button "Joseph D. McGhee Tennis Center" [ref=f317e3138] [cursor=pointer]
+                        - button "Beecher Hills Triangle" [ref=f317e3145] [cursor=pointer]
+                - iframe [aria-hidden] [ref=f317e2842]:
+                  - /baseURI: https://www.redfin.com/GA/Atlanta/1216-Cascade-Rd-SW-30311/home/24858971
+                - link "Open this area in Google Maps (opens a new window)" [ref=f317e3153] [cursor=pointer]:
+                  - /url: https://maps.google.com/maps?ll=33.722276,-84.451234&z=16&t=m&hl=en-US&gl=US&mapclient=apiv3
+                  - img "Google" [ref=f317e3155]
+                - generic [ref=f317e3156]:
+                  - button "Keyboard shortcuts" [ref=f317e3162] [cursor=pointer]
+                  - generic [ref=f317e3163]: Map Data ©2026 Google
+                  - link "Terms (opens in new tab)" [ref=f317e3172] [cursor=pointer]:
+                    - /url: https://www.google.com/intl/en-US_US/help/terms_maps.html
+                    - text: Terms
+                  - link "Report a map error (opens in new tab)" [ref=f317e3177] [cursor=pointer]:
+                    - /url: https://www.google.com/maps/@33.7222758,-84.4512344,16z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3
+                    - text: Report a map error
+        - generic [ref=f317e1340]:
+          - heading "Schools" [level=2] [ref=f317e1345]
+          - generic [ref=f317e1347]:
+            - tablist [ref=f317e1349]:
+              - tab "K - 12" [ref=f317e1350] [cursor=pointer]
+              - tab "Preschool & daycare" [ref=f317e1352] [cursor=pointer]
+            - generic [ref=f317e1355]:
+              - generic [ref=f317e1356]:
+                - button "Tuskegee Airman Global Academy Public PreK-5 • Assigned • 0.9mi 4/10" [ref=f317e1359] [cursor=pointer]:
+                  - generic [ref=f317e1360]:
+                    - generic [ref=f317e1361]:
+                      - generic [ref=f317e1362]: Tuskegee Airman Global Academy
+                      - paragraph [ref=f317e1363]: Public PreK-5 • Assigned • 0.9mi
+                    - generic [ref=f317e1364]: 4/10
+                - button "Herman J. Russell West End Academy Public 6-8 • Assigned • 1.9mi 5/10" [ref=f317e1371] [cursor=pointer]:
+                  - generic [ref=f317e1372]:
+                    - generic [ref=f317e1373]:
+                      - generic [ref=f317e1374]: Herman J. Russell West End Academy
+                      - paragraph [ref=f317e1375]: Public 6-8 • Assigned • 1.9mi
+                    - generic [ref=f317e1376]: 5/10
+                - button "Booker T. Washington High School Public 9-12 • Assigned • 2.8mi 2/10" [ref=f317e1383] [cursor=pointer]:
+                  - generic [ref=f317e1384]:
+                    - generic [ref=f317e1385]:
+                      - generic [ref=f317e1386]: Booker T. Washington High School
+                      - paragraph [ref=f317e1387]: Public 9-12 • Assigned • 2.8mi
+                    - generic [ref=f317e1388]: 2/10
+              - button "Show all content" [ref=f317e1394] [cursor=pointer]: Show nearby schools
+            - generic [ref=f317e1398]:
+              - text: Provided by GreatSchools
+              - link [ref=f317e1399] [cursor=pointer]
+        - generic [ref=f317e1405]:
+          - heading "Lifestyle" [level=2] [ref=f317e1406]
+          - generic [ref=f317e1407]:
+            - button "3.6 /10 Car-dependent Most errands require a car" [ref=f317e1408] [cursor=pointer]:
+              - generic [ref=f317e1416]:
+                - generic [ref=f317e1417]: "3.6"
+                - generic [ref=f317e1418]: /10
+              - paragraph [ref=f317e1419]: Car-dependent
+              - paragraph [ref=f317e1420]: Most errands require a car
+            - button "3.1 /10 Some bikeability Minimal bike infrastructure" [ref=f317e1421] [cursor=pointer]:
+              - generic [ref=f317e1428]:
+                - generic [ref=f317e1429]: "3.1"
+                - generic [ref=f317e1430]: /10
+              - paragraph [ref=f317e1431]: Some bikeability
+              - paragraph [ref=f317e1432]: Minimal bike infrastructure
+            - button "3.5 /10 Some transit A few nearby transit options" [ref=f317e1433] [cursor=pointer]:
+              - generic [ref=f317e1441]:
+                - generic [ref=f317e1442]: "3.5"
+                - generic [ref=f317e1443]: /10
+              - paragraph [ref=f317e1444]: Some transit
+              - paragraph [ref=f317e1445]: A few nearby transit options
+            - button "4.8 /10 Some noise Some nearby noise sources" [ref=f317e1446] [cursor=pointer]:
+              - generic [ref=f317e1454]:
+                - generic [ref=f317e1455]: "4.8"
+                - generic [ref=f317e1456]: /10
+              - paragraph [ref=f317e1457]: Some noise
+              - paragraph [ref=f317e1458]: Some nearby noise sources
+            - button "3.7 /10 Limited access Limited walkable wellness options" [ref=f317e1459] [cursor=pointer]:
+              - generic [ref=f317e1466]:
+                - generic [ref=f317e1467]: "3.7"
+                - generic [ref=f317e1468]: /10
+              - paragraph [ref=f317e1469]: Limited access
+              - paragraph [ref=f317e1470]: Limited walkable wellness options
+            - button "1.8 /10 Always calm Calm at all hours" [ref=f317e1471] [cursor=pointer]:
+              - generic [ref=f317e1478]:
+                - generic [ref=f317e1479]: "1.8"
+                - generic [ref=f317e1480]: /10
+              - paragraph [ref=f317e1481]: Always calm
+              - paragraph [ref=f317e1482]: Calm at all hours
+          - paragraph [ref=f317e1483]: Provided by Walk Score and Local Logic
+        - generic [ref=f317e1487]:
+          - heading "Climate risks" [level=2] [ref=f317e1492]
+          - generic [ref=f317e1495]:
+            - button "1/10 Flood Factor Minimal risk of a flood reaching the building in the next 30 years" [ref=f317e1497] [cursor=pointer]:
+              - generic [ref=f317e1503]:
+                - generic [ref=f317e1504]: 1/10 Flood Factor
+                - paragraph [ref=f317e1505]: Minimal risk of a flood reaching the building in the next 30 years
+            - button "1/10 Fire Factor Unlikely to be in a wildfire in next 30 years" [ref=f317e1511] [cursor=pointer]:
+              - generic [ref=f317e1517]:
+                - generic [ref=f317e1518]: 1/10 Fire Factor
+                - paragraph [ref=f317e1519]: Unlikely to be in a wildfire in next 30 years
+            - button "5/10 Heat Factor 7 days above 104° expected this year, 16 days in 30 years" [ref=f317e1525] [cursor=pointer]:
+              - generic [ref=f317e1531]:
+                - generic [ref=f317e1532]: 5/10 Heat Factor
+                - paragraph [ref=f317e1533]: 7 days above 104° expected this year, 16 days in 30 years
+            - button "6/10 Wind Factor 27% chance of strong winds in next 30 years" [ref=f317e1539] [cursor=pointer]:
+              - generic [ref=f317e1546]:
+                - generic [ref=f317e1547]: 6/10 Wind Factor
+                - paragraph [ref=f317e1548]: 27% chance of strong winds in next 30 years
+            - button "3/10 Air Factor 3 unhealthy days expected this year, 3 days in 30 years" [ref=f317e1554] [cursor=pointer]:
+              - generic [ref=f317e1561]:
+                - generic [ref=f317e1562]: 3/10 Air Factor
+                - paragraph [ref=f317e1563]: 3 unhealthy days expected this year, 3 days in 30 years
+            - button "View full report" [ref=f317e1569] [cursor=pointer]
+            - generic [ref=f317e1570]:
+              - text: Provided by First Street
+              - link [ref=f317e1571] [cursor=pointer]
+        - generic [ref=f317e1578]:
+          - heading [level=2] [ref=f317e1583]:
+            - generic [ref=f317e1584]:
+              - text: Historical weather
+              - link "The Weather Channel" [ref=f317e1585] [cursor=pointer]:
+                - /url: /stingray/api/home/details/twcRedirect?lat=33.7222758&lng=-84.4512344
+          - generic [ref=f317e1606]:
+            - generic [ref=f317e1607]: Atlanta, GA • 30311
+            - listbox [ref=f317e1609]:
+              - option "Temperature" [selected] [ref=f317e1610] [cursor=pointer]
+              - option "Precipitation" [ref=f317e1614] [cursor=pointer]
+              - option "Snowfall" [ref=f317e1618] [cursor=pointer]
+              - option "UV index" [ref=f317e1622] [cursor=pointer]
+              - option "Humidity" [ref=f317e1626] [cursor=pointer]
+            - generic [ref=f317e1631]:
+              - text: Average low and high temperatures (°F)
+              - generic [ref=f317e1632]:
+                - generic [ref=f317e1633]:
+                  - generic [ref=f317e1636]:
+                    - generic [ref=f317e1637]: 51°
+                    - generic [ref=f317e1639]: 34°
+                  - generic [ref=f317e1642]:
+                    - generic [ref=f317e1643]: 61°
+                    - generic [ref=f317e1645]: 42°
+                  - generic [ref=f317e1648]:
+                    - generic [ref=f317e1649]: 72°
+                    - generic [ref=f317e1651]: 50°
+                  - generic [ref=f317e1654]:
+                    - generic [ref=f317e1655]: 78°
+                    - generic [ref=f317e1657]: 58°
+                  - generic [ref=f317e1660]:
+                    - generic [ref=f317e1661]: 79°
+                    - generic [ref=f317e1663]: 63°
+                  - generic [ref=f317e1666]:
+                    - generic [ref=f317e1667]: 87°
+                    - generic [ref=f317e1669]: 70°
+                  - generic [ref=f317e1672]:
+                    - generic [ref=f317e1673]: 91°
+                    - generic [ref=f317e1675]: 75°
+                  - generic [ref=f317e1678]:
+                    - generic [ref=f317e1679]: 84°
+                    - generic [ref=f317e1681]: 70°
+                  - generic [ref=f317e1684]:
+                    - generic [ref=f317e1685]: 85°
+                    - generic [ref=f317e1687]: 67°
+                  - generic [ref=f317e1690]:
+                    - generic [ref=f317e1691]: 73°
+                    - generic [ref=f317e1693]: 56°
+                  - generic [ref=f317e1696]:
+                    - generic [ref=f317e1697]: 66°
+                    - generic [ref=f317e1699]: 47°
+                  - generic [ref=f317e1702]:
+                    - generic [ref=f317e1703]: 57°
+                    - generic [ref=f317e1705]: 39°
+                - generic [ref=f317e1706]:
+                  - generic [ref=f317e1707]: Jan
+                  - generic [ref=f317e1709]: Feb
+                  - generic [ref=f317e1711]: Mar
+                  - generic [ref=f317e1713]: Apr
+                  - generic [ref=f317e1715]: May
+                  - generic [ref=f317e1717]: Jun
+                  - generic [ref=f317e1719]: Jul
+                  - generic [ref=f317e1721]: Aug
+                  - generic [ref=f317e1723]: Sep
+                  - generic [ref=f317e1725]: Oct
+                  - generic [ref=f317e1727]: Nov
+                  - generic [ref=f317e1729]: Dec
+        - generic [ref=f317e1734]:
+          - heading "Sun exposure" [level=2] [ref=f317e1735]
+          - generic [ref=f317e1736]:
+            - paragraph [ref=f317e1738]: In this area, properties receive around 9.4 hours in June and 5 hours in December, which is comparable to the U.S. average for solar exposure.
+            - generic [ref=f317e1739]:
+              - generic [ref=f317e1740]:
+                - generic [ref=f317e1741]: 9.4 hrs
+                - generic [ref=f317e1744]: 5 hrs
+              - generic [ref=f317e1747]:
+                - generic [ref=f317e1748]: June
+                - generic [ref=f317e1749]: December
+            - button "View 3D sun simulation" [ref=f317e1750] [cursor=pointer]
+          - generic [ref=f317e1751]: Provided by Shadowmap
+      - generic [ref=f317e1757]:
+        - generic [ref=f317e1758]:
+          - paragraph [ref=f317e1759]:
+            - generic [ref=f317e1760]:
+              - text: Work with an experienced agent and save on fees.
+              - link "disclaimer" [ref=f317e1762]:
+                - /url: /disclaimer
+                - link [ref=f317e1763] [cursor=pointer]
+            - text: 3 minutes to get started.
+          - button "Schedule a selling consultation" [ref=f317e1767] [cursor=pointer]
+        - generic [ref=f317e1770]:
+          - paragraph [ref=f317e1771]:
+            - text: Need the cash from your home fast? Sell to .
+            - link "disclaimer" [ref=f317e1776]:
+              - /url: /disclaimer
+              - link [ref=f317e1777] [cursor=pointer]
+          - button "Get a cash offer" [ref=f317e1781] [cursor=pointer]
+    - generic [ref=f317e1783]:
+      - generic [ref=f317e1787]:
+        - generic [ref=f317e1789]:
+          - heading "Recommended for you" [level=2] [ref=f317e1790]
+          - generic [ref=f317e1794]:
+            - generic [ref=f317e1795]: Based on homes you've looked at.
+            - generic [ref=f317e1797]:
+              - button "Property at 125 Grogans Lake Dr, Sandy Springs, GA 30350, 5 beds, 4.5 baths" [ref=f317e1799] [cursor=pointer]:
+                - generic [ref=f317e1800]: FLOOR PLAN
+                - generic [ref=f317e1804]:
+                  - group "carousel" [ref=f317e1805]:
+                    - generic [ref=f317e1806]:
+                      - list [ref=f317e1807]:
+                        - listitem [aria-hidden] [ref=f317e1808]
+                      - button "previous" [ref=f317e1810]
+                      - button "next" [ref=f317e1814]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f317e1818]
+                - generic [ref=f317e1819]:
+                  - generic [ref=f317e1820]: $1,200,000
+                  - generic [ref=f317e1822]:
+                    - generic [ref=f317e1823]: 5 beds
+                    - generic [ref=f317e1824]: 4.5 baths
+                    - generic [ref=f317e1825]:
+                      - generic [ref=f317e1826]: 5,671
+                      - text: sq ft
+                  - link "125 Grogans Lake Dr, Sandy Springs, GA 30350" [ref=f317e1827]:
+                    - /url: /GA/Sandy-Springs/125-Grogans-Lake-Dr-30350/home/24806710
+                  - generic [ref=f317e1828]: Circular driveway • Renovated kitchen • Outdoor decks
+              - button "Property at 1177 Bordeau Ct, Dunwoody, GA 30338, 4 beds, 2.5 baths" [ref=f317e1831] [cursor=pointer]:
+                - generic [ref=f317e1832]:
+                  - group "carousel" [ref=f317e1833]:
+                    - generic [ref=f317e1834]:
+                      - list [ref=f317e1835]:
+                        - listitem [aria-hidden] [ref=f317e1836]
+                      - button "previous" [ref=f317e1838]
+                      - button "next" [ref=f317e1842]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f317e1846]
+                - generic [ref=f317e1847]:
+                  - generic [ref=f317e1848]: $749,000
+                  - generic [ref=f317e1850]:
+                    - generic [ref=f317e1851]: 4 beds
+                    - generic [ref=f317e1852]: 2.5 baths
+                    - generic [ref=f317e1853]:
+                      - generic [ref=f317e1854]: 3,156
+                      - text: sq ft
+                  - link "1177 Bordeau Ct, Dunwoody, GA 30338" [ref=f317e1855]:
+                    - /url: /GA/Dunwoody/1177-Bordeau-Ct-30338/home/23702085
+                  - generic [ref=f317e1856]: Large storage room • Nice sunroom • Large rear deck
+              - button "Property at 2794 7th St SW, Atlanta, GA 30315, 5 beds, 2 baths" [ref=f317e1859] [cursor=pointer]:
+                - generic [ref=f317e1860]: NEW 2 HRS AGO
+                - generic [ref=f317e1864]:
+                  - group "carousel" [ref=f317e1865]:
+                    - generic [ref=f317e1866]:
+                      - list [ref=f317e1867]:
+                        - listitem [aria-hidden] [ref=f317e1868]
+                      - button "previous" [ref=f317e1870]
+                      - button "next" [ref=f317e1874]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f317e1878]
+                - generic [ref=f317e1879]:
+                  - generic [ref=f317e1880]: $329,000
+                  - generic [ref=f317e1882]:
+                    - generic [ref=f317e1883]: 5 beds
+                    - generic [ref=f317e1884]: 2 baths
+                    - generic [ref=f317e1885]:
+                      - generic [ref=f317e1886]: 1,960
+                      - text: sq ft
+                  - link "2794 7th St SW, Atlanta, GA 30315" [ref=f317e1887]:
+                    - /url: /GA/Atlanta/2794-7th-St-SW-30315/home/24800600
+                  - generic [ref=f317e1888]: Separate gas meters • Immediate cash flow • 8,886 sq ft lot
+              - button "Property at 3196 Lake Ave, Hapeville, GA 30354, 2 beds, 2 baths" [ref=f317e1891] [cursor=pointer]:
+                - generic [ref=f317e1892]:
+                  - group "carousel" [ref=f317e1893]:
+                    - generic [ref=f317e1894]:
+                      - list [ref=f317e1895]:
+                        - listitem [aria-hidden] [ref=f317e1896]
+                      - button "previous" [ref=f317e1898]
+                      - button "next" [ref=f317e1902]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f317e1906]
+                - generic [ref=f317e1907]:
+                  - generic [ref=f317e1908]: $210,000
+                  - generic [ref=f317e1910]:
+                    - generic [ref=f317e1911]: 2 beds
+                    - generic [ref=f317e1912]: 2 baths
+                    - generic [ref=f317e1913]:
+                      - generic [ref=f317e1914]: 1,316
+                      - text: sq ft
+                  - link "3196 Lake Ave, Hapeville, GA 30354" [ref=f317e1915]:
+                    - /url: /GA/Hapeville/3196-Lake-Ave-30354/home/24634673
+                  - generic [ref=f317e1916]: Covered front porch • Spacious lot • 0.45 acre lot
+              - button "Property at 739 Prince Pl NW, Atlanta, GA 30318, 19 beds, 10 baths" [ref=f317e1919] [cursor=pointer]:
+                - generic [ref=f317e1920]: 3D WALKTHROUGH
+                - generic [ref=f317e1924]:
+                  - group "carousel" [ref=f317e1925]:
+                    - generic [ref=f317e1926]:
+                      - list [ref=f317e1927]:
+                        - listitem [aria-hidden] [ref=f317e1928]
+                      - button "previous" [ref=f317e1930]
+                      - button "next" [ref=f317e1934]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f317e1938]
+                - generic [ref=f317e1939]:
+                  - generic [ref=f317e1940]: $2,785,000
+                  - generic [ref=f317e1942]:
+                    - generic [ref=f317e1943]: 19 beds
+                    - generic [ref=f317e1944]: 10 baths
+                    - generic [ref=f317e1945]:
+                      - generic [ref=f317e1946]: —
+                      - text: sq ft
+                  - link "739 Prince Pl NW, Atlanta, GA 30318" [ref=f317e1947]:
+                    - /url: /GA/Atlanta/739-Prince-Pl-NW-30318/home/24674081
+                  - generic [ref=f317e1948]: Updated flooring • Granite countertops • No hoa fees
+              - button "Property at 1112 Montreat Avenue Southwest, Atlanta, GA 30310, 6 beds, 4 baths" [ref=f317e1951] [cursor=pointer]:
+                - generic [ref=f317e1952]:
+                  - group "carousel" [ref=f317e1953]:
+                    - generic [ref=f317e1954]:
+                      - list [ref=f317e1955]:
+                        - listitem [aria-hidden] [ref=f317e1956]
+                      - button "previous" [ref=f317e1958]
+                      - button "next" [ref=f317e1962]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f317e1966]
+                - generic [ref=f317e1967]:
+                  - generic [ref=f317e1968]: $450,000
+                  - generic [ref=f317e1970]:
+                    - generic [ref=f317e1971]: 6 beds
+                    - generic [ref=f317e1972]: 4 baths
+                    - generic [ref=f317e1973]:
+                      - generic [ref=f317e1974]: 3,600
+                      - text: sq ft
+                  - link "1112 Montreat Avenue Southwest, Atlanta, GA 30310" [ref=f317e1975]:
+                    - /url: /GA/Atlanta/1112-Montreat-Ave-SW-30310/home/24601210
+                  - generic [ref=f317e1976]: All brick unit • Spacious kitchens • Near lee + white
+            - button "View 13 more homes in your Feed" [ref=f317e1979] [cursor=pointer]
+        - generic [ref=f317e1981]:
+          - heading "Nearby similar homes" [level=2] [ref=f317e1982]
+          - generic [ref=f317e1986]:
+            - generic [ref=f317e1988]:
+              - button "Property at 250 1st St SW, Atlanta, GA 30314, 7 beds, 3 baths" [ref=f317e1990] [cursor=pointer]:
+                - generic [ref=f317e1991]:
+                  - group "carousel" [ref=f317e1992]:
+                    - generic [ref=f317e1993]:
+                      - list [ref=f317e1994]:
+                        - listitem [aria-hidden] [ref=f317e1995]
+                      - button "previous" [ref=f317e1997]
+                      - button "next" [ref=f317e2001]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f317e2005]
+                - generic [ref=f317e2006]:
+                  - generic [ref=f317e2007]: $350,000
+                  - generic [ref=f317e2009]:
+                    - generic [ref=f317e2010]: 7 beds
+                    - generic [ref=f317e2011]: 3 baths
+                    - generic [ref=f317e2012]:
+                      - generic [ref=f317e2013]: —
+                      - text: sq ft
+                  - link "250 1st St SW, Atlanta, GA 30314" [ref=f317e2014]:
+                    - /url: /GA/Atlanta/250-1st-St-SW-30314/home/24758844
+                  - generic [ref=f317e2015]: Sizable backyard • Atlanta beltline • 6,886 sq ft lot
+              - button "Property at 1017 Ashby Ter NW, Atlanta, GA 30314, 3 beds, 2 baths" [ref=f317e2018] [cursor=pointer]:
+                - generic [ref=f317e2019]:
+                  - group "carousel" [ref=f317e2020]:
+                    - generic [ref=f317e2021]:
+                      - list [ref=f317e2022]:
+                        - listitem [aria-hidden] [ref=f317e2023]
+                      - button "previous" [ref=f317e2025]
+                      - button "next" [ref=f317e2029]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f317e2033]
+                - generic [ref=f317e2034]:
+                  - generic [ref=f317e2035]: $399,999
+                  - generic [ref=f317e2037]:
+                    - generic [ref=f317e2038]: 3 beds
+                    - generic [ref=f317e2039]: 2 baths
+                    - generic [ref=f317e2040]:
+                      - generic [ref=f317e2041]: 1,512
+                      - text: sq ft
+                  - link "1017 Ashby Ter NW, Atlanta, GA 30314" [ref=f317e2042]:
+                    - /url: /GA/Atlanta/1017-Ashby-Ter-NW-30314/home/24862462
+                  - generic [ref=f317e2043]: Hardwood floors • Gray cabinetry • Quartz countertops
+              - button "Property at 2355 Macon Dr SW, Atlanta, GA 30315, 9 beds" [ref=f317e2046] [cursor=pointer]:
+                - generic [ref=f317e2047]:
+                  - group "carousel" [ref=f317e2048]:
+                    - generic [ref=f317e2049]:
+                      - list [ref=f317e2050]:
+                        - listitem [aria-hidden] [ref=f317e2051]
+                      - button "previous" [ref=f317e2053]
+                      - button "next" [ref=f317e2057]
+                  - generic:
+                    - img "Georgia MLS (GAMLS)"
+                - generic [ref=f317e2061]:
+                  - generic [ref=f317e2062]: $624,900
+                  - generic [ref=f317e2064]:
+                    - generic [ref=f317e2065]: 9 beds
+                    - generic [ref=f317e2066]: — baths
+                    - generic [ref=f317e2067]:
+                      - generic [ref=f317e2068]: —
+                      - text: sq ft
+                  - link "2355 Macon Dr SW, Atlanta, GA 30315" [ref=f317e2069]:
+                    - /url: /GA/Atlanta/2355-Macon-Dr-SW-30315/home/24680240
+                  - generic [ref=f317e2070]: Existing triplex • Separate house • Expansive lot
+              - button "Property at 1061 M L King Jr Dr NW, Atlanta, GA 30314" [ref=f317e2073] [cursor=pointer]:
+                - generic [ref=f317e2074]:
+                  - group "carousel" [ref=f317e2075]:
+                    - generic [ref=f317e2076]:
+                      - list [ref=f317e2077]:
+                        - listitem [aria-hidden] [ref=f317e2078]
+                      - button "previous" [ref=f317e2080]
+                      - button "next" [ref=f317e2084]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f317e2088]
+                - generic [ref=f317e2089]:
+                  - generic [ref=f317e2090]: $649,000
+                  - generic [ref=f317e2092]:
+                    - generic [ref=f317e2093]: — beds
+                    - generic [ref=f317e2094]: — baths
+                    - generic [ref=f317e2095]:
+                      - generic [ref=f317e2096]: —
+                      - text: sq ft
+                  - link "1061 M L King Jr Dr NW, Atlanta, GA 30314" [ref=f317e2097]:
+                    - /url: /GA/Atlanta/1061-M-L-K-Jr-Dr-NW-30314/home/24625540
+                  - generic [ref=f317e2098]: Tennis courts • Natatorium • Picnic areas
+              - button "Property at 3250 College St, College Park, GA 30337, 6 beds, 5 baths" [ref=f317e2101] [cursor=pointer]:
+                - generic [ref=f317e2102]:
+                  - group "carousel" [ref=f317e2103]:
+                    - generic [ref=f317e2104]:
+                      - list [ref=f317e2105]:
+                        - listitem [aria-hidden] [ref=f317e2106]
+                      - button "previous" [ref=f317e2108]
+                      - button "next" [ref=f317e2112]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f317e2116]
+                - generic [ref=f317e2117]:
+                  - generic [ref=f317e2118]: $449,900
+                  - generic [ref=f317e2120]:
+                    - generic [ref=f317e2121]: 6 beds
+                    - generic [ref=f317e2122]: 5 baths
+                    - generic [ref=f317e2123]:
+                      - generic [ref=f317e2124]: —
+                      - text: sq ft
+                  - link "3250 College St, College Park, GA 30337" [ref=f317e2125]:
+                    - /url: /GA/College-Park/3250-College-St-30337/home/24574186
+                  - generic [ref=f317e2126]: Private wooded lot • Double pane windows • Central heat and air
+              - button "Property at 200 Meador Way SE, Atlanta, GA 30315, 4 beds, 2 baths" [ref=f317e2129] [cursor=pointer]:
+                - generic [ref=f317e2130]:
+                  - group "carousel" [ref=f317e2131]:
+                    - generic [ref=f317e2132]:
+                      - list [ref=f317e2133]:
+                        - listitem [aria-hidden] [ref=f317e2134]
+                      - button "previous" [ref=f317e2136]
+                      - button "next" [ref=f317e2140]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f317e2144]
+                - generic [ref=f317e2145]:
+                  - generic [ref=f317e2146]: $269,900
+                  - generic [ref=f317e2148]:
+                    - generic [ref=f317e2149]: 4 beds
+                    - generic [ref=f317e2150]: 2 baths
+                    - generic [ref=f317e2151]:
+                      - generic [ref=f317e2152]: —
+                      - text: sq ft
+                  - link "200 Meador Way SE, Atlanta, GA 30315" [ref=f317e2153]:
+                    - /url: /GA/Atlanta/200-Meador-Way-SE-30315/home/24856029
+                  - generic [ref=f317e2154]: Turn key duplex • Updated kitchens • Renovated bathrooms
+            - button "View more homes" [ref=f317e2157] [cursor=pointer]
+        - generic [ref=f317e2159]:
+          - heading "New listings for sale in 30311" [level=2] [ref=f317e2160]
+          - generic [ref=f317e2166]:
+            - button "Property at 3155 Delmar Ln NW, Atlanta, GA 30311, 4 beds, 3 baths" [ref=f317e2168] [cursor=pointer]:
+              - generic [ref=f317e2169]: NEW 17 HRS AGO
+              - generic [ref=f317e2173]:
+                - group "carousel" [ref=f317e2174]:
+                  - generic [ref=f317e2175]:
+                    - list [ref=f317e2176]:
+                      - listitem [aria-hidden] [ref=f317e2177]
+                    - button "previous" [ref=f317e2179]
+                    - button "next" [ref=f317e2183]
+                - generic:
+                  - img "Georgia MLS (GAMLS)"
+              - generic [ref=f317e2187]:
+                - generic [ref=f317e2188]: $269,500
+                - generic [ref=f317e2190]:
+                  - generic [ref=f317e2191]: 4 beds
+                  - generic [ref=f317e2192]: 3 baths
+                  - generic [ref=f317e2193]:
+                    - generic [ref=f317e2194]: 1,600
+                    - text: sq ft
+                - link "3155 Delmar Ln NW, Atlanta, GA 30311" [ref=f317e2195]:
+                  - /url: /GA/Atlanta/3155-Delmar-Ln-NW-30311/home/24688035
+                - generic [ref=f317e2196]: Stunning kitchen • Granite counters • 9,844 sq ft lot
+            - button "Property at 178 Stratford Dr NW, Atlanta, GA 30311, 4 beds, 3 baths" [ref=f317e2199] [cursor=pointer]:
+              - generic [ref=f317e2200]: NEW 19 HRS AGO
+              - generic [ref=f317e2204]:
+                - group "carousel" [ref=f317e2205]:
+                  - generic [ref=f317e2206]:
+                    - list [ref=f317e2207]:
+                      - listitem [aria-hidden] [ref=f317e2208]
+                    - button "previous" [ref=f317e2210]
+                    - button "next" [ref=f317e2214]
+                - img "First Multiple Listing Service (FMLS)" [ref=f317e2218]
+              - generic [ref=f317e2219]:
+                - generic [ref=f317e2220]: $349,990
+                - generic [ref=f317e2222]:
+                  - generic [ref=f317e2223]: 4 beds
+                  - generic [ref=f317e2224]: 3 baths
+                  - generic [ref=f317e2225]:
+                    - generic [ref=f317e2226]: 2,504
+                    - text: sq ft
+                - link "178 Stratford Dr NW, Atlanta, GA 30311" [ref=f317e2227]:
+                  - /url: /GA/Atlanta/178-Stratford-Dr-NW-30311/home/24650941
+                - generic [ref=f317e2228]: New hvac system • New water heater • New appliances
+            - button "Property at 2287 Meadowlane Dr SW, Atlanta, GA 30311, 4 beds, 2 baths" [ref=f317e2231] [cursor=pointer]:
+              - generic [ref=f317e2232]:
+                - generic [ref=f317e2233]: NEW 30 HRS AGO
+                - generic [ref=f317e2236]: FLOOR PLAN
+              - generic [ref=f317e2239]:
+                - group "carousel" [ref=f317e2240]:
+                  - generic [ref=f317e2241]:
+                    - list [ref=f317e2242]:
+                      - listitem [aria-hidden] [ref=f317e2243]
+                    - button "previous" [ref=f317e2245]
+                    - button "next" [ref=f317e2249]
+                - img "First Multiple Listing Service (FMLS)" [ref=f317e2253]
+              - generic [ref=f317e2254]:
+                - generic [ref=f317e2255]: $181,900
+                - generic [ref=f317e2257]:
+                  - generic [ref=f317e2258]: 4 beds
+                  - generic [ref=f317e2259]: 2 baths
+                  - generic [ref=f317e2260]:
+                    - generic [ref=f317e2261]: 1,102
+                    - text: sq ft
+                - link "2287 Meadowlane Dr SW, Atlanta, GA 30311" [ref=f317e2262]:
+                  - /url: /GA/Atlanta/2287-Meadowlane-Dr-SW-30311/home/24651607
+                - generic [ref=f317e2263]: Single story home • Spacious lot • Outdoor enjoyment
+            - button "Property at 1660 SW Stanton Rd Unit 5C, Atlanta, GA 30311, 3 beds, 2.5 baths" [ref=f317e2266] [cursor=pointer]:
+              - generic [ref=f317e2267]:
+                - group "carousel" [ref=f317e2268]:
+                  - generic [ref=f317e2269]:
+                    - list [ref=f317e2270]:
+                      - listitem [aria-hidden] [ref=f317e2271]
+                    - button "previous" [ref=f317e2273]
+                    - button "next" [ref=f317e2277]
+                - img "First Multiple Listing Service (FMLS)" [ref=f317e2281]
+              - generic [ref=f317e2282]:
+                - generic [ref=f317e2283]: $300,000
+                - generic [ref=f317e2285]:
+                  - generic [ref=f317e2286]: 3 beds
+                  - generic [ref=f317e2287]: 2.5 baths
+                  - generic [ref=f317e2288]:
+                    - generic [ref=f317e2289]: 1,280
+                    - text: sq ft
+                - link "1660 SW Stanton Rd Unit 5C, Atlanta, GA 30311" [ref=f317e2290]:
+                  - /url: /GA/Atlanta/1660-Stanton-Rd-SW-30311/unit-5C/home/110127990
+                - generic [ref=f317e2291]: Parking • Built 2007
+            - button "Property at 1978 Dodson Dr SW, Atlanta, GA 30311, 2 beds, 1 bath" [ref=f317e2294] [cursor=pointer]:
+              - generic [ref=f317e2295]:
+                - group "carousel" [ref=f317e2296]:
+                  - generic [ref=f317e2297]:
+                    - list [ref=f317e2298]:
+                      - listitem [aria-hidden] [ref=f317e2299]
+                    - button "previous" [ref=f317e2301]
+                    - button "next" [ref=f317e2305]
+                - generic:
+                  - img "Georgia MLS (GAMLS)"
+              - generic [ref=f317e2309]:
+                - generic [ref=f317e2310]: $109,900
+                - generic [ref=f317e2312]:
+                  - generic [ref=f317e2313]: 2 beds
+                  - generic [ref=f317e2314]: 1 bath
+                  - generic [ref=f317e2315]:
+                    - generic [ref=f317e2316]: 1,144
+                    - text: sq ft
+                - link "1978 Dodson Dr SW, Atlanta, GA 30311" [ref=f317e2317]:
+                  - /url: /GA/Atlanta/1978-Dodson-Dr-SW-30311/home/24720682
+                - generic [ref=f317e2318]: Big lot • Brick fireplace wall • Covered carport
+            - button "Property at 3209 W Manor Cir SW, Atlanta, GA 30311, 3 beds, 2 baths" [ref=f317e2321] [cursor=pointer]:
+              - generic [ref=f317e2322]:
+                - group "carousel" [ref=f317e2323]:
+                  - generic [ref=f317e2324]:
+                    - list [ref=f317e2325]:
+                      - listitem [aria-hidden] [ref=f317e2326]
+                    - button "previous" [ref=f317e2328]
+                    - button "next" [ref=f317e2332]
+                - img "First Multiple Listing Service (FMLS)" [ref=f317e2336]
+              - generic [ref=f317e2337]:
+                - generic [ref=f317e2338]: $349,900
+                - generic [ref=f317e2340]:
+                  - generic [ref=f317e2341]: 3 beds
+                  - generic [ref=f317e2342]: 2 baths
+                  - generic [ref=f317e2343]:
+                    - generic [ref=f317e2344]: 1,389
+                    - text: sq ft
+                - link "3209 W Manor Cir SW, Atlanta, GA 30311" [ref=f317e2345]:
+                  - /url: /GA/Atlanta/3209-W-Manor-Cir-SW-30311/home/24721252
+                - generic [ref=f317e2346]: Renovated kitchen • Large island • Walk-in closet
+            - button "Property at 1599 Boulevard Lorraine SW, Atlanta, GA 30311, 4 beds, 3 baths" [ref=f317e2349] [cursor=pointer]:
+              - generic [ref=f317e2350]: 3D WALKTHROUGH
+              - generic [ref=f317e2354]:
+                - group "carousel" [ref=f317e2355]:
+                  - generic [ref=f317e2356]:
+                    - list [ref=f317e2357]:
+                      - listitem [aria-hidden] [ref=f317e2358]
+                    - button "previous" [ref=f317e2360]
+                    - button "next" [ref=f317e2364]
+                - img "First Multiple Listing Service (FMLS)" [ref=f317e2368]
+              - generic [ref=f317e2369]:
+                - generic [ref=f317e2370]: $339,000
+                - generic [ref=f317e2372]:
+                  - generic [ref=f317e2373]: 4 beds
+                  - generic [ref=f317e2374]: 3 baths
+                  - generic [ref=f317e2375]:
+                    - generic [ref=f317e2376]: 1,850
+                    - text: sq ft
+                - link "1599 Boulevard Lorraine SW, Atlanta, GA 30311" [ref=f317e2377]:
+                  - /url: /GA/Atlanta/1599-Boulevard-Lorraine-SW-30311/home/24642697
+                - generic [ref=f317e2378]: Cozy fireplace • Bright white kitchen • Granite counters
+            - button "Property at 1846 Avon Ave SW, Atlanta, GA 30311, 3 beds, 2 baths" [ref=f317e2381] [cursor=pointer]:
+              - generic [ref=f317e2382]:
+                - group "carousel" [ref=f317e2383]:
+                  - generic [ref=f317e2384]:
+                    - list [ref=f317e2385]:
+                      - listitem [aria-hidden] [ref=f317e2386]
+                    - button "previous" [ref=f317e2388]
+                    - button "next" [ref=f317e2392]
+                - generic:
+                  - img "Georgia MLS (GAMLS)"
+              - generic [ref=f317e2396]:
+                - generic [ref=f317e2397]: $90,000
+                - generic [ref=f317e2399]:
+                  - generic [ref=f317e2400]: 3 beds
+                  - generic [ref=f317e2401]: 2 baths
+                  - generic [ref=f317e2402]:
+                    - generic [ref=f317e2403]: 1,400
+                    - text: sq ft
+                - link "1846 Avon Ave SW, Atlanta, GA 30311" [ref=f317e2404]:
+                  - /url: /GA/Atlanta/1846-Avon-Ave-SW-30311/home/24843958
+                - generic [ref=f317e2405]: 9,583 sq ft lot • Built 1945 • Listed 4 days
+            - button "Property at 960 Lynhurst Dr SW, Atlanta, GA 30311, 2 beds, 1 bath" [ref=f317e2408] [cursor=pointer]:
+              - generic [ref=f317e2409]:
+                - group "carousel" [ref=f317e2410]:
+                  - generic [ref=f317e2411]:
+                    - list [ref=f317e2412]:
+                      - listitem [aria-hidden] [ref=f317e2413]
+                    - button "previous" [ref=f317e2415]
+                    - button "next" [ref=f317e2419]
+                - img "First Multiple Listing Service (FMLS)" [ref=f317e2423]
+              - generic [ref=f317e2424]:
+                - generic [ref=f317e2425]: $175,000
+                - generic [ref=f317e2427]:
+                  - generic [ref=f317e2428]: 2 beds
+                  - generic [ref=f317e2429]: 1 bath
+                  - generic [ref=f317e2430]:
+                    - generic [ref=f317e2431]: 1,490
+                    - text: sq ft
+                - link "960 Lynhurst Dr SW, Atlanta, GA 30311" [ref=f317e2432]:
+                  - /url: /GA/Atlanta/960-Lynhurst-Dr-SW-30311/home/24651015
+                - generic [ref=f317e2433]: Easy access to i-20 • 1.4 acre lot • Built 1948
+        - generic [ref=f317e2437]:
+          - heading "Home values near 1216 Cascade Rd SW" [level=2] [ref=f317e2438]
+          - generic [ref=f317e2439]: Data from public records.
+          - generic [ref=f317e2440]:
+            - generic [ref=f317e2443]:
+              - table [ref=f317e2444]:
+                - rowgroup [ref=f317e2445]:
+                  - row [ref=f317e2446]:
+                    - columnheader [ref=f317e2447]: Address
+                    - columnheader [ref=f317e2448]: Redfin Estimate
+                - rowgroup [ref=f317e2449]:
+                  - row [ref=f317e2450]:
+                    - cell [ref=f317e2451]:
+                      - link [ref=f317e2453] [cursor=pointer]:
+                        - /url: /GA/Atlanta/1965-Cascade-Rd-SW-30311/home/24648331
+                        - text: 1965 Cascade Rd SW
+                        - generic [ref=f317e2454]: Atlanta, GA
+                      - generic [ref=f317e2455]: 3 Beds | 2.5 Baths | 1586 Sq. Ft.
+                    - cell [ref=f317e2456]: $286,437
+                  - row [ref=f317e2457]:
+                    - cell [ref=f317e2458]:
+                      - link [ref=f317e2460] [cursor=pointer]:
+                        - /url: /GA/Atlanta/1210-Cascade-Rd-SW-30311/home/24760860
+                        - text: 1210 Cascade Rd SW
+                        - generic [ref=f317e2461]: Atlanta, GA
+                      - generic [ref=f317e2462]: 4 Beds | 3 Baths | 2220 Sq. Ft.
+                    - cell [ref=f317e2463]: $299,612
+                  - row [ref=f317e2464]:
+                    - cell [ref=f317e2465]:
+                      - link [ref=f317e2467] [cursor=pointer]:
+                        - /url: /GA/Atlanta/1198-Cascade-Rd-SW-30311/home/24848906
+                        - text: 1198 Cascade Rd SW
+                        - generic [ref=f317e2468]: Atlanta, GA
+                      - generic [ref=f317e2469]: 3 Beds | 2 Baths | 1322 Sq. Ft.
+                    - cell [ref=f317e2470]: $300,199
+                  - row [ref=f317e2471]:
+                    - cell [ref=f317e2472]:
+                      - link [ref=f317e2474] [cursor=pointer]:
+                        - /url: /GA/Atlanta/1221-Anchor-Ter-SW-30311/home/24692346
+                        - text: 1221 Anchor Ter SW
+                        - generic [ref=f317e2475]: Atlanta, GA
+                      - generic [ref=f317e2476]: 3 Beds | 1 Baths | 1800 Sq. Ft.
+                    - cell [ref=f317e2477]: $222,887
+                  - row [ref=f317e2478]:
+                    - cell [ref=f317e2479]:
+                      - link [ref=f317e2481] [cursor=pointer]:
+                        - /url: /GA/Atlanta/1224-Centra-Villa-Dr-SW-30311/home/24719416
+                        - text: 1224 Centra Villa Dr SW
+                        - generic [ref=f317e2482]: Atlanta, GA
+                      - generic [ref=f317e2483]: 2 Beds | 1.5 Baths | 1478 Sq. Ft.
+                    - cell [ref=f317e2484]: $221,923
+              - table [ref=f317e2485]:
+                - rowgroup [ref=f317e2486]:
+                  - row [ref=f317e2487]:
+                    - columnheader [ref=f317e2488]: Address
+                    - columnheader [ref=f317e2489]: Redfin Estimate
+                - rowgroup [ref=f317e2490]:
+                  - row [ref=f317e2491]:
+                    - cell [ref=f317e2492]:
+                      - link [ref=f317e2494] [cursor=pointer]:
+                        - /url: /GA/Atlanta/1194-Cascade-Rd-SW-30311/home/24719417
+                        - text: 1194 Cascade Rd SW
+                        - generic [ref=f317e2495]: Atlanta, GA
+                      - generic [ref=f317e2496]: 2 Beds | 1.5 Baths | 1100 Sq. Ft.
+                    - cell [ref=f317e2497]: $164,255
+                  - row [ref=f317e2498]:
+                    - cell [ref=f317e2499]:
+                      - link [ref=f317e2501] [cursor=pointer]:
+                        - /url: /GA/Atlanta/1971-Cascade-Rd-SW-30311/home/24812474
+                        - text: 1971 Cascade Rd SW
+                        - generic [ref=f317e2502]: Atlanta, GA
+                      - generic [ref=f317e2503]: 5 Beds | 2 Baths | 2299 Sq. Ft.
+                    - cell [ref=f317e2504]: $336,182
+                  - row [ref=f317e2505]:
+                    - cell [ref=f317e2506]:
+                      - link [ref=f317e2508] [cursor=pointer]:
+                        - /url: /GA/Atlanta/1188-Cascade-Rd-SW-30311/home/24853965
+                        - text: 1188 Cascade Rd SW
+                        - generic [ref=f317e2509]: Atlanta, GA
+                      - generic [ref=f317e2510]: 4 Beds | 2 Baths | 2000 Sq. Ft.
+                    - cell [ref=f317e2511]: $366,933
+                  - row [ref=f317e2512]:
+                    - cell [ref=f317e2513]:
+                      - link [ref=f317e2515] [cursor=pointer]:
+                        - /url: /GA/Atlanta/1236-Centra-Villa-Dr-SW-30311/home/24718846
+                        - text: 1236 Centra Villa Dr SW
+                        - generic [ref=f317e2516]: Atlanta, GA
+                      - generic [ref=f317e2517]: 3 Beds | 2 Baths | 1668 Sq. Ft.
+                    - cell [ref=f317e2518]: $240,665
+                  - row [ref=f317e2519]:
+                    - cell [ref=f317e2520]:
+                      - link [ref=f317e2522] [cursor=pointer]:
+                        - /url: /GA/Atlanta/1215-Anchor-Ter-SW-30311/home/24760839
+                        - text: 1215 Anchor Ter SW
+                        - generic [ref=f317e2523]: Atlanta, GA
+                      - generic [ref=f317e2524]: "- Beds | 7 Baths | 1822 Sq. Ft."
+                    - cell [ref=f317e2525]: $353,076
+              - table [ref=f317e2526]:
+                - rowgroup [ref=f317e2527]:
+                  - row [ref=f317e2528]:
+                    - columnheader [ref=f317e2529]: Address
+                    - columnheader [ref=f317e2530]: Redfin Estimate
+                - rowgroup [ref=f317e2531]:
+                  - row [ref=f317e2532]:
+                    - cell [ref=f317e2533]:
+                      - link [ref=f317e2535] [cursor=pointer]:
+                        - /url: /GA/Atlanta/1958-Cascade-Rd-SW-30311/home/24719418
+                        - text: 1958 Cascade Rd SW
+                        - generic [ref=f317e2536]: Atlanta, GA
+                      - generic [ref=f317e2537]: 3 Beds | 3 Baths | 2267 Sq. Ft.
+                    - cell [ref=f317e2538]: $395,937
+                  - row [ref=f317e2539]:
+                    - cell [ref=f317e2540]:
+                      - link [ref=f317e2542] [cursor=pointer]:
+                        - /url: /GA/Atlanta/1975-Cascade-Rd-SW-30311/home/24822449
+                        - text: 1975 Cascade Rd SW
+                        - generic [ref=f317e2543]: Atlanta, GA
+                      - generic [ref=f317e2544]: 3 Beds | 1.5 Baths | 1350 Sq. Ft.
+                    - cell [ref=f317e2545]: $153,788
+                  - row [ref=f317e2546]:
+                    - cell [ref=f317e2547]:
+                      - link [ref=f317e2549] [cursor=pointer]:
+                        - /url: /GA/Atlanta/1184-Cascade-Rd-SW-30311/home/24859960
+                        - text: 1184 Cascade Rd SW
+                        - generic [ref=f317e2550]: Atlanta, GA
+                      - generic [ref=f317e2551]: 4 Beds | 2 Baths | 1684 Sq. Ft.
+                    - cell [ref=f317e2552]: $378,448
+                  - row [ref=f317e2553]:
+                    - cell [ref=f317e2554]:
+                      - link [ref=f317e2556] [cursor=pointer]:
+                        - /url: /GA/Atlanta/1242-Centra-Villa-Dr-SW-30311/home/24718848
+                        - text: 1242 Centra Villa Dr SW
+                        - generic [ref=f317e2557]: Atlanta, GA
+                      - generic [ref=f317e2558]: 2 Beds | 2 Baths | 1492 Sq. Ft.
+                    - cell [ref=f317e2559]: $260,057
+                  - row [ref=f317e2560]:
+                    - cell [ref=f317e2561]:
+                      - link [ref=f317e2563] [cursor=pointer]:
+                        - /url: /GA/Atlanta/1235-Anchor-Ter-SW-30311/home/24760847
+                        - text: 1235 Anchor Ter SW
+                        - generic [ref=f317e2564]: Atlanta, GA
+                      - generic [ref=f317e2565]: 2 Beds | 2 Baths | 1801 Sq. Ft.
+                    - cell [ref=f317e2566]: $275,639
+            - button "Show all content" [ref=f317e2569] [cursor=pointer]: Show more
+      - generic [ref=f317e2576]:
+        - text: Property information provided by FMLS when last listed in 2009.
+        - generic [ref=f317e2577]: This data may not match public records.
+        - text: Learn more.
+      - generic [ref=f317e2580]:
+        - heading "More real estate resources" [level=2] [ref=f317e2581]
+        - navigation "Breadcrumbs" [ref=f317e2582]:
+          - list [ref=f317e2583]:
+            - listitem [ref=f317e2584]:
+              - link "Redfin" [ref=f317e2585] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f317e2589]:
+              - link "Georgia" [ref=f317e2590] [cursor=pointer]:
+                - /url: /state/Georgia
+            - listitem [ref=f317e2594]:
+              - link "Atlanta" [ref=f317e2595] [cursor=pointer]:
+                - /url: /city/30756/GA/Atlanta
+            - listitem [ref=f317e2599]:
+              - link "Cascade Avenue" [ref=f317e2600] [cursor=pointer]:
+                - /url: /neighborhood/147254/GA/Atlanta/Cascade-Avenue
+            - listitem [ref=f317e2604]: 1216 Cascade Rd SW, Atlanta, GA 30311
+        - tablist [ref=f317e2606]:
+          - tab "Cities" [ref=f317e2607] [cursor=pointer]
+          - tab "Neighborhoods" [ref=f317e2609] [cursor=pointer]
+          - tab "Zip Codes" [ref=f317e2611] [cursor=pointer]
+          - tab "Popular Searches" [ref=f317e2613] [cursor=pointer]
+          - tab "Homes for rent" [ref=f317e2615] [cursor=pointer]
+        - tabpanel "Cities" [ref=f317e2618]:
+          - list [ref=f317e2619]:
+            - listitem [ref=f317e2620]:
+              - link "East Point homes for sale" [ref=f317e2621] [cursor=pointer]:
+                - /url: /city/6614/GA/East-Point
+            - listitem [ref=f317e2622]:
+              - link "South Fulton homes for sale" [ref=f317e2623] [cursor=pointer]:
+                - /url: /city/37159/GA/South-Fulton
+            - listitem [ref=f317e2624]:
+              - link "College Park homes for sale" [ref=f317e2625] [cursor=pointer]:
+                - /url: /city/30767/GA/College-Park
+            - listitem [ref=f317e2626]:
+              - link "Hapeville homes for sale" [ref=f317e2627] [cursor=pointer]:
+                - /url: /city/9280/GA/Hapeville
+            - listitem [ref=f317e2628]:
+              - link "Mableton homes for sale" [ref=f317e2629] [cursor=pointer]:
+                - /url: /city/24344/GA/Mableton
+            - listitem [ref=f317e2630]:
+              - link "Austell homes for sale" [ref=f317e2631] [cursor=pointer]:
+                - /url: /city/30761/GA/Austell
+            - listitem [ref=f317e2632]:
+              - link "Smyrna homes for sale" [ref=f317e2633] [cursor=pointer]:
+                - /url: /city/18261/GA/Smyrna
+            - listitem [ref=f317e2634]:
+              - link "Conley homes for sale" [ref=f317e2635] [cursor=pointer]:
+                - /url: /city/22317/GA/Conley
+            - listitem [ref=f317e2636]:
+              - link "Forest Park homes for sale" [ref=f317e2637] [cursor=pointer]:
+                - /url: /city/7798/GA/Forest-Park
+            - listitem [ref=f317e2638]:
+              - link "Gresham Park homes for sale" [ref=f317e2639] [cursor=pointer]:
+                - /url: /city/23377/GA/Gresham-Park
+            - listitem [ref=f317e2640]:
+              - link "Druid Hills homes for sale" [ref=f317e2641] [cursor=pointer]:
+                - /url: /city/22660/GA/Druid-Hills
+            - listitem [ref=f317e2642]:
+              - link "Lithia Springs homes for sale" [ref=f317e2643] [cursor=pointer]:
+                - /url: /city/24246/GA/Lithia-Springs
+            - listitem [ref=f317e2644]:
+              - link "Decatur homes for sale" [ref=f317e2645] [cursor=pointer]:
+                - /url: /city/5684/GA/Decatur
+            - listitem [ref=f317e2646]:
+              - link "Union City homes for sale" [ref=f317e2647] [cursor=pointer]:
+                - /url: /city/19747/GA/Union-City
+            - listitem [ref=f317e2648]:
+              - link "Douglasville homes for sale" [ref=f317e2649] [cursor=pointer]:
+                - /url: /city/6147/GA/Douglasville
+            - listitem [ref=f317e2650]:
+              - link "Candler-McAfee homes for sale" [ref=f317e2651] [cursor=pointer]:
+                - /url: /city/21903/GA/Candler-McAfee
+            - listitem [ref=f317e2652]:
+              - link "North Druid Hills homes for sale" [ref=f317e2653] [cursor=pointer]:
+                - /url: /city/24918/GA/North-Druid-Hills
+            - listitem [ref=f317e2654]:
+              - link "Vinings homes for sale" [ref=f317e2655] [cursor=pointer]:
+                - /url: /city/26520/GA/Vinings
+            - listitem [ref=f317e2656]:
+              - link "Panthersville homes for sale" [ref=f317e2657] [cursor=pointer]:
+                - /url: /city/25119/GA/Panthersville
+            - listitem [ref=f317e2658]:
+              - link "Riverdale homes for sale" [ref=f317e2659] [cursor=pointer]:
+                - /url: /city/16777/GA/Riverdale
+  - generic [ref=f317e2662]:
+    - generic [ref=f317e2663]:
+      - paragraph [ref=f317e2664]: Join us
+      - link "Become an Agent" [ref=f317e2666] [cursor=pointer]:
+        - /url: https://careers.redfin.com/real-estate
+      - link "Get referrals" [ref=f317e2668] [cursor=pointer]:
+        - /url: /partners
+      - link "Careers" [ref=f317e2670] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/
+      - generic [ref=f317e2671]:
+        - paragraph [ref=f317e2672]: Find homes faster
+        - link [ref=f317e2674] [cursor=pointer]:
+          - /url: https://redfin.onelink.me/iy7h/wk66abnm
+          - img "Download the Redfin App on the Apple App Store" [ref=f317e2675]
+        - link [ref=f317e2677] [cursor=pointer]:
+          - /url: https://redfin.onelink.me/iy7h/wk66abnm
+          - img "Download the Redfin App from the Google Play Store" [ref=f317e2678]
+    - generic [ref=f317e2679]:
+      - paragraph [ref=f317e2680]: About us
+      - link "Why Redfin?" [ref=f317e2682] [cursor=pointer]:
+        - /url: /why-redfin
+      - link "Community Impact" [ref=f317e2684] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/culture/community
+      - link "Inclusion" [ref=f317e2686] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/culture/inclusion
+      - link "Culture" [ref=f317e2688] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/culture/philosophies
+      - link "Press" [ref=f317e2690] [cursor=pointer]:
+        - /url: "/news/press-center/"
+      - link "Investors" [ref=f317e2692] [cursor=pointer]:
+        - /url: https://ir.rocketcompanies.com/
+      - link "Blog" [ref=f317e2694] [cursor=pointer]:
+        - /url: "/blog/"
+      - link "Real Estate News" [ref=f317e2696] [cursor=pointer]:
+        - /url: "/news/"
+    - generic [ref=f317e2697]:
+      - paragraph [ref=f317e2698]: Find us
+      - generic [ref=f317e2699]:
+        - link "Contact Us" [ref=f317e2701] [cursor=pointer]:
+          - /url: /about/contact-us
+        - link "Help Center" [ref=f317e2703] [cursor=pointer]:
+          - /url: https://support.redfin.com/hc/en-us
+        - button "Advertise" [ref=f317e2706] [cursor=pointer]
+      - list [ref=f317e2708]:
+        - listitem [ref=f317e2709]:
+          - link "Redfin Facebook" [ref=f317e2710] [cursor=pointer]:
+            - /url: https://www.facebook.com/redfin
+        - listitem [ref=f317e2715]:
+          - link "Redfin Twitter" [ref=f317e2716] [cursor=pointer]:
+            - /url: https://twitter.com/Redfin
+        - listitem [ref=f317e2720]:
+          - link "Redfin TikTok" [ref=f317e2721] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@redfinrealestate
+        - listitem [ref=f317e2725]:
+          - link "Redfin Instagram" [ref=f317e2726] [cursor=pointer]:
+            - /url: https://www.instagram.com/redfinrealestate/
+      - paragraph [ref=f317e2730]: Subsidiaries
+      - generic [ref=f317e2731]:
+        - link "Rent." [ref=f317e2733] [cursor=pointer]:
+          - /url: https://www.rent.com/
+        - link "ApartmentGuide" [ref=f317e2735] [cursor=pointer]:
+          - /url: https://www.apartmentguide.com/
+      - paragraph [ref=f317e2736]: Affiliated Business
+      - generic [ref=f317e2737]:
+        - link "Rocket Close" [ref=f317e2739] [cursor=pointer]:
+          - /url: https://www.rocketclose.com/
+        - link "Rocket Mortgage" [ref=f317e2741] [cursor=pointer]:
+          - /url: https://www.rocketmortgage.com/
+      - generic [ref=f317e2742]:
+        - paragraph [ref=f317e2743]: Countries
+        - paragraph [ref=f317e2744]:
+          - generic [ref=f317e2745]:
+            - img "US flag" [ref=f317e2746]
+            - text: United States
+        - paragraph [ref=f317e2747]:
+          - link [ref=f317e2748] [cursor=pointer]:
+            - /url: https://www.redfin.ca/
+            - img "Canadian flag" [ref=f317e2749]
+            - text: Canada
+    - generic [ref=f317e2751]:
+      - paragraph [ref=f317e2752]: "Copyright: © 2026 Redfin. All rights reserved."
+      - paragraph [ref=f317e2753]:
+        - text: "Updated September 2025: By searching, you agree to the"
+        - link "Terms of Use" [ref=f317e2754] [cursor=pointer]:
+          - /url: /about/terms-of-use
+        - text: ", and"
+        - link "Privacy Policy" [ref=f317e2755] [cursor=pointer]:
+          - /url: /about/privacy-policy
+        - text: .
+      - paragraph [ref=f317e2756]:
+        - link "Do not sell or share my personal information" [ref=f317e2757] [cursor=pointer]:
+          - /url: /about/privacy/cookie
+        - text: .
+      - paragraph [ref=f317e2758]: REDFIN and all REDFIN variants, WALK SCORE, and the R logos, are trademarks of Redfin Corporation, registered or pending in the USPTO.
+      - paragraph [ref=f317e2759]:
+        - link "Redfin Brokerage Licenses" [ref=f317e2760] [cursor=pointer]:
+          - /url: https://ssl.cdn-redfin.com/vLATEST/images/brokerage-licenses/State_Brokerage_License_Numbers.pdf
+      - paragraph [ref=f317e2761]: "California DRE #01521930"
+      - paragraph [ref=f317e2762]:
+        - text: Redfin is licensed to do business in New York as Redfin Real Estate.
+        - link "NY Standard Operating Procedures" [ref=f317e2763] [cursor=pointer]:
+          - /url: https://redfin.widen.net/s/c2njc52hnk/redfin_new-york-standardized-operating-procedures
+      - paragraph [ref=f317e2764]:
+        - text: New Mexico
+        - link "New Mexico Real Estate Licenses" [ref=f317e2765] [cursor=pointer]:
+          - /url: https://ssl.cdn-redfin.com/vLATEST/images/nm-licenses/redfin_new_mexico_licenses.pdf
+          - text: Real Estate Licenses
+      - paragraph [ref=f317e2766]:
+        - text: "TREC:"
+        - link "Info About Brokerage Services" [ref=f317e2767] [cursor=pointer]:
+          - /url: https://ssl.cdn-redfin.com/vLATEST/images/about/ibs-statement/texas.pdf
+        - text: ","
+        - link "Consumer Protection Notice" [ref=f317e2768] [cursor=pointer]:
+          - /url: https://www.trec.texas.gov/forms/consumer-protection-notice
+      - paragraph [ref=f317e2769]:
+        - text: "All mortgage lending products and information are provided by Rocket Mortgage, LLC | NMLS #3030;"
+        - link "www.NMLSConsumerAccess.org" [ref=f317e2770] [cursor=pointer]:
+          - /url: https://www.nmlsconsumeraccess.org/
+        - text: .
+        - link "Licensed in 50 states" [ref=f317e2771] [cursor=pointer]:
+          - /url: https://www.rocketmortgage.com/legal/disclosures-licenses
+        - text: . This site is not authorized by the New York State Department of Financial Services for mortgage solicitation or loan applications activities related to properties located in the State of New York.
+      - paragraph [ref=f317e2772]: Redfin Corporation is an affiliated business of Rocket Limited Partnership. Each company, and their subsidiaries, are separate legal entities operated and managed through its own management and governance structures.
+      - paragraph [ref=f317e2773]:
+        - text: If you are using a screen reader, or having trouble reading this website, please call Redfin Customer Support for help at
+        - link "1-844-759-7732" [ref=f317e2774] [cursor=pointer]:
+          - /url: tel:1-844-759-7732
+        - text: .
+      - paragraph [ref=f317e2775]:
+        - link [ref=f317e2777] [cursor=pointer]:
+          - /url: /about/terms-of-use#Equal_Housing_Opportunity
+          - img "Equal Housing Opportunity" [ref=f317e2778]
+        - generic [ref=f317e2779]:
+          - text: REDFIN IS COMMITTED TO AND ABIDES BY THE FAIR HOUSING ACT AND EQUAL OPPORTUNITY ACT. READ REDFIN'S
+          - link "FAIR HOUSING POLICY" [ref=f317e2780] [cursor=pointer]:
+            - /url: /about/fair-housing-policy
+          - text: AND THE
+          - link "NEW YORK STATE FAIR HOUSING NOTICE" [ref=f317e2781] [cursor=pointer]:
+            - /url: https://www.dos.ny.gov/licensing/docs/FairHousingNotice_new.pdf
+          - text: .
+    - generic [ref=f317e2783]:
+      - text: GreatSchools Ratings provided by
+      - link "GreatSchools.org" [ref=f317e2784] [cursor=pointer]:
+        - /url: http://www.greatschools.org/
+      - text: .

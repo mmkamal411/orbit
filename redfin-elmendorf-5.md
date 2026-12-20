@@ -1,0 +1,1824 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e5]:
+    - banner [ref=f1e6]:
+      - generic [ref=f1e7]:
+        - button "Redfin Homepage Link" [ref=f1e9] [cursor=pointer]
+        - generic [ref=f1e19]:
+          - searchbox "Search for properties" [disabled] [ref=f1e21]
+          - button "submit search" [disabled] [ref=f1e22]
+      - generic [ref=f1e26]:
+        - button "Join / Sign in" [ref=f1e28] [cursor=pointer]
+        - button "Redfin Navigation Menu" [ref=f1e30] [cursor=pointer]
+    - generic:
+      - generic [ref=f1e36]:
+        - link [ref=f1e37] [cursor=pointer]:
+          - /url: /
+        - button [ref=f1e43] [cursor=pointer]
+      - generic [ref=f1e48]:
+        - button [ref=f1e50] [cursor=pointer]: Join / Sign in
+        - separator [ref=f1e51]
+        - searchbox [disabled] [ref=f1e60]
+        - list [ref=f1e61]:
+          - listitem [ref=f1e62]:
+            - button [ref=f1e63] [cursor=pointer]:
+              - generic [ref=f1e64]: Buy
+          - listitem [ref=f1e68]:
+            - button [ref=f1e69] [cursor=pointer]:
+              - generic [ref=f1e70]: Rent
+          - listitem [ref=f1e74]:
+            - button [ref=f1e75] [cursor=pointer]:
+              - generic [ref=f1e76]: Sell
+          - listitem [ref=f1e80]:
+            - button [ref=f1e81] [cursor=pointer]:
+              - generic [ref=f1e82]: Mortgage
+          - listitem [ref=f1e86]:
+            - button [ref=f1e87] [cursor=pointer]:
+              - generic [ref=f1e88]: Real estate agents
+        - link [ref=f1e93] [cursor=pointer]:
+          - /url: https://redfin.onelink.me/iy7h
+          - generic [ref=f1e104]:
+            - generic [ref=f1e105]: Explore homes easier in the app
+            - generic [ref=f1e106]: (1.3M+)
+  - generic [ref=f1e129]:
+    - tablist [ref=f1e131]:
+      - tab [ref=f1e132] [cursor=pointer]:
+        - link "Search" [ref=f1e134]:
+          - /url: "#"
+      - tab "Overview" [ref=f1e139] [cursor=pointer]
+      - tab "Sale & tax history" [ref=f1e141] [cursor=pointer]
+      - tab "Property details" [ref=f1e143] [cursor=pointer]
+      - tab "Neighborhood" [ref=f1e145] [cursor=pointer]
+      - tab "Climate" [ref=f1e147] [cursor=pointer]
+    - generic [ref=f1e150]:
+      - button "Favorite this home" [ref=f1e153] [cursor=pointer]: Favorite
+      - button "Edit Facts" [ref=f1e160] [cursor=pointer]
+      - button "Share" [ref=f1e167] [cursor=pointer]
+  - generic [ref=f1e172]:
+    - button "OFF MARKET 962 Glenverness Dr Street View Redesign" [ref=f1e176]:
+      - generic [ref=f1e179]:
+        - generic [ref=f1e180]: OFF MARKET
+        - img "962 Glenverness Dr" [ref=f1e185] [cursor=pointer]
+      - generic [ref=f1e186]:
+        - button "Street View" [ref=f1e188] [cursor=pointer]
+        - button "Redesign" [ref=f1e194] [cursor=pointer]
+    - generic [ref=f1e199]:
+      - generic [ref=f1e200]:
+        - generic [ref=f1e205]:
+          - generic [ref=f1e206]:
+            - generic [ref=f1e207]: Off market - Sold Sep 2018 for $625K
+            - generic [ref=f1e213]:
+              - generic [ref=f1e214]:
+                - generic [ref=f1e215]:
+                  - generic [ref=f1e216]: $1,056,297
+                  - generic [ref=f1e218]:
+                    - generic [ref=f1e219]:
+                      - generic [ref=f1e220]: Est. refi payment
+                      - generic [ref=f1e221]:
+                        - generic [ref=f1e222]: $2,988
+                        - text: /mo
+                      - link [ref=f1e223] [cursor=pointer]
+                    - button "See my rate ❯" [ref=f1e228] [cursor=pointer]
+                - generic [ref=f1e229]:
+                  - generic [ref=f1e230]:
+                    - generic [ref=f1e231]: "4"
+                    - generic [ref=f1e232]: bd
+                  - generic [ref=f1e233]: •
+                  - link "4 ba" [ref=f1e236] [cursor=pointer]
+                  - generic [ref=f1e237]: •
+                  - generic [ref=f1e238]:
+                    - generic [ref=f1e239]: 4,774
+                    - generic [ref=f1e240]: sq ft
+              - heading "962 Glenverness Dr, Marietta, GA 30068" [level=1] [ref=f1e243]
+          - button [ref=f1e244] [cursor=pointer]:
+            - img "map-entry" [ref=f1e245]
+        - generic [ref=f1e253]:
+          - button "Claim home Claim home to manage this property" [ref=f1e255] [cursor=pointer]:
+            - generic [ref=f1e256]:
+              - text: Claim home
+              - generic [ref=f1e257]: Claim home to manage this property
+          - generic [ref=f1e259]:
+            - button "View dashboard" [ref=f1e260] [cursor=pointer]
+            - button "Edit facts" [ref=f1e266] [cursor=pointer]
+        - generic [ref=f1e274]:
+          - heading "About this home" [level=2] [ref=f1e275]
+          - generic [ref=f1e277]:
+            - paragraph [ref=f1e286]: $16k under appraised value! Main floor includes light, bright gourmet kitchen w walk-in pantry, butler pantry, breakfast bar & open to 2 story living rm. Separate formal dining rm, large office with built-ins, full bathroom & main floor bedrm. 2car garage with direct access to the kitchen. Over-sized master suite with two-sided gas fireplace & sitting room/office. Master bathrm included a soaking tub, sep shower, double vanities & large custom closet. 2 add'l large bedrms & bathrm upstairs. Full basement - sauna, wine cellar. Double deck & platform overlooking lake.
+            - generic [ref=f1e291]:
+              - generic [ref=f1e297]:
+                - generic [ref=f1e298]: Single-family
+                - generic [ref=f1e299]: Property Type
+              - generic [ref=f1e305]:
+                - generic [ref=f1e306]: "1994"
+                - generic [ref=f1e307]: Year Built
+              - generic [ref=f1e313]:
+                - generic [ref=f1e314]: 0.45 acres
+                - generic [ref=f1e315]: Lot Size
+              - generic [ref=f1e321]:
+                - generic [ref=f1e322]: $221
+                - generic [ref=f1e323]: Est. Price/Sq.Ft.
+              - generic [ref=f1e330]:
+                - generic [ref=f1e331]: 2 car garage
+                - generic [ref=f1e332]: Parking
+            - generic [ref=f1e335]:
+              - generic [ref=f1e339]:
+                - generic [ref=f1e340]: Listed by KAREN ANDERSON
+                - generic [ref=f1e341]: • Dorsey Alston Realtors
+              - generic [ref=f1e346]:
+                - generic [ref=f1e347]: Bought with Katherine Chiucchini
+                - generic [ref=f1e348]: • Keller Williams Realty Atl Perimeter
+              - generic [ref=f1e352]:
+                - text: "Source:"
+                - generic [ref=f1e353]: FMLS
+                - generic [ref=f1e354]: "#6032536"
+                - button [ref=f1e355]:
+                  - img "Listing provided courtesy of First Multiple Listing Service (FMLS)" [ref=f1e356]
+        - generic [ref=f1e359]:
+          - heading "Redfin Estimate" [level=2] [ref=f1e360]
+          - generic [ref=f1e362]:
+            - generic [ref=f1e363]:
+              - generic [ref=f1e364]: $1,056,297
+              - generic [ref=f1e367]:
+                - generic [ref=f1e368]:
+                  - generic [ref=f1e369]: $431K
+                  - text: since sold in September 2018
+                - generic [ref=f1e373]:
+                  - generic [ref=f1e374]: $6,000
+                  - text: since November
+            - generic [ref=f1e378]:
+              - tablist [ref=f1e380]:
+                - tab "Recently sold homes" [ref=f1e381] [cursor=pointer]
+                - tab "Estimate history" [ref=f1e388] [cursor=pointer]
+                - tab "Homes for sale" [ref=f1e394] [cursor=pointer]
+              - generic [ref=f1e403]:
+                - generic [ref=f1e404]:
+                  - paragraph [ref=f1e406]:
+                    - text: This home's estimate is
+                    - strong [ref=f1e407]: 9.8%
+                    - text: higher than the average sale price ($962K) of 6 comparable homes.
+                  - group "View mode" [ref=f1e408]:
+                    - button "Home cards view" [pressed] [ref=f1e409] [cursor=pointer]
+                    - button "Table view" [ref=f1e410] [cursor=pointer]
+                - generic [ref=f1e412]:
+                  - group "carousel" [ref=f1e414]:
+                    - generic [ref=f1e415]:
+                      - list [ref=f1e416]:
+                        - listitem [aria-hidden] [ref=f1e417]:
+                          - button [ref=f1e419] [cursor=pointer]:
+                            - generic [ref=f1e420]: SOLD SEP 18, 2026
+                            - group [ref=f1e425]:
+                              - list [ref=f1e427]:
+                                - listitem [aria-hidden] [ref=f1e428]:
+                                  - link [aria-hidden] [ref=f1e430]:
+                                    - /url: /GA/Marietta/1236-Riversound-Ct-30068/home/25295585
+                            - generic [ref=f1e431]:
+                              - generic [ref=f1e432]:
+                                - generic [ref=f1e433]: $870,000
+                                - generic [ref=f1e435]: A
+                              - generic [ref=f1e437]:
+                                - generic [ref=f1e438]: 4 beds
+                                - generic [ref=f1e439]: 3.5 baths
+                                - generic [ref=f1e440]:
+                                  - generic [ref=f1e441]: 4,273
+                                  - text: sq ft
+                              - link [ref=f1e442]:
+                                - /url: /GA/Marietta/1236-Riversound-Ct-30068/home/25295585
+                                - text: 1236 Riversound Ct, Marietta, GA 30068
+                        - listitem [aria-hidden] [ref=f1e443]:
+                          - button [ref=f1e445] [cursor=pointer]:
+                            - generic [ref=f1e446]: SOLD SEP 4, 2026
+                            - group [ref=f1e451]:
+                              - list [ref=f1e453]:
+                                - listitem [aria-hidden] [ref=f1e454]:
+                                  - link [aria-hidden] [ref=f1e456]:
+                                    - /url: /GA/Marietta/801-Bedford-Oaks-Dr-30068/home/25306048
+                            - generic [ref=f1e457]:
+                              - generic [ref=f1e458]:
+                                - generic [ref=f1e459]: $845,000
+                                - generic [ref=f1e461]: B
+                              - generic [ref=f1e463]:
+                                - generic [ref=f1e464]: 4 beds
+                                - generic [ref=f1e465]: 4 baths
+                                - generic [ref=f1e466]:
+                                  - generic [ref=f1e467]: 4,165
+                                  - text: sq ft
+                              - link [ref=f1e468]:
+                                - /url: /GA/Marietta/801-Bedford-Oaks-Dr-30068/home/25306048
+                                - text: 801 Bedford Oaks Dr, Marietta, GA 30068
+                        - listitem [aria-hidden] [ref=f1e469]:
+                          - button [ref=f1e471] [cursor=pointer]:
+                            - generic [ref=f1e472]: SOLD JUN 30, 2026
+                            - group [ref=f1e477]:
+                              - list [ref=f1e479]:
+                                - listitem [aria-hidden] [ref=f1e480]:
+                                  - link [aria-hidden] [ref=f1e482]:
+                                    - /url: /GA/Marietta/889-Waterford-Grn-30068/home/25328365
+                            - generic [ref=f1e483]:
+                              - generic [ref=f1e484]:
+                                - generic [ref=f1e485]: $1,000,000
+                                - generic [ref=f1e487]: C
+                              - generic [ref=f1e489]:
+                                - generic [ref=f1e490]: 4 beds
+                                - generic [ref=f1e491]: 5.5 baths
+                                - generic [ref=f1e492]:
+                                  - generic [ref=f1e493]: 4,954
+                                  - text: sq ft
+                              - link [ref=f1e494]:
+                                - /url: /GA/Marietta/889-Waterford-Grn-30068/home/25328365
+                                - text: 889 Waterford Grn, Marietta, GA 30068
+                        - listitem [aria-hidden] [ref=f1e495]:
+                          - button [ref=f1e497] [cursor=pointer]:
+                            - generic [ref=f1e498]: SOLD AUG 24, 2026
+                            - group [ref=f1e503]:
+                              - list [ref=f1e505]:
+                                - listitem [aria-hidden] [ref=f1e506]:
+                                  - link [aria-hidden] [ref=f1e508]:
+                                    - /url: /GA/Marietta/1346-Waterford-Green-Close-30068/home/25328377
+                            - generic [ref=f1e509]:
+                              - generic [ref=f1e510]:
+                                - generic [ref=f1e511]: $1,020,000
+                                - generic [ref=f1e513]: D
+                              - generic [ref=f1e515]:
+                                - generic [ref=f1e516]: 5 beds
+                                - generic [ref=f1e517]: 4.5 baths
+                                - generic [ref=f1e518]:
+                                  - generic [ref=f1e519]: 6,394
+                                  - text: sq ft
+                              - link [ref=f1e520]:
+                                - /url: /GA/Marietta/1346-Waterford-Green-Close-30068/home/25328377
+                                - text: 1346 Waterford Green Close NE, Marietta, GA 30068
+                        - listitem [aria-hidden] [ref=f1e521]:
+                          - button [ref=f1e523] [cursor=pointer]:
+                            - generic [ref=f1e524]: SOLD OCT 29, 2026
+                            - group [ref=f1e529]:
+                              - list [ref=f1e531]:
+                                - listitem [aria-hidden] [ref=f1e532]:
+                                  - link [aria-hidden] [ref=f1e534]:
+                                    - /url: /GA/Marietta/907-Forest-Pond-Dr-30068/home/25456816
+                            - generic [ref=f1e535]:
+                              - generic [ref=f1e536]:
+                                - generic [ref=f1e537]: $855,000
+                                - generic [ref=f1e539]: E
+                              - generic [ref=f1e541]:
+                                - generic [ref=f1e542]: 5 beds
+                                - generic [ref=f1e543]: 3.5 baths
+                                - generic [ref=f1e544]:
+                                  - generic [ref=f1e545]: 4,215
+                                  - text: sq ft
+                              - link [ref=f1e546]:
+                                - /url: /GA/Marietta/907-Forest-Pond-Dr-30068/home/25456816
+                                - text: 907 Forest Pond Dr, Marietta, GA 30068
+                        - listitem [aria-hidden] [ref=f1e547]:
+                          - button [ref=f1e549] [cursor=pointer]:
+                            - generic [ref=f1e550]: SOLD NOV 17, 2026
+                            - group [ref=f1e555]:
+                              - list [ref=f1e557]:
+                                - listitem [aria-hidden] [ref=f1e558]:
+                                  - link [aria-hidden] [ref=f1e560]:
+                                    - /url: /GA/Marietta/1572-Asheforde-Dr-30068/home/25487586
+                            - generic [ref=f1e561]:
+                              - generic [ref=f1e562]:
+                                - generic [ref=f1e563]: $1,180,000
+                                - generic [ref=f1e565]: F
+                              - generic [ref=f1e567]:
+                                - generic [ref=f1e568]: 5 beds
+                                - generic [ref=f1e569]: 4.5 baths
+                                - generic [ref=f1e570]:
+                                  - generic [ref=f1e571]: 5,561
+                                  - text: sq ft
+                              - link [ref=f1e572]:
+                                - /url: /GA/Marietta/1572-Asheforde-Dr-30068/home/25487586
+                                - text: 1572 Asheforde Dr, Marietta, GA 30068
+                      - button "next" [ref=f1e573] [cursor=pointer]
+                  - button [aria-hidden] [ref=f1e578]
+            - generic [ref=f1e579]:
+              - generic [ref=f1e580]: Claim this home to receive a free report every month with insights on the changing estimate.
+              - button "I own 962 Glenverness Dr" [ref=f1e582] [cursor=pointer]
+        - generic [ref=f1e585]:
+          - heading "Earn from this home" [level=2] [ref=f1e586]
+          - generic [ref=f1e587]:
+            - generic [ref=f1e588]:
+              - generic [ref=f1e589]: Sell
+              - generic [ref=f1e594]:
+                - generic [ref=f1e595]:
+                  - generic [ref=f1e596]: $578,581
+                  - generic [ref=f1e597]: Est. take-home
+                - paragraph [ref=f1e598]: List your home with Redfin and save $10,563
+                - button "See full breakdown" [ref=f1e599] [cursor=pointer]
+            - generic [ref=f1e604]:
+              - generic [ref=f1e605]: Refinance
+              - generic [ref=f1e612]:
+                - generic [ref=f1e613]:
+                  - generic [ref=f1e614]: $0
+                  - generic [ref=f1e615]: Est. cash available
+                - paragraph [ref=f1e616]: Get cash now or lower your monthly rate
+                - button "Compare options" [ref=f1e617] [cursor=pointer]
+            - generic [ref=f1e622]:
+              - generic [ref=f1e623]: Rent
+              - generic [ref=f1e629]:
+                - generic [ref=f1e630]:
+                  - generic [ref=f1e631]: $4,339/mo
+                  - generic [ref=f1e632]: Redfin rental estimate
+                - paragraph [ref=f1e633]: List your home for rent
+                - button "See nearby rentals" [ref=f1e634] [cursor=pointer]
+        - generic [ref=f1e641]:
+          - heading "Market trends in 30068, GA" [level=2] [ref=f1e642]
+          - generic [ref=f1e643]:
+            - generic [ref=f1e644]:
+              - paragraph [ref=f1e645]: Last updated November 2026
+              - generic [ref=f1e646]:
+                - generic [ref=f1e648]:
+                  - generic [ref=f1e649]:
+                    - paragraph [ref=f1e650]: Buyer's Market
+                    - paragraph [ref=f1e659]: Seller's Market
+                  - paragraph [ref=f1e660]:
+                    - link "Seller's market" [ref=f1e661] [cursor=pointer]
+                - generic [ref=f1e662]:
+                  - generic [ref=f1e663]:
+                    - generic [ref=f1e664]: Sale-to-list price
+                    - generic [ref=f1e665]:
+                      - generic [ref=f1e666]: 97.1%
+                      - paragraph [ref=f1e667]:
+                        - generic [ref=f1e671]: 0.2%
+                        - generic [ref=f1e672]: MoM
+                  - generic [ref=f1e673]:
+                    - generic [ref=f1e674]: Median sale price
+                    - generic [ref=f1e675]:
+                      - generic [ref=f1e676]: $680K
+                      - paragraph [ref=f1e677]:
+                        - generic [ref=f1e681]: $30K
+                        - generic [ref=f1e682]: MoM
+                  - generic [ref=f1e683]:
+                    - generic [ref=f1e684]: Avg. days on market
+                    - generic [ref=f1e685]:
+                      - generic [ref=f1e686]: 42d
+                      - paragraph [ref=f1e687]:
+                        - generic [ref=f1e691]: 9 days
+                        - generic [ref=f1e692]: MoM
+                  - generic [ref=f1e693]:
+                    - generic [ref=f1e694]: Recently sold homes
+                    - generic [ref=f1e695]:
+                      - generic [ref=f1e696]: "86"
+                      - paragraph [ref=f1e697]:
+                        - generic [ref=f1e701]: "12"
+                        - generic [ref=f1e702]: MoM
+            - generic [ref=f1e704]:
+              - text: New listings for sale
+              - group "carousel" [ref=f1e705]:
+                - generic [ref=f1e706]:
+                  - list [ref=f1e707]:
+                    - listitem [aria-hidden] [ref=f1e708]:
+                      - button [ref=f1e709] [cursor=pointer]:
+                        - group [ref=f1e711]:
+                          - list [ref=f1e713]:
+                            - listitem [aria-hidden] [ref=f1e714]:
+                              - link [aria-hidden] [ref=f1e716]:
+                                - /url: /GA/Marietta/392-Greenfield-Ct-30068/home/25281467
+                            - listitem [aria-hidden] [ref=f1e717]:
+                              - link [aria-hidden] [ref=f1e719]:
+                                - /url: /GA/Marietta/392-Greenfield-Ct-30068/home/25281467
+                            - listitem [aria-hidden] [ref=f1e720]
+                            - listitem [aria-hidden] [ref=f1e721]
+                            - listitem [aria-hidden] [ref=f1e722]
+                            - listitem [aria-hidden] [ref=f1e723]
+                            - listitem [aria-hidden] [ref=f1e724]
+                            - listitem [aria-hidden] [ref=f1e725]
+                            - listitem [aria-hidden] [ref=f1e726]
+                            - listitem [aria-hidden] [ref=f1e727]
+                            - listitem [aria-hidden] [ref=f1e728]
+                            - listitem [aria-hidden] [ref=f1e729]
+                            - listitem [aria-hidden] [ref=f1e730]
+                            - listitem [aria-hidden] [ref=f1e731]
+                            - listitem [aria-hidden] [ref=f1e732]:
+                              - link [aria-hidden] [ref=f1e734]:
+                                - /url: /GA/Marietta/392-Greenfield-Ct-30068/home/25281467
+                        - generic [ref=f1e735]:
+                          - generic [ref=f1e736]: $685,000
+                          - generic [ref=f1e738]:
+                            - generic [ref=f1e739]: 5 beds
+                            - generic [ref=f1e740]: 3.5 baths
+                            - generic [ref=f1e741]:
+                              - generic [ref=f1e742]: 2,782
+                              - text: sq ft
+                          - link [ref=f1e743]:
+                            - /url: /GA/Marietta/392-Greenfield-Ct-30068/home/25281467
+                            - text: 392 Greenfield Ct, Marietta, GA 30068
+                    - listitem [aria-hidden] [ref=f1e744]:
+                      - button [ref=f1e745] [cursor=pointer]:
+                        - group [ref=f1e747]:
+                          - list [ref=f1e749]:
+                            - listitem [aria-hidden] [ref=f1e750]:
+                              - link [aria-hidden] [ref=f1e752]:
+                                - /url: /GA/Marietta/743-Noble-Oak-Dr-30068/home/25478567
+                            - listitem [aria-hidden] [ref=f1e753]:
+                              - link [aria-hidden] [ref=f1e755]:
+                                - /url: /GA/Marietta/743-Noble-Oak-Dr-30068/home/25478567
+                            - listitem [aria-hidden] [ref=f1e756]
+                            - listitem [aria-hidden] [ref=f1e757]
+                            - listitem [aria-hidden] [ref=f1e758]
+                            - listitem [aria-hidden] [ref=f1e759]
+                            - listitem [aria-hidden] [ref=f1e760]
+                            - listitem [aria-hidden] [ref=f1e761]
+                            - listitem [aria-hidden] [ref=f1e762]
+                            - listitem [aria-hidden] [ref=f1e763]
+                            - listitem [aria-hidden] [ref=f1e764]
+                            - listitem [aria-hidden] [ref=f1e765]
+                            - listitem [aria-hidden] [ref=f1e766]
+                            - listitem [aria-hidden] [ref=f1e767]
+                            - listitem [aria-hidden] [ref=f1e768]
+                            - listitem [aria-hidden] [ref=f1e769]
+                            - listitem [aria-hidden] [ref=f1e770]
+                            - listitem [aria-hidden] [ref=f1e771]
+                            - listitem [aria-hidden] [ref=f1e772]
+                            - listitem [aria-hidden] [ref=f1e773]
+                            - listitem [aria-hidden] [ref=f1e774]
+                            - listitem [aria-hidden] [ref=f1e775]
+                            - listitem [aria-hidden] [ref=f1e776]
+                            - listitem [aria-hidden] [ref=f1e777]
+                            - listitem [aria-hidden] [ref=f1e778]
+                            - listitem [aria-hidden] [ref=f1e779]
+                            - listitem [aria-hidden] [ref=f1e780]
+                            - listitem [aria-hidden] [ref=f1e781]
+                            - listitem [aria-hidden] [ref=f1e782]
+                            - listitem [aria-hidden] [ref=f1e783]
+                            - listitem [aria-hidden] [ref=f1e784]
+                            - listitem [aria-hidden] [ref=f1e785]
+                            - listitem [aria-hidden] [ref=f1e786]
+                            - listitem [aria-hidden] [ref=f1e787]
+                            - listitem [aria-hidden] [ref=f1e788]
+                            - listitem [aria-hidden] [ref=f1e789]
+                            - listitem [aria-hidden] [ref=f1e790]
+                            - listitem [aria-hidden] [ref=f1e791]
+                            - listitem [aria-hidden] [ref=f1e792]
+                            - listitem [aria-hidden] [ref=f1e793]
+                            - listitem [aria-hidden] [ref=f1e794]
+                            - listitem [aria-hidden] [ref=f1e795]
+                            - listitem [aria-hidden] [ref=f1e796]
+                            - listitem [aria-hidden] [ref=f1e797]
+                            - listitem [aria-hidden] [ref=f1e798]
+                            - listitem [aria-hidden] [ref=f1e799]
+                            - listitem [aria-hidden] [ref=f1e800]
+                            - listitem [aria-hidden] [ref=f1e801]
+                            - listitem [aria-hidden] [ref=f1e802]
+                            - listitem [aria-hidden] [ref=f1e803]
+                            - listitem [aria-hidden] [ref=f1e804]
+                            - listitem [aria-hidden] [ref=f1e805]
+                            - listitem [aria-hidden] [ref=f1e806]
+                            - listitem [aria-hidden] [ref=f1e807]
+                            - listitem [aria-hidden] [ref=f1e808]
+                            - listitem [aria-hidden] [ref=f1e809]
+                            - listitem [aria-hidden] [ref=f1e810]
+                            - listitem [aria-hidden] [ref=f1e811]
+                            - listitem [aria-hidden] [ref=f1e812]
+                            - listitem [aria-hidden] [ref=f1e813]
+                            - listitem [aria-hidden] [ref=f1e814]
+                            - listitem [aria-hidden] [ref=f1e815]:
+                              - link [aria-hidden] [ref=f1e817]:
+                                - /url: /GA/Marietta/743-Noble-Oak-Dr-30068/home/25478567
+                        - generic [ref=f1e818]:
+                          - generic [ref=f1e819]: $799,900
+                          - generic [ref=f1e821]:
+                            - generic [ref=f1e822]: 4 beds
+                            - generic [ref=f1e823]: 2.5 baths
+                            - generic [ref=f1e824]:
+                              - generic [ref=f1e825]: 2,742
+                              - text: sq ft
+                          - link [ref=f1e826]:
+                            - /url: /GA/Marietta/743-Noble-Oak-Dr-30068/home/25478567
+                            - text: 743 Noble Oak Dr, Marietta, GA 30068
+                    - listitem [aria-hidden] [ref=f1e827]:
+                      - button [ref=f1e828] [cursor=pointer]:
+                        - group [ref=f1e830]:
+                          - list [ref=f1e832]:
+                            - listitem [aria-hidden] [ref=f1e833]:
+                              - link [aria-hidden] [ref=f1e835]:
+                                - /url: /GA/Marietta/504-Park-Ridge-Cir-30068/home/25378815
+                            - listitem [aria-hidden] [ref=f1e836]:
+                              - link [aria-hidden] [ref=f1e838]:
+                                - /url: /GA/Marietta/504-Park-Ridge-Cir-30068/home/25378815
+                            - listitem [aria-hidden] [ref=f1e839]
+                            - listitem [aria-hidden] [ref=f1e840]
+                            - listitem [aria-hidden] [ref=f1e841]
+                            - listitem [aria-hidden] [ref=f1e842]
+                            - listitem [aria-hidden] [ref=f1e843]
+                            - listitem [aria-hidden] [ref=f1e844]
+                            - listitem [aria-hidden] [ref=f1e845]
+                            - listitem [aria-hidden] [ref=f1e846]
+                            - listitem [aria-hidden] [ref=f1e847]
+                            - listitem [aria-hidden] [ref=f1e848]
+                            - listitem [aria-hidden] [ref=f1e849]
+                            - listitem [aria-hidden] [ref=f1e850]
+                            - listitem [aria-hidden] [ref=f1e851]
+                            - listitem [aria-hidden] [ref=f1e852]
+                            - listitem [aria-hidden] [ref=f1e853]
+                            - listitem [aria-hidden] [ref=f1e854]
+                            - listitem [aria-hidden] [ref=f1e855]
+                            - listitem [aria-hidden] [ref=f1e856]
+                            - listitem [aria-hidden] [ref=f1e857]
+                            - listitem [aria-hidden] [ref=f1e858]
+                            - listitem [aria-hidden] [ref=f1e859]
+                            - listitem [aria-hidden] [ref=f1e860]
+                            - listitem [aria-hidden] [ref=f1e861]
+                            - listitem [aria-hidden] [ref=f1e862]
+                            - listitem [aria-hidden] [ref=f1e863]:
+                              - link [aria-hidden] [ref=f1e865]:
+                                - /url: /GA/Marietta/504-Park-Ridge-Cir-30068/home/25378815
+                        - generic [ref=f1e866]:
+                          - generic [ref=f1e867]: $205,000
+                          - generic [ref=f1e869]:
+                            - generic [ref=f1e870]: 1 bed
+                            - generic [ref=f1e871]: 1 bath
+                            - generic [ref=f1e872]:
+                              - generic [ref=f1e873]: 1,043
+                              - text: sq ft
+                          - link [ref=f1e874]:
+                            - /url: /GA/Marietta/504-Park-Ridge-Cir-30068/home/25378815
+                            - text: 504 Park Ridge Cir, Marietta, GA 30068
+                    - listitem [aria-hidden] [ref=f1e875]:
+                      - button [ref=f1e876] [cursor=pointer]:
+                        - generic [ref=f1e877]: 3D WALKTHROUGH
+                        - group [ref=f1e882]:
+                          - list [ref=f1e884]:
+                            - listitem [aria-hidden] [ref=f1e885]:
+                              - link [aria-hidden] [ref=f1e887]:
+                                - /url: /GA/Marietta/3452-Greenfield-Dr-30068/home/25430652
+                            - listitem [aria-hidden] [ref=f1e888]:
+                              - link [aria-hidden] [ref=f1e890]:
+                                - /url: /GA/Marietta/3452-Greenfield-Dr-30068/home/25430652
+                            - listitem [aria-hidden] [ref=f1e891]
+                            - listitem [aria-hidden] [ref=f1e892]
+                            - listitem [aria-hidden] [ref=f1e893]
+                            - listitem [aria-hidden] [ref=f1e894]
+                            - listitem [aria-hidden] [ref=f1e895]
+                            - listitem [aria-hidden] [ref=f1e896]
+                            - listitem [aria-hidden] [ref=f1e897]
+                            - listitem [aria-hidden] [ref=f1e898]
+                            - listitem [aria-hidden] [ref=f1e899]
+                            - listitem [aria-hidden] [ref=f1e900]
+                            - listitem [aria-hidden] [ref=f1e901]
+                            - listitem [aria-hidden] [ref=f1e902]
+                            - listitem [aria-hidden] [ref=f1e903]
+                            - listitem [aria-hidden] [ref=f1e904]
+                            - listitem [aria-hidden] [ref=f1e905]
+                            - listitem [aria-hidden] [ref=f1e906]
+                            - listitem [aria-hidden] [ref=f1e907]
+                            - listitem [aria-hidden] [ref=f1e908]
+                            - listitem [aria-hidden] [ref=f1e909]
+                            - listitem [aria-hidden] [ref=f1e910]
+                            - listitem [aria-hidden] [ref=f1e911]
+                            - listitem [aria-hidden] [ref=f1e912]
+                            - listitem [aria-hidden] [ref=f1e913]
+                            - listitem [aria-hidden] [ref=f1e914]
+                            - listitem [aria-hidden] [ref=f1e915]
+                            - listitem [aria-hidden] [ref=f1e916]
+                            - listitem [aria-hidden] [ref=f1e917]
+                            - listitem [aria-hidden] [ref=f1e918]
+                            - listitem [aria-hidden] [ref=f1e919]
+                            - listitem [aria-hidden] [ref=f1e920]
+                            - listitem [aria-hidden] [ref=f1e921]
+                            - listitem [aria-hidden] [ref=f1e922]
+                            - listitem [aria-hidden] [ref=f1e923]
+                            - listitem [aria-hidden] [ref=f1e924]
+                            - listitem [aria-hidden] [ref=f1e925]
+                            - listitem [aria-hidden] [ref=f1e926]
+                            - listitem [aria-hidden] [ref=f1e927]
+                            - listitem [aria-hidden] [ref=f1e928]
+                            - listitem [aria-hidden] [ref=f1e929]
+                            - listitem [aria-hidden] [ref=f1e930]
+                            - listitem [aria-hidden] [ref=f1e931]
+                            - listitem [aria-hidden] [ref=f1e932]
+                            - listitem [aria-hidden] [ref=f1e933]
+                            - listitem [aria-hidden] [ref=f1e934]
+                            - listitem [aria-hidden] [ref=f1e935]
+                            - listitem [aria-hidden] [ref=f1e936]
+                            - listitem [aria-hidden] [ref=f1e937]
+                            - listitem [aria-hidden] [ref=f1e938]
+                            - listitem [aria-hidden] [ref=f1e939]
+                            - listitem [aria-hidden] [ref=f1e940]
+                            - listitem [aria-hidden] [ref=f1e941]
+                            - listitem [aria-hidden] [ref=f1e942]
+                            - listitem [aria-hidden] [ref=f1e943]
+                            - listitem [aria-hidden] [ref=f1e944]
+                            - listitem [aria-hidden] [ref=f1e945]
+                            - listitem [aria-hidden] [ref=f1e946]
+                            - listitem [aria-hidden] [ref=f1e947]
+                            - listitem [aria-hidden] [ref=f1e948]
+                            - listitem [aria-hidden] [ref=f1e949]
+                            - listitem [aria-hidden] [ref=f1e950]
+                            - listitem [aria-hidden] [ref=f1e951]
+                            - listitem [aria-hidden] [ref=f1e952]
+                            - listitem [aria-hidden] [ref=f1e953]
+                            - listitem [aria-hidden] [ref=f1e954]
+                            - listitem [aria-hidden] [ref=f1e955]
+                            - listitem [aria-hidden] [ref=f1e956]
+                            - listitem [aria-hidden] [ref=f1e957]
+                            - listitem [aria-hidden] [ref=f1e958]
+                            - listitem [aria-hidden] [ref=f1e959]
+                            - listitem [aria-hidden] [ref=f1e960]
+                            - listitem [aria-hidden] [ref=f1e961]
+                            - listitem [aria-hidden] [ref=f1e962]
+                            - listitem [aria-hidden] [ref=f1e963]
+                            - listitem [aria-hidden] [ref=f1e964]
+                            - listitem [aria-hidden] [ref=f1e965]
+                            - listitem [aria-hidden] [ref=f1e966]
+                            - listitem [aria-hidden] [ref=f1e967]
+                            - listitem [aria-hidden] [ref=f1e968]
+                            - listitem [aria-hidden] [ref=f1e969]
+                            - listitem [aria-hidden] [ref=f1e970]
+                            - listitem [aria-hidden] [ref=f1e971]
+                            - listitem [aria-hidden] [ref=f1e972]
+                            - listitem [aria-hidden] [ref=f1e973]
+                            - listitem [aria-hidden] [ref=f1e974]
+                            - listitem [aria-hidden] [ref=f1e975]
+                            - listitem [aria-hidden] [ref=f1e976]
+                            - listitem [aria-hidden] [ref=f1e977]
+                            - listitem [aria-hidden] [ref=f1e978]
+                            - listitem [aria-hidden] [ref=f1e979]
+                            - listitem [aria-hidden] [ref=f1e980]
+                            - listitem [aria-hidden] [ref=f1e981]
+                            - listitem [aria-hidden] [ref=f1e982]
+                            - listitem [aria-hidden] [ref=f1e983]
+                            - listitem [aria-hidden] [ref=f1e984]
+                            - listitem [aria-hidden] [ref=f1e985]
+                            - listitem [aria-hidden] [ref=f1e986]
+                            - listitem [aria-hidden] [ref=f1e987]
+                            - listitem [aria-hidden] [ref=f1e988]
+                            - listitem [aria-hidden] [ref=f1e989]
+                            - listitem [aria-hidden] [ref=f1e990]
+                            - listitem [aria-hidden] [ref=f1e991]
+                            - listitem [aria-hidden] [ref=f1e992]
+                            - listitem [aria-hidden] [ref=f1e993]
+                            - listitem [aria-hidden] [ref=f1e994]
+                            - listitem [aria-hidden] [ref=f1e995]
+                            - listitem [aria-hidden] [ref=f1e996]
+                            - listitem [aria-hidden] [ref=f1e997]
+                            - listitem [aria-hidden] [ref=f1e998]
+                            - listitem [aria-hidden] [ref=f1e999]
+                            - listitem [aria-hidden] [ref=f1e1000]
+                            - listitem [aria-hidden] [ref=f1e1001]:
+                              - link [aria-hidden] [ref=f1e1003]:
+                                - /url: /GA/Marietta/3452-Greenfield-Dr-30068/home/25430652
+                        - generic [ref=f1e1004]:
+                          - generic [ref=f1e1005]: $3,195,000
+                          - generic [ref=f1e1007]:
+                            - generic [ref=f1e1008]: 6 beds
+                            - generic [ref=f1e1009]: 7.5 baths
+                            - generic [ref=f1e1010]:
+                              - generic [ref=f1e1011]: 8,041
+                              - text: sq ft
+                          - link [ref=f1e1012]:
+                            - /url: /GA/Marietta/3452-Greenfield-Dr-30068/home/25430652
+                            - text: 3452 Greenfield Dr, Marietta, GA 30068
+                    - listitem [aria-hidden] [ref=f1e1013]:
+                      - generic [ref=f1e1014]:
+                        - paragraph [ref=f1e1015]: See all
+                        - button [ref=f1e1016] [cursor=pointer]:
+                          - generic [ref=f1e1017]: More homes
+                  - button "next" [ref=f1e1021] [cursor=pointer]
+            - paragraph [ref=f1e1025]: Provided by Redfin
+        - generic [ref=f1e1029]:
+          - heading "Sale history for 962 Glenverness Dr" [level=2] [ref=f1e1034]
+          - generic [ref=f1e1038]:
+            - tabpanel [ref=f1e1039]:
+              - generic [ref=f1e1042]:
+                - generic [ref=f1e1046]:
+                  - generic [ref=f1e1047]:
+                    - generic [ref=f1e1048]: Date
+                    - generic [ref=f1e1049]: Event
+                    - generic [ref=f1e1050]: Price
+                  - generic [ref=f1e1051]: "FMLS #6032536"
+                  - generic [ref=f1e1054]:
+                    - generic [ref=f1e1055]: Sep 28, 2018
+                    - generic [ref=f1e1056]: Sold
+                    - generic [ref=f1e1057]:
+                      - text: $625,000
+                      - paragraph [ref=f1e1058]: $131/sq ft
+                  - generic [ref=f1e1059]:
+                    - generic [ref=f1e1060]: Aug 28, 2018
+                    - generic [ref=f1e1061]: Pending
+                    - generic [ref=f1e1062]: —
+                  - generic [ref=f1e1063]:
+                    - generic [ref=f1e1064]: Aug 21, 2018
+                    - generic [ref=f1e1065]: Contingent
+                    - generic [ref=f1e1066]: —
+                  - generic [ref=f1e1067]:
+                    - generic [ref=f1e1068]: Jun 23, 2018
+                    - generic [ref=f1e1069]: Listed
+                    - generic [ref=f1e1070]:
+                      - text: $689,000
+                      - paragraph [ref=f1e1071]: $144/sq ft
+                  - generic [ref=f1e1072]: "FMLS #5971973"
+                  - generic [ref=f1e1075]:
+                    - generic [ref=f1e1076]: May 25, 2018
+                    - generic [ref=f1e1077]: Listing Removed
+                    - generic [ref=f1e1078]: —
+                  - generic [ref=f1e1079]:
+                    - generic [ref=f1e1080]: Mar 1, 2018
+                    - generic [ref=f1e1081]: Listed
+                    - generic [ref=f1e1082]:
+                      - text: $665,000
+                      - paragraph [ref=f1e1083]: $139/sq ft
+                  - generic [ref=f1e1084]: "FMLS #5943406"
+                  - generic [ref=f1e1087]:
+                    - generic [ref=f1e1088]: Jan 11, 2018
+                    - generic [ref=f1e1089]: Listing Removed
+                    - generic [ref=f1e1090]: —
+                  - generic [ref=f1e1091]:
+                    - generic [ref=f1e1092]: Dec 18, 2017
+                    - generic [ref=f1e1093]: Listed
+                    - generic [ref=f1e1094]:
+                      - text: $689,000
+                      - paragraph [ref=f1e1095]: $144/sq ft
+                  - generic [ref=f1e1096]: Public Records
+                  - generic [ref=f1e1099]:
+                    - generic [ref=f1e1100]: Oct 6, 1993
+                    - generic [ref=f1e1101]: Sold
+                    - generic [ref=f1e1102]:
+                      - text: $67,000
+                      - paragraph [ref=f1e1103]: $14/sq ft
+                - button "Show all content" [ref=f1e1106] [cursor=pointer]: Show more
+            - text: =
+        - generic [ref=f1e1113]:
+          - heading "Tax history for 962 Glenverness Dr" [level=2] [ref=f1e1118]
+          - generic [ref=f1e1122]:
+            - generic [ref=f1e1123]:
+              - generic [ref=f1e1126]:
+                - generic [ref=f1e1127]:
+                  - generic [ref=f1e1128]: Year
+                  - generic [ref=f1e1129]: Property tax
+                  - generic [ref=f1e1130]: Land + Additions
+                  - generic [ref=f1e1131]: = Assessment*
+                - generic [ref=f1e1132]:
+                  - generic [ref=f1e1133]: "2026"
+                  - generic [ref=f1e1134]: $11,997
+                  - generic [ref=f1e1135]: $96,000 + $302,180
+                  - generic [ref=f1e1136]: $398,180
+                - generic [ref=f1e1137]:
+                  - generic [ref=f1e1138]: "2025"
+                  - generic [ref=f1e1139]:
+                    - text: $11,997
+                    - generic [ref=f1e1140]: (+39.1%)
+                  - generic [ref=f1e1141]: $96,000 + $302,180
+                  - generic [ref=f1e1142]: $398,180
+                - generic [ref=f1e1143]:
+                  - generic [ref=f1e1144]: "2024"
+                  - generic [ref=f1e1145]: $8,623
+                  - generic [ref=f1e1146]: $70,000 + $216,012
+                  - generic [ref=f1e1147]: $286,012
+                - generic [ref=f1e1148]:
+                  - generic [ref=f1e1149]: "2023"
+                  - generic [ref=f1e1150]:
+                    - text: $8,623
+                    - generic [ref=f1e1151]: (−0.7%)
+                  - generic [ref=f1e1152]: $70,000 + $216,012
+                  - generic [ref=f1e1153]: $286,012
+                - generic [ref=f1e1154]:
+                  - generic [ref=f1e1155]: "2022"
+                  - generic [ref=f1e1156]:
+                    - text: $8,680
+                    - generic [ref=f1e1157]: (+19.9%)
+                  - generic [ref=f1e1158]: $70,000 + $216,012
+                  - generic [ref=f1e1159]: $286,012
+                - generic [ref=f1e1160]:
+                  - generic [ref=f1e1161]: "2021"
+                  - generic [ref=f1e1162]: $7,241
+                  - generic [ref=f1e1163]: $62,000 + $176,596
+                  - generic [ref=f1e1164]: $238,596
+                - generic [ref=f1e1165]:
+                  - generic [ref=f1e1166]: "2020"
+                  - generic [ref=f1e1167]:
+                    - text: $7,241
+                    - generic [ref=f1e1168]: (−3.7%)
+                  - generic [ref=f1e1169]: $62,000 + $176,596
+                  - generic [ref=f1e1170]: $238,596
+                - generic [ref=f1e1171]:
+                  - generic [ref=f1e1172]: "2019"
+                  - generic [ref=f1e1173]:
+                    - text: $7,521
+                    - generic [ref=f1e1174]: (+352.7%)
+                  - generic [ref=f1e1175]: $62,000 + $176,596
+                  - generic [ref=f1e1176]: $238,596
+                - generic [ref=f1e1177]:
+                  - generic [ref=f1e1178]: "2018"
+                  - generic [ref=f1e1179]:
+                    - text: $1,661
+                    - generic [ref=f1e1180]: (+12.5%)
+                  - generic [ref=f1e1181]: $62,000 + $151,188
+                  - generic [ref=f1e1182]: $213,188
+                - generic [ref=f1e1183]:
+                  - generic [ref=f1e1184]: "2017"
+                  - generic [ref=f1e1185]:
+                    - text: $1,477
+                    - generic [ref=f1e1186]: (−0.6%)
+                  - generic [ref=f1e1187]: $62,000 + $151,188
+                  - generic [ref=f1e1188]: $213,188
+                - generic [ref=f1e1189]:
+                  - generic [ref=f1e1190]: "2016"
+                  - generic [ref=f1e1191]:
+                    - text: $1,486
+                    - generic [ref=f1e1192]: (+1.0%)
+                  - generic [ref=f1e1193]: $62,000 + $151,188
+                  - generic [ref=f1e1194]: $213,188
+                - generic [ref=f1e1195]:
+                  - generic [ref=f1e1196]: "2014"
+                  - generic [ref=f1e1197]:
+                    - text: $1,472
+                    - generic [ref=f1e1198]: (−2.2%)
+                  - generic [ref=f1e1199]: $52,000 + $116,172
+                  - generic [ref=f1e1200]: $168,172
+                - generic [ref=f1e1201]:
+                  - generic [ref=f1e1202]: "2013"
+                  - generic [ref=f1e1203]:
+                    - text: $1,505
+                    - generic [ref=f1e1204]: (−66.8%)
+                  - generic [ref=f1e1205]: $52,000 + $116,172
+                  - generic [ref=f1e1206]: $168,172
+                - generic [ref=f1e1207]:
+                  - generic [ref=f1e1208]: "2012"
+                  - generic [ref=f1e1209]:
+                    - text: $4,527
+                    - generic [ref=f1e1210]: (−0.2%)
+                  - generic [ref=f1e1211]: $52,000 + $116,172
+                  - generic [ref=f1e1212]: $168,172
+                - generic [ref=f1e1213]:
+                  - generic [ref=f1e1214]: "2011"
+                  - generic [ref=f1e1215]:
+                    - text: $4,535
+                    - generic [ref=f1e1216]: (+4.9%)
+                - generic [ref=f1e1219]:
+                  - generic [ref=f1e1220]: "2010"
+                  - generic [ref=f1e1221]: $4,324
+                - generic [ref=f1e1224]:
+                  - generic [ref=f1e1225]: "2009"
+                  - generic [ref=f1e1226]:
+                    - text: $4,324
+                    - generic [ref=f1e1227]: (−8.0%)
+                - generic [ref=f1e1230]:
+                  - generic [ref=f1e1231]: "2008"
+                  - generic [ref=f1e1232]: $4,702
+              - button "Show all content" [ref=f1e1237] [cursor=pointer]: Show more
+            - paragraph [ref=f1e1241]: "*Taxable value of land and structures on it (\"additions\") is determined regularly by local assessors and does not affect market price."
+        - generic [ref=f1e1246]:
+          - heading "Public record" [level=2] [ref=f1e1251]
+          - generic [ref=f1e1254]:
+            - tablist [ref=f1e1256]:
+              - tab "Public record" [ref=f1e1257] [cursor=pointer]
+              - tab "Zoning" [ref=f1e1259] [cursor=pointer]
+            - tabpanel [ref=f1e1262]:
+              - generic [ref=f1e1264]:
+                - generic [ref=f1e1266]:
+                  - generic [ref=f1e1267]:
+                    - generic [ref=f1e1268]: Beds
+                    - generic [ref=f1e1269]: "4"
+                  - generic [ref=f1e1270]:
+                    - generic [ref=f1e1271]: Baths
+                    - generic [ref=f1e1272]: "4"
+                  - generic [ref=f1e1273]:
+                    - generic [ref=f1e1274]: Stories
+                    - generic [ref=f1e1275]: "2"
+                  - generic [ref=f1e1276]:
+                    - generic [ref=f1e1277]: Lot width
+                    - generic [ref=f1e1278]: —
+                  - generic [ref=f1e1279]:
+                    - generic [ref=f1e1280]: Lot depth
+                    - generic [ref=f1e1281]: —
+                  - generic [ref=f1e1282]:
+                    - generic [ref=f1e1283]: Lot size
+                    - generic [ref=f1e1284]: 0.45 Acres
+                  - generic [ref=f1e1285]:
+                    - generic [ref=f1e1286]: Year renovated
+                    - generic [ref=f1e1287]: —
+                  - generic [ref=f1e1288]:
+                    - generic [ref=f1e1289]: Sq. Ft.
+                    - generic [ref=f1e1290]: 4,455
+                  - generic [ref=f1e1291]:
+                    - generic [ref=f1e1292]: Year built
+                    - generic [ref=f1e1293]: "1995"
+                  - generic [ref=f1e1294]:
+                    - generic [ref=f1e1295]: Style
+                    - generic [ref=f1e1296]: Single Family Residential
+                  - generic [ref=f1e1297]:
+                    - generic [ref=f1e1298]: County
+                    - generic [ref=f1e1299]: Cobb County
+                  - generic [ref=f1e1300]:
+                    - generic [ref=f1e1301]: APN
+                    - generic [ref=f1e1302]: "01022400250"
+                  - generic [ref=f1e1303]:
+                    - generic [ref=f1e1304]: Parking Spaces
+                    - generic [ref=f1e1305]: —
+                  - generic [ref=f1e1306]:
+                    - generic [ref=f1e1307]: Basement
+                    - generic [ref=f1e1308]: —
+                  - generic [ref=f1e1309]:
+                    - generic [ref=f1e1310]: Accessible
+                    - generic [ref=f1e1311]: —
+                  - generic [ref=f1e1312]:
+                    - generic [ref=f1e1313]: HOA Dues
+                    - generic [ref=f1e1314]: —
+                  - generic [ref=f1e1315]:
+                    - generic [ref=f1e1316]: Garage
+                    - generic [ref=f1e1317]: —
+                  - generic [ref=f1e1318]:
+                    - generic [ref=f1e1319]: Features
+                    - generic [ref=f1e1320]: —
+                - generic [ref=f1e1321]: Last updated by owner on Dec 14, 2026.
+        - generic [ref=f1e1325]:
+          - heading "Property details" [level=2] [ref=f1e1326]
+          - generic [ref=f1e1327]:
+            - generic [ref=f1e1329]:
+              - heading [level=3] [ref=f1e1330]: Parking
+              - list [ref=f1e1332]:
+                - listitem [ref=f1e1333]: Parking Information
+                - listitem [ref=f1e1334]: "# of Garage Spaces: 2"
+                - listitem [ref=f1e1335]: "Parking Features: Attached, Garage, Kitchen Level, Level Driveway"
+                - listitem [ref=f1e1336]: "Open Parking: Yes"
+              - heading [level=3] [ref=f1e1337]: Interior
+              - generic [ref=f1e1338]:
+                - list [ref=f1e1339]:
+                  - listitem [ref=f1e1340]: Virtual Tour
+                  - listitem [ref=f1e1341]:
+                    - button [ref=f1e1342] [cursor=pointer]: Virtual Tour2 Unbranded(External Link)
+                - list [ref=f1e1343]:
+                  - listitem [ref=f1e1344]: Bathroom Information
+                  - listitem [ref=f1e1345]: "# of Full Bathrooms: 4"
+                  - listitem [ref=f1e1346]: "# of Main Level Bathrooms: 1"
+                  - listitem [ref=f1e1347]: "Master Bathroom Features: Double Vanity,Separate Tub/Shower,Soaking Tub,Vaulted Ceiling(s)"
+                - list [ref=f1e1348]:
+                  - listitem [ref=f1e1349]: Bedroom Information
+                  - listitem [ref=f1e1350]: "# of Main Level Bedrooms: 1"
+                  - listitem [ref=f1e1351]: "Bedroom Features: Roommate Floor Plan,Sitting Room"
+                - list [ref=f1e1352]:
+                  - listitem [ref=f1e1353]: Interior Features
+                  - listitem [ref=f1e1354]: "# of Fireplaces: 2"
+                  - listitem [ref=f1e1355]: "Fireplace Features: Double Sided, Gas Log, Gas Starter, Living Room, Master Bedroom"
+                  - listitem [ref=f1e1356]: "Interior Features: Cathedral Ceiling(s), Entrance Foyer, Entrance Foyer 2 Story, High Ceilings 9 ft Lower, High Ceilings 9 ft Upper, High Ceilings 10 ft Main, Sauna, Tray Ceiling(s), Walk-In Closet(s)"
+                  - listitem [ref=f1e1357]: "Common Walls: No Common Walls"
+                  - listitem [ref=f1e1358]: "Appliances: Dishwasher, Disposal, Double Oven, Electric Range, Gas Water Heater, Microwave, Refrigerator"
+                  - listitem [ref=f1e1359]: "Flooring: Hardwood"
+                - list [ref=f1e1360]:
+                  - listitem [ref=f1e1361]: Room Information
+                  - listitem [ref=f1e1362]: "LaundryFeatures: Laundry Room, Main Level"
+                  - listitem [ref=f1e1363]: "Kitchen Features: Breakfast Bar,Breakfast Room,Cabinets Stain,Kitchen Island,Pantry Walk-In,Stone Counters,View to Family Room"
+                  - listitem [ref=f1e1364]: "Dining Room Features: Butlers Pantry,Seats 12+"
+                  - listitem [ref=f1e1365]: "Room Type: Bonus Room, Exercise Room, Great Room - 2 Story, Office, Wine Cellar, Workshop"
+                  - listitem [ref=f1e1366]: "Basement: Bath/Stubbed, Daylight, Exterior Entry, Finished, Full, Interior Entry"
+              - heading [level=3] [ref=f1e1367]: Exterior
+              - generic [ref=f1e1368]:
+                - list [ref=f1e1369]:
+                  - listitem [ref=f1e1370]: Property Information
+                  - listitem [ref=f1e1371]: "Levels: Two"
+                  - listitem [ref=f1e1372]: "AccessibilityFeatures: Accessible Entrance"
+                  - listitem [ref=f1e1373]: "Construction Materials: Brick 3 Sides, Cement Siding"
+                  - listitem [ref=f1e1374]: "Exterior Features: Rear Stairs, Other"
+                  - listitem [ref=f1e1375]: "Roof: Composition"
+                  - listitem [ref=f1e1376]: "Patio And Porch Features: Deck"
+                  - listitem [ref=f1e1377]: "Property Condition: Resale"
+                  - listitem [ref=f1e1378]: "Dock: Platform"
+                  - listitem [ref=f1e1379]: "Green Energy Efficient: Thermostat"
+                - list [ref=f1e1380]:
+                  - listitem [ref=f1e1381]: Lot Information
+                  - listitem [ref=f1e1382]: "Waterfront Features: Lake Front"
+                  - listitem [ref=f1e1383]: "Waterfrontage Length: 100"
+              - heading [level=3] [ref=f1e1384]: Financial
+              - list [ref=f1e1386]:
+                - listitem [ref=f1e1387]: Financial Information
+                - listitem [ref=f1e1388]: "Buyer Financing: Other"
+              - heading [level=3] [ref=f1e1389]: Utilities
+              - list [ref=f1e1391]:
+                - listitem [ref=f1e1392]: Utility Information
+                - listitem [ref=f1e1393]: "Cooling: Ceiling Fan(s), Central Air"
+                - listitem [ref=f1e1394]: "Heating: Natural Gas"
+                - listitem [ref=f1e1395]: "Water Source: Public"
+                - listitem [ref=f1e1396]: "Sewer: Public Sewer"
+                - listitem [ref=f1e1397]: "Utilities: Cable Available"
+              - heading [level=3] [ref=f1e1398]: Location
+              - generic [ref=f1e1399]:
+                - list [ref=f1e1400]:
+                  - listitem [ref=f1e1401]: HOA Information
+                  - listitem [ref=f1e1402]: "Association Fee2: $400"
+                  - listitem [ref=f1e1403]: "Association Fee2 Frequency: Annually"
+                - list [ref=f1e1404]:
+                  - listitem [ref=f1e1405]: School Information
+                  - listitem [ref=f1e1406]: "Elementary School: Mount Bethel"
+                  - listitem [ref=f1e1407]: "Middle Or Junior School: Dickerson"
+                  - listitem [ref=f1e1408]: "High School: Walton"
+                - list [ref=f1e1409]:
+                  - listitem [ref=f1e1410]: Location Information
+                  - listitem [ref=f1e1411]: "Directions: North on Johnson Ferry Rd to right on Lower Roswell Road to left on Glenverness Drive. Home at end of Cul-de-sac on the right."
+                  - listitem [ref=f1e1412]: "Road Surface Type: Paved"
+              - heading [level=3] [ref=f1e1413]: Public facts
+              - generic [ref=f1e1414]:
+                - list [ref=f1e1415]:
+                  - listitem [ref=f1e1416]: "Beds: 4"
+                  - listitem [ref=f1e1417]: "Baths: 4.0"
+                  - listitem [ref=f1e1418]: "Sq. Ft.: 4,455"
+                  - listitem [ref=f1e1419]: "Stories: 2.0"
+                  - listitem [ref=f1e1420]: "Lot Size: 0.45 acres"
+                  - listitem [ref=f1e1421]: "Style: Single Family Residential"
+                  - listitem [ref=f1e1422]: "Year Built: 1995"
+                  - listitem [ref=f1e1423]: "Year Renovated: —"
+                  - listitem [ref=f1e1424]: "County: Cobb County"
+                  - listitem [ref=f1e1425]: "APN: 01022400250"
+                - generic [ref=f1e1426]: Home facts updated by county records on Dec 14, 2026
+            - button "Show all content" [ref=f1e1429] [cursor=pointer]: Show all property details
+        - heading "Around this home" [level=2] [ref=f1e1436]
+        - generic [ref=f1e1441]:
+          - heading "Schools" [level=2] [ref=f1e1446]
+          - generic [ref=f1e1448]:
+            - tablist [ref=f1e1450]:
+              - tab "K - 12" [ref=f1e1451] [cursor=pointer]
+              - tab "Preschool & daycare" [ref=f1e1453] [cursor=pointer]
+            - generic [ref=f1e1455]:
+              - generic [ref=f1e1456]:
+                - button "Mount Bethel Elementary School Public PreK-5 • Assigned • 1.5mi 9/10" [ref=f1e1459] [cursor=pointer]:
+                  - generic [ref=f1e1460]:
+                    - generic [ref=f1e1461]:
+                      - generic [ref=f1e1462]: Mount Bethel Elementary School
+                      - paragraph [ref=f1e1463]: Public PreK-5 • Assigned • 1.5mi
+                    - generic [ref=f1e1464]: 9/10
+                - button "Dickerson Middle School Public 6-8 • Assigned • 1.4mi 9/10" [ref=f1e1471] [cursor=pointer]:
+                  - generic [ref=f1e1472]:
+                    - generic [ref=f1e1473]:
+                      - generic [ref=f1e1474]: Dickerson Middle School
+                      - paragraph [ref=f1e1475]: Public 6-8 • Assigned • 1.4mi
+                    - generic [ref=f1e1476]: 9/10
+                - button "Walton High School Charter 9-12 • Assigned • 2.9mi 10/10" [ref=f1e1483] [cursor=pointer]:
+                  - generic [ref=f1e1484]:
+                    - generic [ref=f1e1485]:
+                      - generic [ref=f1e1486]: Walton High School
+                      - paragraph [ref=f1e1487]: Charter 9-12 • Assigned • 2.9mi
+                    - generic [ref=f1e1488]: 10/10
+              - button "Show all content" [ref=f1e1494] [cursor=pointer]: Show nearby schools
+            - generic [ref=f1e1498]:
+              - text: Provided by GreatSchools
+              - link [ref=f1e1499] [cursor=pointer]
+        - generic [ref=f1e1505]:
+          - heading "Lifestyle" [level=2] [ref=f1e1506]
+          - generic [ref=f1e1507]:
+            - button "0.5 /10 Car required Almost all errands need a car" [ref=f1e1508] [cursor=pointer]:
+              - generic [ref=f1e1516]:
+                - generic [ref=f1e1517]: "0.5"
+                - generic [ref=f1e1518]: /10
+              - paragraph [ref=f1e1519]: Car required
+              - paragraph [ref=f1e1520]: Almost all errands need a car
+            - button "2.6 /10 Some bikeability Minimal bike infrastructure" [ref=f1e1521] [cursor=pointer]:
+              - generic [ref=f1e1528]:
+                - generic [ref=f1e1529]: "2.6"
+                - generic [ref=f1e1530]: /10
+              - paragraph [ref=f1e1531]: Some bikeability
+              - paragraph [ref=f1e1532]: Minimal bike infrastructure
+            - button "4.9 /10 Some noise Some nearby noise sources" [ref=f1e1533] [cursor=pointer]:
+              - generic [ref=f1e1541]:
+                - generic [ref=f1e1542]: "4.9"
+                - generic [ref=f1e1543]: /10
+              - paragraph [ref=f1e1544]: Some noise
+              - paragraph [ref=f1e1545]: Some nearby noise sources
+            - button "3.7 /10 Limited access Limited walkable wellness options" [ref=f1e1546] [cursor=pointer]:
+              - generic [ref=f1e1553]:
+                - generic [ref=f1e1554]: "3.7"
+                - generic [ref=f1e1555]: /10
+              - paragraph [ref=f1e1556]: Limited access
+              - paragraph [ref=f1e1557]: Limited walkable wellness options
+            - button "1.3 /10 Always calm Calm at all hours" [ref=f1e1558] [cursor=pointer]:
+              - generic [ref=f1e1565]:
+                - generic [ref=f1e1566]: "1.3"
+                - generic [ref=f1e1567]: /10
+              - paragraph [ref=f1e1568]: Always calm
+              - paragraph [ref=f1e1569]: Calm at all hours
+          - paragraph [ref=f1e1570]: Provided by Walk Score and Local Logic
+        - generic [ref=f1e1574]:
+          - heading "Climate risks" [level=2] [ref=f1e1579]
+          - generic [ref=f1e1582]:
+            - button "1/10 Flood Factor Minimal risk of a flood reaching the building in the next 30 years" [ref=f1e1584] [cursor=pointer]:
+              - generic [ref=f1e1590]:
+                - generic [ref=f1e1591]: 1/10 Flood Factor
+                - paragraph [ref=f1e1592]: Minimal risk of a flood reaching the building in the next 30 years
+            - button "1/10 Fire Factor Unlikely to be in a wildfire in next 30 years" [ref=f1e1598] [cursor=pointer]:
+              - generic [ref=f1e1604]:
+                - generic [ref=f1e1605]: 1/10 Fire Factor
+                - paragraph [ref=f1e1606]: Unlikely to be in a wildfire in next 30 years
+            - button "5/10 Heat Factor 7 days above 102° expected this year, 17 days in 30 years" [ref=f1e1612] [cursor=pointer]:
+              - generic [ref=f1e1618]:
+                - generic [ref=f1e1619]: 5/10 Heat Factor
+                - paragraph [ref=f1e1620]: 7 days above 102° expected this year, 17 days in 30 years
+            - button "4/10 Wind Factor 23% chance of strong winds in next 30 years" [ref=f1e1626] [cursor=pointer]:
+              - generic [ref=f1e1633]:
+                - generic [ref=f1e1634]: 4/10 Wind Factor
+                - paragraph [ref=f1e1635]: 23% chance of strong winds in next 30 years
+            - button "5/10 Air Factor 7 unhealthy days expected this year, 8 days in 30 years" [ref=f1e1641] [cursor=pointer]:
+              - generic [ref=f1e1648]:
+                - generic [ref=f1e1649]: 5/10 Air Factor
+                - paragraph [ref=f1e1650]: 7 unhealthy days expected this year, 8 days in 30 years
+            - button "View full report" [ref=f1e1656] [cursor=pointer]
+            - generic [ref=f1e1657]:
+              - text: Provided by First Street
+              - link [ref=f1e1658] [cursor=pointer]
+        - generic [ref=f1e1665]:
+          - heading [level=2] [ref=f1e1670]:
+            - generic [ref=f1e1671]:
+              - text: Historical weather
+              - link "The Weather Channel" [ref=f1e1672] [cursor=pointer]:
+                - /url: /stingray/api/home/details/twcRedirect?lat=33.9739352&lng=-84.3931504
+          - generic [ref=f1e1693]:
+            - generic [ref=f1e1694]: Marietta, GA • 30068
+            - listbox [ref=f1e1696]:
+              - option "Temperature" [selected] [ref=f1e1697] [cursor=pointer]
+              - option "Precipitation" [ref=f1e1701] [cursor=pointer]
+              - option "Snowfall" [ref=f1e1705] [cursor=pointer]
+              - option "UV index" [ref=f1e1709] [cursor=pointer]
+              - option "Humidity" [ref=f1e1713] [cursor=pointer]
+            - generic [ref=f1e1718]:
+              - text: Average low and high temperatures (°F)
+              - generic [ref=f1e1719]:
+                - generic [ref=f1e1720]:
+                  - generic [ref=f1e1723]:
+                    - generic [ref=f1e1724]: 49°
+                    - generic [ref=f1e1726]: 31°
+                  - generic [ref=f1e1729]:
+                    - generic [ref=f1e1730]: 60°
+                    - generic [ref=f1e1732]: 38°
+                  - generic [ref=f1e1735]:
+                    - generic [ref=f1e1736]: 71°
+                    - generic [ref=f1e1738]: 47°
+                  - generic [ref=f1e1741]:
+                    - generic [ref=f1e1742]: 77°
+                    - generic [ref=f1e1744]: 55°
+                  - generic [ref=f1e1747]:
+                    - generic [ref=f1e1748]: 77°
+                    - generic [ref=f1e1750]: 61°
+                  - generic [ref=f1e1753]:
+                    - generic [ref=f1e1754]: 85°
+                    - generic [ref=f1e1756]: 68°
+                  - generic [ref=f1e1759]:
+                    - generic [ref=f1e1760]: 89°
+                    - generic [ref=f1e1762]: 73°
+                  - generic [ref=f1e1765]:
+                    - generic [ref=f1e1766]: 82°
+                    - generic [ref=f1e1768]: 68°
+                  - generic [ref=f1e1771]:
+                    - generic [ref=f1e1772]: 82°
+                    - generic [ref=f1e1774]: 65°
+                  - generic [ref=f1e1777]:
+                    - generic [ref=f1e1778]: 71°
+                    - generic [ref=f1e1780]: 53°
+                  - generic [ref=f1e1783]:
+                    - generic [ref=f1e1784]: 65°
+                    - generic [ref=f1e1786]: 43°
+                  - generic [ref=f1e1789]:
+                    - generic [ref=f1e1790]: 56°
+                    - generic [ref=f1e1792]: 36°
+                - generic [ref=f1e1793]:
+                  - generic [ref=f1e1794]: Jan
+                  - generic [ref=f1e1796]: Feb
+                  - generic [ref=f1e1798]: Mar
+                  - generic [ref=f1e1800]: Apr
+                  - generic [ref=f1e1802]: May
+                  - generic [ref=f1e1804]: Jun
+                  - generic [ref=f1e1806]: Jul
+                  - generic [ref=f1e1808]: Aug
+                  - generic [ref=f1e1810]: Sep
+                  - generic [ref=f1e1812]: Oct
+                  - generic [ref=f1e1814]: Nov
+                  - generic [ref=f1e1816]: Dec
+        - generic [ref=f1e1821]:
+          - heading "Sun exposure" [level=2] [ref=f1e1822]
+          - generic [ref=f1e1823]:
+            - paragraph [ref=f1e1825]: In this area, properties receive around 9.3 hours in June and 4.8 hours in December, which is comparable to the U.S. average for solar exposure.
+            - generic [ref=f1e1826]:
+              - generic [ref=f1e1827]:
+                - generic [ref=f1e1828]: 9.3 hrs
+                - generic [ref=f1e1831]: 4.8 hrs
+              - generic [ref=f1e1834]:
+                - generic [ref=f1e1835]: June
+                - generic [ref=f1e1836]: December
+            - button "View 3D sun simulation" [ref=f1e1837] [cursor=pointer]
+          - generic [ref=f1e1838]: Provided by Shadowmap
+      - generic [ref=f1e1844]:
+        - generic [ref=f1e1845]:
+          - generic [ref=f1e1846]:
+            - generic [ref=f1e1847]: Estimated sale price
+            - generic [ref=f1e1848]: $1.00M – $1.22M
+          - paragraph [ref=f1e1849]:
+            - text: Reach more buyers when you sell with Redfin. Save up to $10,563 in
+            - generic [ref=f1e1850]:
+              - text: fees.
+              - link "disclaimer" [ref=f1e1852]:
+                - /url: /disclaimer
+                - link [ref=f1e1853] [cursor=pointer]
+            - text: 3 minutes to get started.
+          - button "Schedule a selling consultation" [ref=f1e1857] [cursor=pointer]
+        - generic [ref=f1e1860]:
+          - paragraph [ref=f1e1861]:
+            - text: Need the cash from your home fast? Sell to .
+            - link "disclaimer" [ref=f1e1866]:
+              - /url: /disclaimer
+              - link [ref=f1e1867] [cursor=pointer]
+          - button "Get a cash offer" [ref=f1e1871] [cursor=pointer]
+    - generic [ref=f1e1873]:
+      - generic [ref=f1e1877]:
+        - generic [ref=f1e1879]:
+          - heading "Nearby similar homes" [level=2] [ref=f1e1880]
+          - generic [ref=f1e1884]:
+            - generic [ref=f1e1886]:
+              - button "Property at 1210 Colony Cir, Marietta, GA 30068, 5 beds, 2.5 baths" [ref=f1e1888] [cursor=pointer]:
+                - generic [ref=f1e1889]: FLOOR PLAN
+                - generic [ref=f1e1893]:
+                  - group "carousel" [ref=f1e1894]:
+                    - list [ref=f1e1896]:
+                      - listitem [aria-hidden] [ref=f1e1897]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f1e1899]
+                - generic [ref=f1e1900]:
+                  - generic [ref=f1e1901]: $485,000
+                  - generic [ref=f1e1903]:
+                    - generic [ref=f1e1904]: 5 beds
+                    - generic [ref=f1e1905]: 2.5 baths
+                    - generic [ref=f1e1906]:
+                      - generic [ref=f1e1907]: 2,522
+                      - text: sq ft
+                  - link "1210 Colony Cir, Marietta, GA 30068" [ref=f1e1908]:
+                    - /url: /GA/Marietta/1210-Colony-Cir-30068/home/25327327
+                  - generic [ref=f1e1909]: Media theater room • Swimming pool • Tennis courts
+              - button "Property at 4474 Cove Island Dr NE, Marietta, GA 30067, 6 beds, 4 baths" [ref=f1e1912] [cursor=pointer]:
+                - generic [ref=f1e1913]: FLOOR PLAN
+                - generic [ref=f1e1917]:
+                  - group "carousel" [ref=f1e1918]:
+                    - list [ref=f1e1920]:
+                      - listitem [aria-hidden] [ref=f1e1921]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f1e1923]
+                - generic [ref=f1e1924]:
+                  - generic [ref=f1e1925]: $899,950
+                  - generic [ref=f1e1927]:
+                    - generic [ref=f1e1928]: 6 beds
+                    - generic [ref=f1e1929]: 4 baths
+                    - generic [ref=f1e1930]:
+                      - generic [ref=f1e1931]: 5,173
+                      - text: sq ft
+                  - link "4474 Cove Island Dr NE, Marietta, GA 30067" [ref=f1e1932]:
+                    - /url: /GA/Marietta/4474-Cove-Island-Dr-NE-30067/home/25431169
+                  - generic [ref=f1e1933]: Multi level decking • Striking wine cellar • 0.72 acre lot
+              - button "Property at 4581 Fountain Dr NE, Marietta, GA 30067, 3 beds, 3.5 baths" [ref=f1e1936] [cursor=pointer]:
+                - generic [ref=f1e1937]:
+                  - group "carousel" [ref=f1e1938]:
+                    - list [ref=f1e1940]:
+                      - listitem [aria-hidden] [ref=f1e1941]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f1e1943]
+                - generic [ref=f1e1944]:
+                  - generic [ref=f1e1945]: $975,000
+                  - generic [ref=f1e1947]:
+                    - generic [ref=f1e1948]: 3 beds
+                    - generic [ref=f1e1949]: 3.5 baths
+                    - generic [ref=f1e1950]:
+                      - generic [ref=f1e1951]: 3,182
+                      - text: sq ft
+                  - link "4581 Fountain Dr NE, Marietta, GA 30067" [ref=f1e1952]:
+                    - /url: /GA/Marietta/4581-Fountain-Dr-NE-30067/home/25422434
+                  - generic [ref=f1e1953]: Open floorplan • Private office • Lush garden
+              - button "Property at 763 Bayliss Dr, Marietta, GA 30068, 4 beds, 3 baths" [ref=f1e1956] [cursor=pointer]:
+                - generic [ref=f1e1957]: FLOOR PLAN
+                - generic [ref=f1e1961]:
+                  - group "carousel" [ref=f1e1962]:
+                    - list [ref=f1e1964]:
+                      - listitem [aria-hidden] [ref=f1e1965]
+                  - generic:
+                    - img "Georgia MLS (GAMLS)"
+                - generic [ref=f1e1967]:
+                  - generic [ref=f1e1968]: $674,500
+                  - generic [ref=f1e1970]:
+                    - generic [ref=f1e1971]: 4 beds
+                    - generic [ref=f1e1972]: 3 baths
+                    - generic [ref=f1e1973]:
+                      - generic [ref=f1e1974]: 2,333
+                      - text: sq ft
+                  - link "763 Bayliss Dr, Marietta, GA 30068" [ref=f1e1975]:
+                    - /url: /GA/Marietta/763-Bayliss-Dr-30068/home/25373610
+                  - generic [ref=f1e1976]: Fully renovated • Peaceful cul-de-sac • Soaring ceilings
+              - button "Property at 905 Forest Pond Dr, Marietta, GA 30068, 4 beds, 3.5 baths" [ref=f1e1979] [cursor=pointer]:
+                - generic [ref=f1e1980]:
+                  - group "carousel" [ref=f1e1981]:
+                    - list [ref=f1e1983]:
+                      - listitem [aria-hidden] [ref=f1e1984]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f1e1986]
+                - generic [ref=f1e1987]:
+                  - generic [ref=f1e1988]: $795,000
+                  - generic [ref=f1e1990]:
+                    - generic [ref=f1e1991]: 4 beds
+                    - generic [ref=f1e1992]: 3.5 baths
+                    - generic [ref=f1e1993]:
+                      - generic [ref=f1e1994]: 4,092
+                      - text: sq ft
+                  - link "905 Forest Pond Dr, Marietta, GA 30068" [ref=f1e1995]:
+                    - /url: /GA/Marietta/905-Forest-Pond-Dr-30068/home/25423748
+                  - generic [ref=f1e1996]: Corner lot • Updated kitchen • Marble countertops
+              - button "Property at 7170 Riverside Dr NW, Sandy Springs, GA 30328, 4 beds, 3.5 baths" [ref=f1e1999] [cursor=pointer]:
+                - generic [ref=f1e2000]: 3D WALKTHROUGH
+                - generic [ref=f1e2004]:
+                  - group "carousel" [ref=f1e2005]:
+                    - list [ref=f1e2007]:
+                      - listitem [aria-hidden] [ref=f1e2008]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f1e2010]
+                - generic [ref=f1e2011]:
+                  - generic [ref=f1e2012]: $699,990
+                  - generic [ref=f1e2014]:
+                    - generic [ref=f1e2015]: 4 beds
+                    - generic [ref=f1e2016]: 3.5 baths
+                    - generic [ref=f1e2017]:
+                      - generic [ref=f1e2018]: 3,966
+                      - text: sq ft
+                  - link "7170 Riverside Dr NW, Sandy Springs, GA 30328" [ref=f1e2019]:
+                    - /url: /GA/Sandy-Springs/7170-Riverside-Dr-30328/home/24576862
+                  - generic [ref=f1e2020]: Renovated home • Convenient access • 0.65 acre lot
+            - button "View more homes" [ref=f1e2023] [cursor=pointer]
+        - generic [ref=f1e2025]:
+          - heading "New listings for sale in 30068" [level=2] [ref=f1e2026]
+          - generic [ref=f1e2032]:
+            - button "Property at 392 Greenfield Ct, Marietta, GA 30068, 5 beds, 3.5 baths" [ref=f1e2034] [cursor=pointer]:
+              - generic [ref=f1e2035]:
+                - group "carousel" [ref=f1e2036]:
+                  - list [ref=f1e2038]:
+                    - listitem [aria-hidden] [ref=f1e2039]
+                - img "First Multiple Listing Service (FMLS)" [ref=f1e2041]
+              - generic [ref=f1e2042]:
+                - generic [ref=f1e2043]: $685,000
+                - generic [ref=f1e2045]:
+                  - generic [ref=f1e2046]: 5 beds
+                  - generic [ref=f1e2047]: 3.5 baths
+                  - generic [ref=f1e2048]:
+                    - generic [ref=f1e2049]: 2,782
+                    - text: sq ft
+                - link "392 Greenfield Ct, Marietta, GA 30068" [ref=f1e2050]:
+                  - /url: /GA/Marietta/392-Greenfield-Ct-30068/home/25281467
+                - generic [ref=f1e2051]: Mother-in-law suite • Separate entrance • Kitchenette
+            - button "Property at 743 Noble Oak Dr, Marietta, GA 30068, 4 beds, 2.5 baths" [ref=f1e2054] [cursor=pointer]:
+              - generic [ref=f1e2055]:
+                - group "carousel" [ref=f1e2056]:
+                  - list [ref=f1e2058]:
+                    - listitem [aria-hidden] [ref=f1e2059]
+                - img "First Multiple Listing Service (FMLS)" [ref=f1e2061]
+              - generic [ref=f1e2062]:
+                - generic [ref=f1e2063]: $799,900
+                - generic [ref=f1e2065]:
+                  - generic [ref=f1e2066]: 4 beds
+                  - generic [ref=f1e2067]: 2.5 baths
+                  - generic [ref=f1e2068]:
+                    - generic [ref=f1e2069]: 2,742
+                    - text: sq ft
+                - link "743 Noble Oak Dr, Marietta, GA 30068" [ref=f1e2070]:
+                  - /url: /GA/Marietta/743-Noble-Oak-Dr-30068/home/25478567
+                - generic [ref=f1e2071]: Brand new roof • Cul-de-sac location • Rose oak community
+            - button "Property at 504 Park Ridge Cir, Marietta, GA 30068, 1 bed, 1 bath" [ref=f1e2074] [cursor=pointer]:
+              - generic [ref=f1e2075]:
+                - group "carousel" [ref=f1e2076]:
+                  - list [ref=f1e2078]:
+                    - listitem [aria-hidden] [ref=f1e2079]
+                - img "First Multiple Listing Service (FMLS)" [ref=f1e2081]
+              - generic [ref=f1e2082]:
+                - generic [ref=f1e2083]: $205,000
+                - generic [ref=f1e2085]:
+                  - generic [ref=f1e2086]: 1 bed
+                  - generic [ref=f1e2087]: 1 bath
+                  - generic [ref=f1e2088]:
+                    - generic [ref=f1e2089]: 1,043
+                    - text: sq ft
+                - link "504 Park Ridge Cir, Marietta, GA 30068" [ref=f1e2090]:
+                  - /url: /GA/Marietta/504-Park-Ridge-Cir-30068/home/25378815
+                - generic [ref=f1e2091]: Versatile sunroom • Updated appliances • New hvac system
+            - button "Property at 3452 Greenfield Dr, Marietta, GA 30068, 6 beds, 7.5 baths" [ref=f1e2094] [cursor=pointer]:
+              - generic [ref=f1e2095]: 3D WALKTHROUGH
+              - generic [ref=f1e2099]:
+                - group "carousel" [ref=f1e2100]:
+                  - list [ref=f1e2102]:
+                    - listitem [aria-hidden] [ref=f1e2103]
+                - img "First Multiple Listing Service (FMLS)" [ref=f1e2105]
+              - generic [ref=f1e2106]:
+                - generic [ref=f1e2107]: $3,195,000
+                - generic [ref=f1e2109]:
+                  - generic [ref=f1e2110]: 6 beds
+                  - generic [ref=f1e2111]: 7.5 baths
+                  - generic [ref=f1e2112]:
+                    - generic [ref=f1e2113]: 8,041
+                    - text: sq ft
+                - link "3452 Greenfield Dr, Marietta, GA 30068" [ref=f1e2114]:
+                  - /url: /GA/Marietta/3452-Greenfield-Dr-30068/home/25430652
+                - generic [ref=f1e2115]: Resort style pool • Golf course • Custom closets
+        - generic [ref=f1e2119]:
+          - heading "Home values near 962 Glenverness Dr" [level=2] [ref=f1e2120]
+          - generic [ref=f1e2121]: Data from public records.
+          - generic [ref=f1e2122]:
+            - generic [ref=f1e2125]:
+              - table [ref=f1e2126]:
+                - rowgroup [ref=f1e2127]:
+                  - row [ref=f1e2128]:
+                    - columnheader [ref=f1e2129]: Address
+                    - columnheader [ref=f1e2130]: Redfin Estimate
+                - rowgroup [ref=f1e2131]:
+                  - row [ref=f1e2132]:
+                    - cell [ref=f1e2133]:
+                      - link [ref=f1e2135] [cursor=pointer]:
+                        - /url: /GA/Marietta/957-Glenverness-Dr-30068/home/25423666
+                        - text: 957 Glenverness Drive
+                        - generic [ref=f1e2136]: Marietta, GA
+                      - generic [ref=f1e2137]: 5 Beds | 4.5 Baths | - Sq. Ft.
+                    - cell [ref=f1e2138]: $1,083,844
+                  - row [ref=f1e2139]:
+                    - cell [ref=f1e2140]:
+                      - link [ref=f1e2142] [cursor=pointer]:
+                        - /url: /GA/Marietta/955-Glenverness-Dr-30068/home/25423669
+                        - text: 955 Glenverness Drive
+                        - generic [ref=f1e2143]: Marietta, GA
+                      - generic [ref=f1e2144]: 4 Beds | 4 Baths | 4499 Sq. Ft.
+                    - cell [ref=f1e2145]: $1,028,933
+                  - row [ref=f1e2146]:
+                    - cell [ref=f1e2147]:
+                      - link [ref=f1e2149] [cursor=pointer]:
+                        - /url: /GA/Marietta/958-Glenverness-Dr-30068/home/25423687
+                        - text: 958 Glenverness Drive
+                        - generic [ref=f1e2150]: Marietta, GA
+                      - generic [ref=f1e2151]: 5 Beds | 5 Baths | 5742 Sq. Ft.
+                    - cell [ref=f1e2152]: $1,128,864
+                  - row [ref=f1e2153]:
+                    - cell [ref=f1e2154]:
+                      - link [ref=f1e2156] [cursor=pointer]:
+                        - /url: /GA/Marietta/952-Glenverness-Dr-30068/home/25475750
+                        - text: 952 Glenverness Drive
+                        - generic [ref=f1e2157]: Marietta, GA
+                      - generic [ref=f1e2158]: 6 Beds | 5 Baths | 5919 Sq. Ft.
+                    - cell [ref=f1e2159]: $1,001,288
+                  - row [ref=f1e2160]:
+                    - cell [ref=f1e2161]:
+                      - link [ref=f1e2163] [cursor=pointer]:
+                        - /url: /GA/Marietta/5251-Mill-Run-Dr-30068/home/25272166
+                        - text: 5251 Mill Run Drive
+                        - generic [ref=f1e2164]: Marietta, GA
+                      - generic [ref=f1e2165]: 4 Beds | 3 Baths | - Sq. Ft.
+                    - cell [ref=f1e2166]: $605,176
+                  - row [ref=f1e2167]:
+                    - cell [ref=f1e2168]:
+                      - link [ref=f1e2170] [cursor=pointer]:
+                        - /url: /GA/Marietta/924-Forest-Pond-Dr-30068/home/25306695
+                        - text: 924 Forest Pond Drive
+                        - generic [ref=f1e2171]: Marietta, GA
+                      - generic [ref=f1e2172]: 4 Beds | 3.5 Baths | 3945 Sq. Ft.
+                    - cell [ref=f1e2173]: $787,482
+                  - row [ref=f1e2174]:
+                    - cell [ref=f1e2175]:
+                      - link [ref=f1e2177] [cursor=pointer]:
+                        - /url: /GA/Marietta/5281-Mill-Run-Dr-30068/home/25328619
+                        - text: 5281 Mill Run Drive
+                        - generic [ref=f1e2178]: Marietta, GA
+                      - generic [ref=f1e2179]: 3 Beds | 2.5 Baths | 2075 Sq. Ft.
+                    - cell [ref=f1e2180]: $509,105
+              - table [ref=f1e2181]:
+                - rowgroup [ref=f1e2182]:
+                  - row [ref=f1e2183]:
+                    - columnheader [ref=f1e2184]: Address
+                    - columnheader [ref=f1e2185]: Redfin Estimate
+                - rowgroup [ref=f1e2186]:
+                  - row [ref=f1e2187]:
+                    - cell [ref=f1e2188]:
+                      - link [ref=f1e2190] [cursor=pointer]:
+                        - /url: /GA/Marietta/964-Glenverness-Dr-30068/home/25423667
+                        - text: 964 Glenverness Drive
+                        - generic [ref=f1e2191]: Marietta, GA
+                      - generic [ref=f1e2192]: 5 Beds | 4.5 Baths | 5623 Sq. Ft.
+                    - cell [ref=f1e2193]: $1,165,362
+                  - row [ref=f1e2194]:
+                    - cell [ref=f1e2195]:
+                      - link [ref=f1e2197] [cursor=pointer]:
+                        - /url: /GA/Marietta/950-Glenverness-Dr-30068/home/25423685
+                        - text: 950 Glenverness Drive
+                        - generic [ref=f1e2198]: Marietta, GA
+                      - generic [ref=f1e2199]: 5 Beds | 4.5 Baths | 5126 Sq. Ft.
+                    - cell [ref=f1e2200]: $1,114,908
+                  - row [ref=f1e2201]:
+                    - cell [ref=f1e2202]:
+                      - link [ref=f1e2204] [cursor=pointer]:
+                        - /url: /GA/Marietta/960-Glenverness-Dr-30068/home/25423688
+                        - text: 960 Glenverness Drive
+                        - generic [ref=f1e2205]: Marietta, GA
+                      - generic [ref=f1e2206]: 4 Beds | 3.5 Baths | 3805 Sq. Ft.
+                    - cell [ref=f1e2207]: $826,341
+                  - row [ref=f1e2208]:
+                    - cell [ref=f1e2209]:
+                      - link [ref=f1e2211] [cursor=pointer]:
+                        - /url: /GA/Marietta/5271-Mill-Run-Dr-30068/home/25272160
+                        - text: 5271 Mill Run Drive
+                        - generic [ref=f1e2212]: Marietta, GA
+                      - generic [ref=f1e2213]: 4 Beds | 3.5 Baths | - Sq. Ft.
+                    - cell [ref=f1e2214]: $629,816
+                  - row [ref=f1e2215]:
+                    - cell [ref=f1e2216]:
+                      - link [ref=f1e2218] [cursor=pointer]:
+                        - /url: /GA/Marietta/5290-Mill-Run-Dr-30068/home/25295627
+                        - text: 5290 Mill Run Drive
+                        - generic [ref=f1e2219]: Marietta, GA
+                      - generic [ref=f1e2220]: 4 Beds | 2.5 Baths | 2432 Sq. Ft.
+                    - cell [ref=f1e2221]: $549,530
+                  - row [ref=f1e2222]:
+                    - cell [ref=f1e2223]:
+                      - link [ref=f1e2225] [cursor=pointer]:
+                        - /url: /GA/Marietta/927-Forest-Pond-Dr-30068/home/25306696
+                        - text: 927 Forest Pond Drive
+                        - generic [ref=f1e2226]: Marietta, GA
+                      - generic [ref=f1e2227]: 4 Beds | 3.5 Baths | 4209 Sq. Ft.
+                    - cell [ref=f1e2228]: $849,030
+                  - row [ref=f1e2229]:
+                    - cell [ref=f1e2230]:
+                      - link [ref=f1e2232] [cursor=pointer]:
+                        - /url: /GA/Marietta/5291-Mill-Run-Dr-30068/home/25328621
+                        - text: 5291 Mill Run Drive
+                        - generic [ref=f1e2233]: Marietta, GA
+                      - generic [ref=f1e2234]: 4 Beds | 2 Baths | 2257 Sq. Ft.
+                    - cell [ref=f1e2235]: $556,575
+              - table [ref=f1e2236]:
+                - rowgroup [ref=f1e2237]:
+                  - row [ref=f1e2238]:
+                    - columnheader [ref=f1e2239]: Address
+                    - columnheader [ref=f1e2240]: Redfin Estimate
+                - rowgroup [ref=f1e2241]:
+                  - row [ref=f1e2242]:
+                    - cell [ref=f1e2243]:
+                      - link [ref=f1e2245] [cursor=pointer]:
+                        - /url: /GA/Marietta/953-Glenverness-Dr-30068/home/25423668
+                        - text: 953 Glenverness Drive
+                        - generic [ref=f1e2246]: Marietta, GA
+                      - generic [ref=f1e2247]: 5 Beds | 4.5 Baths | 4399 Sq. Ft.
+                    - cell [ref=f1e2248]: $975,948
+                  - row [ref=f1e2249]:
+                    - cell [ref=f1e2250]:
+                      - link [ref=f1e2252] [cursor=pointer]:
+                        - /url: /GA/Marietta/956-Glenverness-Dr-30068/home/25423686
+                        - text: 956 Glenverness Drive
+                        - generic [ref=f1e2253]: Marietta, GA
+                      - generic [ref=f1e2254]: 5 Beds | 4.5 Baths | 6042 Sq. Ft.
+                    - cell [ref=f1e2255]: $1,190,089
+                  - row [ref=f1e2256]:
+                    - cell [ref=f1e2257]:
+                      - link [ref=f1e2259] [cursor=pointer]:
+                        - /url: /GA/Marietta/954-Glenverness-Dr-30068/home/25469271
+                        - text: 954 Glenverness Drive
+                        - generic [ref=f1e2260]: Marietta, GA
+                      - generic [ref=f1e2261]: 5 Beds | 4.5 Baths | 6255 Sq. Ft.
+                    - cell [ref=f1e2262]: $1,177,398
+                  - row [ref=f1e2263]:
+                    - cell [ref=f1e2264]:
+                      - link [ref=f1e2266] [cursor=pointer]:
+                        - /url: /GA/Marietta/5261-Mill-Run-Dr-30068/home/25272164
+                        - text: 5261 Mill Run Drive
+                        - generic [ref=f1e2267]: Marietta, GA
+                      - generic [ref=f1e2268]: 4 Beds | 3 Baths | 2660 Sq. Ft.
+                    - cell [ref=f1e2269]: $657,189
+                  - row [ref=f1e2270]:
+                    - cell [ref=f1e2271]:
+                      - link [ref=f1e2273] [cursor=pointer]:
+                        - /url: /GA/Marietta/926-Forest-Pond-Dr-30068/home/25306693
+                        - text: 926 Forest Pond Drive
+                        - generic [ref=f1e2274]: Marietta, GA
+                      - generic [ref=f1e2275]: 4 Beds | 2.5 Baths | 3106 Sq. Ft.
+                    - cell [ref=f1e2276]: $749,475
+                  - row [ref=f1e2277]:
+                    - cell [ref=f1e2278]:
+                      - link [ref=f1e2280] [cursor=pointer]:
+                        - /url: /GA/Marietta/928-Forest-Pond-Dr-30068/home/25306698
+                        - text: 928 Forest Pond Drive
+                        - generic [ref=f1e2281]: Marietta, GA
+                      - generic [ref=f1e2282]: 4 Beds | 2.5 Baths | 2900 Sq. Ft.
+                    - cell [ref=f1e2283]: $694,197
+                  - row [ref=f1e2284]:
+                    - cell [ref=f1e2285]:
+                      - link [ref=f1e2287] [cursor=pointer]:
+                        - /url: /GA/Marietta/5301-Mill-Run-Dr-30068/home/25378786
+                        - text: 5301 Mill Run Drive
+                        - generic [ref=f1e2288]: Marietta, GA
+                      - generic [ref=f1e2289]: 4 Beds | 2.5 Baths | 3415 Sq. Ft.
+                    - cell [ref=f1e2290]: $642,722
+            - button "Show all content" [ref=f1e2293] [cursor=pointer]: Show more
+      - generic [ref=f1e2300]:
+        - text: Property information provided by FMLS when last listed in 2018.
+        - generic [ref=f1e2301]: This data may not match public records.
+        - text: Learn more.
+      - generic [ref=f1e2304]:
+        - heading "More real estate resources" [level=2] [ref=f1e2305]
+        - navigation "Breadcrumbs" [ref=f1e2306]:
+          - list [ref=f1e2307]:
+            - listitem [ref=f1e2308]:
+              - link "Redfin" [ref=f1e2309] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f1e2313]:
+              - link "Georgia" [ref=f1e2314] [cursor=pointer]:
+                - /url: /state/Georgia
+            - listitem [ref=f1e2318]:
+              - link "Marietta" [ref=f1e2319] [cursor=pointer]:
+                - /url: /city/12766/GA/Marietta
+            - listitem [ref=f1e2323]: 962 Glenverness Dr, Marietta, GA 30068
+        - tablist [ref=f1e2325]:
+          - tab "Zip Codes" [ref=f1e2326] [cursor=pointer]
+          - tab "Cities" [ref=f1e2328] [cursor=pointer]
+          - tab "Neighborhoods" [ref=f1e2330] [cursor=pointer]
+          - tab "Popular Searches" [ref=f1e2332] [cursor=pointer]
+          - tab "Homes for rent" [ref=f1e2334] [cursor=pointer]
+        - tabpanel "Zip Codes" [ref=f1e2336]:
+          - list [ref=f1e2337]:
+            - listitem [ref=f1e2338]:
+              - link "30068 homes for sale" [ref=f1e2339] [cursor=pointer]:
+                - /url: /zipcode/30068
+            - listitem [ref=f1e2340]:
+              - link "30350 homes for sale" [ref=f1e2341] [cursor=pointer]:
+                - /url: /zipcode/30350
+            - listitem [ref=f1e2342]:
+              - link "30328 homes for sale" [ref=f1e2343] [cursor=pointer]:
+                - /url: /zipcode/30328
+            - listitem [ref=f1e2344]:
+              - link "30075 homes for sale" [ref=f1e2345] [cursor=pointer]:
+                - /url: /zipcode/30075
+            - listitem [ref=f1e2346]:
+              - link "30067 homes for sale" [ref=f1e2347] [cursor=pointer]:
+                - /url: /zipcode/30067
+            - listitem [ref=f1e2348]:
+              - link "30062 homes for sale" [ref=f1e2349] [cursor=pointer]:
+                - /url: /zipcode/30062
+            - listitem [ref=f1e2350]:
+              - link "30338 homes for sale" [ref=f1e2351] [cursor=pointer]:
+                - /url: /zipcode/30338
+            - listitem [ref=f1e2352]:
+              - link "30346 homes for sale" [ref=f1e2353] [cursor=pointer]:
+                - /url: /zipcode/30346
+            - listitem [ref=f1e2354]:
+              - link "30327 homes for sale" [ref=f1e2355] [cursor=pointer]:
+                - /url: /zipcode/30327
+            - listitem [ref=f1e2356]:
+              - link "30076 homes for sale" [ref=f1e2357] [cursor=pointer]:
+                - /url: /zipcode/30076
+            - listitem [ref=f1e2358]:
+              - link "30339 homes for sale" [ref=f1e2359] [cursor=pointer]:
+                - /url: /zipcode/30339
+            - listitem [ref=f1e2360]:
+              - link "30342 homes for sale" [ref=f1e2361] [cursor=pointer]:
+                - /url: /zipcode/30342
+            - listitem [ref=f1e2362]:
+              - link "30319 homes for sale" [ref=f1e2363] [cursor=pointer]:
+                - /url: /zipcode/30319
+            - listitem [ref=f1e2364]:
+              - link "30077 homes for sale" [ref=f1e2365] [cursor=pointer]:
+                - /url: /zipcode/30077
+            - listitem [ref=f1e2366]:
+              - link "30341 homes for sale" [ref=f1e2367] [cursor=pointer]:
+                - /url: /zipcode/30341
+            - listitem [ref=f1e2368]:
+              - link "30066 homes for sale" [ref=f1e2369] [cursor=pointer]:
+                - /url: /zipcode/30066
+            - listitem [ref=f1e2370]:
+              - link "30009 homes for sale" [ref=f1e2371] [cursor=pointer]:
+                - /url: /zipcode/30009
+            - listitem [ref=f1e2372]:
+              - link "30022 homes for sale" [ref=f1e2373] [cursor=pointer]:
+                - /url: /zipcode/30022
+            - listitem [ref=f1e2374]:
+              - link "30360 homes for sale" [ref=f1e2375] [cursor=pointer]:
+                - /url: /zipcode/30360
+            - listitem [ref=f1e2376]:
+              - link "30060 homes for sale" [ref=f1e2377] [cursor=pointer]:
+                - /url: /zipcode/30060
+  - generic [ref=f1e2380]:
+    - generic [ref=f1e2381]:
+      - paragraph [ref=f1e2382]: Join us
+      - link "Become an Agent" [ref=f1e2384] [cursor=pointer]:
+        - /url: https://careers.redfin.com/real-estate
+      - link "Get referrals" [ref=f1e2386] [cursor=pointer]:
+        - /url: /partners
+      - link "Careers" [ref=f1e2388] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/
+      - generic [ref=f1e2389]:
+        - paragraph [ref=f1e2390]: Find homes faster
+        - link [ref=f1e2392] [cursor=pointer]:
+          - /url: https://redfin.onelink.me/iy7h/wk66abnm
+          - img "Download the Redfin App on the Apple App Store" [ref=f1e2393]
+        - link [ref=f1e2395] [cursor=pointer]:
+          - /url: https://redfin.onelink.me/iy7h/wk66abnm
+          - img "Download the Redfin App from the Google Play Store" [ref=f1e2396]
+    - generic [ref=f1e2397]:
+      - paragraph [ref=f1e2398]: About us
+      - link "Why Redfin?" [ref=f1e2400] [cursor=pointer]:
+        - /url: /why-redfin
+      - link "Community Impact" [ref=f1e2402] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/culture/community
+      - link "Inclusion" [ref=f1e2404] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/culture/inclusion
+      - link "Culture" [ref=f1e2406] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/culture/philosophies
+      - link "Press" [ref=f1e2408] [cursor=pointer]:
+        - /url: "/news/press-center/"
+      - link "Investors" [ref=f1e2410] [cursor=pointer]:
+        - /url: https://ir.rocketcompanies.com/
+      - link "Blog" [ref=f1e2412] [cursor=pointer]:
+        - /url: "/blog/"
+      - link "Real Estate News" [ref=f1e2414] [cursor=pointer]:
+        - /url: "/news/"
+    - generic [ref=f1e2415]:
+      - paragraph [ref=f1e2416]: Find us
+      - generic [ref=f1e2417]:
+        - link "Contact Us" [ref=f1e2419] [cursor=pointer]:
+          - /url: /about/contact-us
+        - link "Help Center" [ref=f1e2421] [cursor=pointer]:
+          - /url: https://support.redfin.com/hc/en-us
+        - button "Advertise" [ref=f1e2424] [cursor=pointer]
+      - list [ref=f1e2426]:
+        - listitem [ref=f1e2427]:
+          - link "Redfin Facebook" [ref=f1e2428] [cursor=pointer]:
+            - /url: https://www.facebook.com/redfin
+        - listitem [ref=f1e2433]:
+          - link "Redfin Twitter" [ref=f1e2434] [cursor=pointer]:
+            - /url: https://twitter.com/Redfin
+        - listitem [ref=f1e2438]:
+          - link "Redfin TikTok" [ref=f1e2439] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@redfinrealestate
+        - listitem [ref=f1e2443]:
+          - link "Redfin Instagram" [ref=f1e2444] [cursor=pointer]:
+            - /url: https://www.instagram.com/redfinrealestate/
+      - paragraph [ref=f1e2448]: Subsidiaries
+      - generic [ref=f1e2449]:
+        - link "Rent." [ref=f1e2451] [cursor=pointer]:
+          - /url: https://www.rent.com/
+        - link "ApartmentGuide" [ref=f1e2453] [cursor=pointer]:
+          - /url: https://www.apartmentguide.com/
+      - paragraph [ref=f1e2454]: Affiliated Business
+      - generic [ref=f1e2455]:
+        - link "Rocket Close" [ref=f1e2457] [cursor=pointer]:
+          - /url: https://www.rocketclose.com/
+        - link "Rocket Mortgage" [ref=f1e2459] [cursor=pointer]:
+          - /url: https://www.rocketmortgage.com/
+      - generic [ref=f1e2460]:
+        - paragraph [ref=f1e2461]: Countries
+        - paragraph [ref=f1e2462]:
+          - generic [ref=f1e2463]:
+            - img "US flag" [ref=f1e2464]
+            - text: United States
+        - paragraph [ref=f1e2465]:
+          - link [ref=f1e2466] [cursor=pointer]:
+            - /url: https://www.redfin.ca/
+            - img "Canadian flag" [ref=f1e2467]
+            - text: Canada
+    - generic [ref=f1e2469]:
+      - paragraph [ref=f1e2470]: "Copyright: © 2026 Redfin. All rights reserved."
+      - paragraph [ref=f1e2471]:
+        - text: "Updated September 2025: By searching, you agree to the"
+        - link "Terms of Use" [ref=f1e2472] [cursor=pointer]:
+          - /url: /about/terms-of-use
+        - text: ", and"
+        - link "Privacy Policy" [ref=f1e2473] [cursor=pointer]:
+          - /url: /about/privacy-policy
+        - text: .
+      - paragraph [ref=f1e2474]:
+        - link "Do not sell or share my personal information" [ref=f1e2475] [cursor=pointer]:
+          - /url: /about/privacy/cookie
+        - text: .
+      - paragraph [ref=f1e2476]: REDFIN and all REDFIN variants, WALK SCORE, and the R logos, are trademarks of Redfin Corporation, registered or pending in the USPTO.
+      - paragraph [ref=f1e2477]:
+        - link "Redfin Brokerage Licenses" [ref=f1e2478] [cursor=pointer]:
+          - /url: https://ssl.cdn-redfin.com/vLATEST/images/brokerage-licenses/State_Brokerage_License_Numbers.pdf
+      - paragraph [ref=f1e2479]: "California DRE #01521930"
+      - paragraph [ref=f1e2480]:
+        - text: Redfin is licensed to do business in New York as Redfin Real Estate.
+        - link "NY Standard Operating Procedures" [ref=f1e2481] [cursor=pointer]:
+          - /url: https://redfin.widen.net/s/c2njc52hnk/redfin_new-york-standardized-operating-procedures
+      - paragraph [ref=f1e2482]:
+        - text: New Mexico
+        - link "New Mexico Real Estate Licenses" [ref=f1e2483] [cursor=pointer]:
+          - /url: https://ssl.cdn-redfin.com/vLATEST/images/nm-licenses/redfin_new_mexico_licenses.pdf
+          - text: Real Estate Licenses
+      - paragraph [ref=f1e2484]:
+        - text: "TREC:"
+        - link "Info About Brokerage Services" [ref=f1e2485] [cursor=pointer]:
+          - /url: https://ssl.cdn-redfin.com/vLATEST/images/about/ibs-statement/texas.pdf
+        - text: ","
+        - link "Consumer Protection Notice" [ref=f1e2486] [cursor=pointer]:
+          - /url: https://www.trec.texas.gov/forms/consumer-protection-notice
+      - paragraph [ref=f1e2487]:
+        - text: "All mortgage lending products and information are provided by Rocket Mortgage, LLC | NMLS #3030;"
+        - link "www.NMLSConsumerAccess.org" [ref=f1e2488] [cursor=pointer]:
+          - /url: https://www.nmlsconsumeraccess.org/
+        - text: .
+        - link "Licensed in 50 states" [ref=f1e2489] [cursor=pointer]:
+          - /url: https://www.rocketmortgage.com/legal/disclosures-licenses
+        - text: . This site is not authorized by the New York State Department of Financial Services for mortgage solicitation or loan applications activities related to properties located in the State of New York.
+      - paragraph [ref=f1e2490]: Redfin Corporation is an affiliated business of Rocket Limited Partnership. Each company, and their subsidiaries, are separate legal entities operated and managed through its own management and governance structures.
+      - paragraph [ref=f1e2491]:
+        - text: If you are using a screen reader, or having trouble reading this website, please call Redfin Customer Support for help at
+        - link "1-844-759-7732" [ref=f1e2492] [cursor=pointer]:
+          - /url: tel:1-844-759-7732
+        - text: .
+      - paragraph [ref=f1e2493]:
+        - link [ref=f1e2495] [cursor=pointer]:
+          - /url: /about/terms-of-use#Equal_Housing_Opportunity
+          - img "Equal Housing Opportunity" [ref=f1e2496]
+        - generic [ref=f1e2497]:
+          - text: REDFIN IS COMMITTED TO AND ABIDES BY THE FAIR HOUSING ACT AND EQUAL OPPORTUNITY ACT. READ REDFIN'S
+          - link "FAIR HOUSING POLICY" [ref=f1e2498] [cursor=pointer]:
+            - /url: /about/fair-housing-policy
+          - text: AND THE
+          - link "NEW YORK STATE FAIR HOUSING NOTICE" [ref=f1e2499] [cursor=pointer]:
+            - /url: https://www.dos.ny.gov/licensing/docs/FairHousingNotice_new.pdf
+          - text: .
+    - generic [ref=f1e2501]:
+      - text: GreatSchools Ratings provided by
+      - link "GreatSchools.org" [ref=f1e2502] [cursor=pointer]:
+        - /url: http://www.greatschools.org/
+      - text: .

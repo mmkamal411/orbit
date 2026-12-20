@@ -1,0 +1,724 @@
+- generic [ref=f66e2]:
+  - generic [ref=f66e5]:
+    - banner [ref=f66e6]:
+      - button "Redfin Homepage Link" [ref=f66e9] [cursor=pointer]
+      - generic [ref=f66e16]:
+        - button "Join / Sign in" [ref=f66e18] [cursor=pointer]
+        - button "Redfin Navigation Menu" [ref=f66e20] [cursor=pointer]
+    - generic:
+      - generic [ref=f66e26]:
+        - link [ref=f66e27] [cursor=pointer]:
+          - /url: ""
+        - button [ref=f66e33] [cursor=pointer]
+      - generic [ref=f66e38]:
+        - button [ref=f66e40] [cursor=pointer]: Join / Sign in
+        - separator [ref=f66e41]
+        - searchbox [ref=f66e50]
+        - list [ref=f66e51]:
+          - listitem [ref=f66e52]:
+            - button [ref=f66e53] [cursor=pointer]
+          - listitem [ref=f66e58]:
+            - button [ref=f66e59] [cursor=pointer]
+          - listitem [ref=f66e64]:
+            - button [ref=f66e65] [cursor=pointer]
+          - listitem [ref=f66e70]:
+            - button [ref=f66e71] [cursor=pointer]
+          - listitem [ref=f66e76]:
+            - button [ref=f66e77] [cursor=pointer]
+        - link [ref=f66e83] [cursor=pointer]:
+          - /url: https://redfin.onelink.me/iy7h?browserId=e0F2NosHShSwaP-mB91Wjw
+          - generic [ref=f66e94]:
+            - generic [ref=f66e95]: Explore homes easier in the app
+            - generic [ref=f66e96]: (1.3M+)
+  - generic [ref=f66e123]:
+    - heading "Redfin Early Access. Find it first." [level=1] [ref=f66e124]: Redfin Early Access.Find it first.
+    - generic [ref=f66e126]:
+      - tablist [ref=f66e128]:
+        - tab "Buy" [ref=f66e129] [cursor=pointer]
+        - tab "Mortgage" [ref=f66e131] [cursor=pointer]
+        - tab "Sell" [ref=f66e133] [cursor=pointer]
+        - tab "Rent" [ref=f66e135] [cursor=pointer]
+        - tab "My Home Value" [ref=f66e137] [cursor=pointer]
+      - tabpanel [ref=f66e139]:
+        - generic [ref=f66e143]:
+          - searchbox "Search for properties" [ref=f66e145]
+          - button "submit search" [ref=f66e146] [cursor=pointer]
+  - generic [ref=f66e152]:
+    - heading "Recommended for you based on homes you’ve looked at" [level=2] [ref=f66e153]
+    - group "carousel" [ref=f66e154]:
+      - list [ref=f66e156]:
+        - listitem [aria-hidden] [ref=f66e157]:
+          - button [ref=f66e778] [cursor=pointer]:
+            - generic [ref=f66e779]
+            - generic [ref=f66e793]
+        - listitem [aria-hidden] [ref=f66e166]:
+          - button [ref=f66e813] [cursor=pointer]:
+            - generic [ref=f66e814]
+            - generic [ref=f66e846]
+        - listitem [aria-hidden] [ref=f66e175]:
+          - generic [ref=f66e866]:
+            - generic [ref=f66e867]: See 4 more recommendations
+            - button [ref=f66e868] [cursor=pointer]: Join or sign in
+  - generic [ref=f66e188]:
+    - generic [aria-hidden] [ref=f66e189]:
+      - generic [ref=f66e192]:
+        - link [ref=f66e193] [cursor=pointer]:
+          - /url: real-estate-agents
+          - heading [level=3] [ref=f66e194]: Buy
+        - paragraph [ref=f66e195]:
+          - text: Redfin agents are among the most experienced in the industry and can help you win in today’s market.
+          - link [ref=f66e197]:
+            - /url: disclaimer
+            - link [ref=f66e198] [cursor=pointer]
+      - button [ref=f66e203] [cursor=pointer]: Find an agent
+    - generic [aria-hidden] [ref=f66e204]:
+      - generic [ref=f66e207]:
+        - link [ref=f66e208] [cursor=pointer]:
+          - /url: mortgage-purchase-or-refinance?context=153
+          - heading [level=3] [ref=f66e209]: Mortgage
+        - paragraph [ref=f66e210]:
+          - text: Rocket Mortgage
+          - link [ref=f66e212]:
+            - /url: disclaimer
+            - link [ref=f66e213] [cursor=pointer]
+          - text: delivers award-winning service with competitive rates, fast pre-approvals, and seamless closings.
+      - button [ref=f66e218] [cursor=pointer]: Get prequalified
+    - generic [aria-hidden] [ref=f66e219]:
+      - generic [ref=f66e222]:
+        - link [ref=f66e223] [cursor=pointer]:
+          - /url: why-sell
+          - heading [level=3] [ref=f66e224]: Sell
+        - paragraph [ref=f66e225]:
+          - text: We know how to price, market, and sell your home for top dollar. And we do it all for half the listing fee others often charge.
+          - link [ref=f66e227]:
+            - /url: disclaimer
+            - link [ref=f66e228] [cursor=pointer]
+      - button [ref=f66e233] [cursor=pointer]: Learn more
+    - generic [aria-hidden] [ref=f66e234]:
+      - generic [ref=f66e237]:
+        - link [ref=f66e238] [cursor=pointer]:
+          - /url: rentals
+          - heading [level=3] [ref=f66e239]: Rent
+        - paragraph [ref=f66e240]: Whether you’re searching for apartments, condos, or rental homes, we make it easy to find a place you’ll love.
+      - button [ref=f66e242] [cursor=pointer]: Explore rentals
+  - generic [ref=f66e245]:
+    - img "Mobile phone with QR code." [ref=f66e247]
+    - generic [ref=f66e249]:
+      - heading "Get the Redfin app" [level=2] [ref=f66e251]
+      - generic [ref=f66e252]: Download our top-rated real estate app for iOS or Android to get alerts the moment your dream home hits the market.
+  - generic [ref=f66e256]:
+    - generic [ref=f66e257]:
+      - heading "Talk to a Redfin agent" [level=2] [ref=f66e258]
+      - paragraph [ref=f66e259]: You’ll be connected with an expert local agent—there’s no pressure or obligation.
+      - paragraph [ref=f66e260]: All fields are required.
+    - form "Contact Redfin" [ref=f66e261]:
+      - generic [ref=f66e262]:
+        - generic "Search field" [ref=f66e264]:
+          - text: Where are you searching for homes?
+          - generic [ref=f66e267]:
+            - searchbox "Search for properties" [ref=f66e269]: Atlanta
+            - button "submit search" [ref=f66e270] [cursor=pointer]
+        - generic [ref=f66e275]:
+          - generic [ref=f66e276]:
+            - generic [ref=f66e278]
+            - generic [ref=f66e283]
+          - generic [ref=f66e288]:
+            - generic [ref=f66e289]: What can we help you with?
+            - textbox "What can we help you with?" [ref=f66e291]:
+              - /placeholder: I'm interested in buying, selling or a free consult with a Redfin agent.
+          - generic [ref=f66e292]:
+            - generic [ref=f66e293]: I want financing information.
+            - checkbox "Would you like financing information?" [ref=f66e296] [cursor=pointer]
+          - button "Submit" [ref=f66e297] [cursor=pointer]
+          - generic [ref=f66e298]: By submitting this form, I agree to receive calls and SMS messages from Redfin for the purpose of updates and promotions. Messages may be sent on a recurring basis and frequency will vary. Message and data rates may apply. Consent to receive SMS messages is not required as a condition for purchasing any goods or services. To unsubscribe from SMS messages, reply "STOP" at any time. For assistance, reply "HELP" or visit Privacy Policy and Terms of Use. By proceeding, you confirm that you are creating a Redfin account and have read and agree to our Privacy Policy and Terms of Use.
+  - generic [ref=f66e302]:
+    - heading "Browse the newest homes from around the country" [level=2] [ref=f66e304]
+    - generic [ref=f66e305]:
+      - button "Albany, NY" [ref=f66e306] [cursor=pointer]:
+        - link "Albany, NY" [ref=f66e312]:
+          - /url: city/245/NY/Albany/newest-listings
+      - button "San Antonio, TX" [ref=f66e313] [cursor=pointer]:
+        - link "San Antonio, TX" [ref=f66e319]:
+          - /url: city/16657/TX/San-Antonio/newest-listings
+      - button "St. Louis, MO" [ref=f66e320] [cursor=pointer]:
+        - link "St. Louis, MO" [ref=f66e326]:
+          - /url: city/16661/MO/St-Louis/newest-listings
+      - button "Richmond, VA" [ref=f66e327] [cursor=pointer]:
+        - link "Richmond, VA" [ref=f66e333]:
+          - /url: city/17149/VA/Richmond/newest-listings
+      - button "Salt Lake City, UT" [ref=f66e334] [cursor=pointer]:
+        - link "Salt Lake City, UT" [ref=f66e340]:
+          - /url: city/17150/UT/Salt-Lake-City/newest-listings
+      - button "Spokane, WA" [ref=f66e341] [cursor=pointer]:
+        - link "Spokane, WA" [ref=f66e347]:
+          - /url: city/17154/WA/Spokane/newest-listings
+      - button "Savannah, GA" [ref=f66e348] [cursor=pointer]:
+        - link "Savannah, GA" [ref=f66e354]:
+          - /url: city/17651/GA/Savannah/newest-listings
+      - button "Tampa, FL" [ref=f66e355] [cursor=pointer]:
+        - link "Tampa, FL" [ref=f66e361]:
+          - /url: city/18142/FL/Tampa/newest-listings
+      - button "Toledo, OH" [ref=f66e362] [cursor=pointer]:
+        - link "Toledo, OH" [ref=f66e368]:
+          - /url: city/19458/OH/Toledo/newest-listings
+      - button "Tucson, AZ" [ref=f66e369] [cursor=pointer]:
+        - link "Tucson, AZ" [ref=f66e375]:
+          - /url: city/19459/AZ/Tucson/newest-listings
+  - generic [ref=f66e379]:
+    - generic [ref=f66e380]:
+      - text: Search for homes by city
+      - list [ref=f66e381]:
+        - listitem [ref=f66e382]:
+          - link "Albuquerque real estate" [ref=f66e383] [cursor=pointer]:
+            - /url: city/513/NM/Albuquerque
+        - listitem [ref=f66e384]:
+          - link "Alexandria real estate" [ref=f66e385] [cursor=pointer]:
+            - /url: city/250/VA/Alexandria
+        - listitem [ref=f66e386]:
+          - link "Anchorage real estate" [ref=f66e387] [cursor=pointer]:
+            - /url: city/781/AK/Anchorage
+        - listitem [ref=f66e388]:
+          - link "Arlington real estate" [ref=f66e389] [cursor=pointer]:
+            - /url: city/21282/VA/Arlington
+        - listitem [ref=f66e390]:
+          - link "Ashburn real estate" [ref=f66e391] [cursor=pointer]:
+            - /url: city/29015/VA/Ashburn
+        - listitem [ref=f66e392]:
+          - link "Atlanta real estate" [ref=f66e393] [cursor=pointer]:
+            - /url: city/30756/GA/Atlanta
+        - listitem [ref=f66e394]:
+          - link "Aurora real estate" [ref=f66e395] [cursor=pointer]:
+            - /url: city/29459/IL/Aurora
+        - listitem [ref=f66e396]:
+          - link "Austin real estate" [ref=f66e397] [cursor=pointer]:
+            - /url: city/30818/TX/Austin
+        - listitem [ref=f66e398]:
+          - link "Bakersfield real estate" [ref=f66e399] [cursor=pointer]:
+            - /url: city/953/CA/Bakersfield
+        - listitem [ref=f66e400]:
+          - link "Baltimore real estate" [ref=f66e401] [cursor=pointer]:
+            - /url: city/1073/MD/Baltimore
+        - listitem [ref=f66e402]:
+          - link "Baton Rouge real estate" [ref=f66e403] [cursor=pointer]:
+            - /url: city/1336/LA/Baton-Rouge
+        - listitem [ref=f66e404]:
+          - link "Beaverton real estate" [ref=f66e405] [cursor=pointer]:
+            - /url: city/1432/OR/Beaverton
+        - listitem [ref=f66e406]:
+          - link "Bend real estate" [ref=f66e407] [cursor=pointer]:
+            - /url: city/1543/OR/Bend
+        - listitem [ref=f66e408]:
+          - link "Birmingham real estate" [ref=f66e409] [cursor=pointer]:
+            - /url: city/1823/AL/Birmingham
+        - listitem [ref=f66e410]:
+          - link "Boca Raton real estate" [ref=f66e411] [cursor=pointer]:
+            - /url: city/1903/FL/Boca-Raton
+        - listitem [ref=f66e412]:
+          - link "Boise real estate" [ref=f66e413] [cursor=pointer]:
+            - /url: city/2287/ID/Boise
+        - listitem [ref=f66e414]:
+          - link "Boston real estate" [ref=f66e415] [cursor=pointer]:
+            - /url: city/1826/MA/Boston
+        - listitem [ref=f66e416]:
+          - link "Boulder real estate" [ref=f66e417] [cursor=pointer]:
+            - /url: city/2025/CO/Boulder
+        - listitem [ref=f66e418]:
+          - link "Bowie real estate" [ref=f66e419] [cursor=pointer]:
+            - /url: city/2277/MD/Bowie
+        - listitem [ref=f66e420]:
+          - link "Brentwood real estate" [ref=f66e421] [cursor=pointer]:
+            - /url: city/2112/CA/Brentwood
+        - listitem [ref=f66e422]:
+          - link "Buffalo real estate" [ref=f66e423] [cursor=pointer]:
+            - /url: city/2832/NY/Buffalo
+        - listitem [ref=f66e424]:
+          - link "Burlington real estate" [ref=f66e425] [cursor=pointer]:
+            - /url: city/2749/VT/Burlington
+        - listitem [ref=f66e426]:
+          - link "Cape Coral real estate" [ref=f66e427] [cursor=pointer]:
+            - /url: city/2654/FL/Cape-Coral
+        - listitem [ref=f66e428]:
+          - link "Chandler real estate" [ref=f66e429] [cursor=pointer]:
+            - /url: city/3104/AZ/Chandler
+        - listitem [ref=f66e430]:
+          - link "Charleston real estate" [ref=f66e431] [cursor=pointer]:
+            - /url: city/3478/SC/Charleston
+        - listitem [ref=f66e432]:
+          - link "Charlotte real estate" [ref=f66e433] [cursor=pointer]:
+            - /url: city/3105/NC/Charlotte
+        - listitem [ref=f66e434]:
+          - link "Chattanooga real estate" [ref=f66e435] [cursor=pointer]:
+            - /url: city/3641/TN/Chattanooga
+        - listitem [ref=f66e436]:
+          - link "Chicago real estate" [ref=f66e437] [cursor=pointer]:
+            - /url: city/29470/IL/Chicago
+        - listitem [ref=f66e438]:
+          - link "Cincinnati real estate" [ref=f66e439] [cursor=pointer]:
+            - /url: city/3879/OH/Cincinnati
+        - listitem [ref=f66e440]:
+          - link "Colorado Springs real estate" [ref=f66e441] [cursor=pointer]:
+            - /url: city/4147/CO/Colorado-Springs
+      - button "Show all content" [ref=f66e442] [cursor=pointer]: Show more
+    - generic [ref=f66e446]:
+      - text: Search for homes by state
+      - link "View full list" [ref=f66e447] [cursor=pointer]:
+        - /url: sitemap
+      - list [ref=f66e448]:
+        - listitem [ref=f66e449]:
+          - link "Alabama" [ref=f66e450] [cursor=pointer]:
+            - /url: sitemap/AL/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e451] [cursor=pointer]:
+            - /url: state/Alabama
+        - listitem [ref=f66e452]:
+          - link "Alaska" [ref=f66e453] [cursor=pointer]:
+            - /url: sitemap/AK/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e454] [cursor=pointer]:
+            - /url: state/Alaska
+        - listitem [ref=f66e455]:
+          - link "Arizona" [ref=f66e456] [cursor=pointer]:
+            - /url: sitemap/AZ/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e457] [cursor=pointer]:
+            - /url: state/Arizona
+        - listitem [ref=f66e458]:
+          - link "Arkansas" [ref=f66e459] [cursor=pointer]:
+            - /url: sitemap/AR/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e460] [cursor=pointer]:
+            - /url: state/Arkansas
+        - listitem [ref=f66e461]:
+          - link "California" [ref=f66e462] [cursor=pointer]:
+            - /url: sitemap/CA/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e463] [cursor=pointer]:
+            - /url: state/California
+        - listitem [ref=f66e464]:
+          - link "Colorado" [ref=f66e465] [cursor=pointer]:
+            - /url: sitemap/CO/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e466] [cursor=pointer]:
+            - /url: state/Colorado
+        - listitem [ref=f66e467]:
+          - link "Connecticut" [ref=f66e468] [cursor=pointer]:
+            - /url: sitemap/CT/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e469] [cursor=pointer]:
+            - /url: state/Connecticut
+        - listitem [ref=f66e470]:
+          - link "Delaware" [ref=f66e471] [cursor=pointer]:
+            - /url: sitemap/DE/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e472] [cursor=pointer]:
+            - /url: state/Delaware
+        - listitem [ref=f66e473]:
+          - link "Florida" [ref=f66e474] [cursor=pointer]:
+            - /url: sitemap/FL/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e475] [cursor=pointer]:
+            - /url: state/Florida
+        - listitem [ref=f66e476]:
+          - link "Georgia" [ref=f66e477] [cursor=pointer]:
+            - /url: sitemap/GA/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e478] [cursor=pointer]:
+            - /url: state/Georgia
+        - listitem [ref=f66e479]:
+          - link "Hawaii" [ref=f66e480] [cursor=pointer]:
+            - /url: sitemap/HI/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e481] [cursor=pointer]:
+            - /url: state/Hawaii
+        - listitem [ref=f66e482]:
+          - link "Idaho" [ref=f66e483] [cursor=pointer]:
+            - /url: sitemap/ID/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e484] [cursor=pointer]:
+            - /url: state/Idaho
+        - listitem [ref=f66e485]:
+          - link "Illinois" [ref=f66e486] [cursor=pointer]:
+            - /url: sitemap/IL/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e487] [cursor=pointer]:
+            - /url: state/Illinois
+        - listitem [ref=f66e488]:
+          - link "Indiana" [ref=f66e489] [cursor=pointer]:
+            - /url: sitemap/IN/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e490] [cursor=pointer]:
+            - /url: state/Indiana
+        - listitem [ref=f66e491]:
+          - link "Iowa" [ref=f66e492] [cursor=pointer]:
+            - /url: sitemap/IA/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e493] [cursor=pointer]:
+            - /url: state/Iowa
+        - listitem [ref=f66e494]:
+          - link "Kansas" [ref=f66e495] [cursor=pointer]:
+            - /url: sitemap/KS/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e496] [cursor=pointer]:
+            - /url: state/Kansas
+        - listitem [ref=f66e497]:
+          - link "Kentucky" [ref=f66e498] [cursor=pointer]:
+            - /url: sitemap/KY/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e499] [cursor=pointer]:
+            - /url: state/Kentucky
+        - listitem [ref=f66e500]:
+          - link "Louisiana" [ref=f66e501] [cursor=pointer]:
+            - /url: sitemap/LA/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e502] [cursor=pointer]:
+            - /url: state/Louisiana
+        - listitem [ref=f66e503]:
+          - link "Maine" [ref=f66e504] [cursor=pointer]:
+            - /url: sitemap/ME/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e505] [cursor=pointer]:
+            - /url: state/Maine
+        - listitem [ref=f66e506]:
+          - link "Maryland" [ref=f66e507] [cursor=pointer]:
+            - /url: sitemap/MD/newest-homes
+          - text: •
+          - link "Homes for sale" [ref=f66e508] [cursor=pointer]:
+            - /url: state/Maryland
+      - button "Show all content" [ref=f66e509] [cursor=pointer]: Show more
+    - generic [ref=f66e513]:
+      - text: Search for apartments by city
+      - link "View full list" [ref=f66e514] [cursor=pointer]:
+        - /url: rental-sitemap/apartments
+      - list [ref=f66e515]:
+        - listitem [ref=f66e516]:
+          - link "Albuquerque apartments for rent" [ref=f66e517] [cursor=pointer]:
+            - /url: city/513/NM/Albuquerque/apartments-for-rent
+        - listitem [ref=f66e518]:
+          - link "Alexandria apartments for rent" [ref=f66e519] [cursor=pointer]:
+            - /url: city/250/VA/Alexandria/apartments-for-rent
+        - listitem [ref=f66e520]:
+          - link "Arlington apartments for rent" [ref=f66e521] [cursor=pointer]:
+            - /url: city/1067/TX/Arlington/apartments-for-rent
+        - listitem [ref=f66e522]:
+          - link "Atlanta apartments for rent" [ref=f66e523] [cursor=pointer]:
+            - /url: city/30756/GA/Atlanta/apartments-for-rent
+        - listitem [ref=f66e524]:
+          - link "Augusta apartments for rent" [ref=f66e525] [cursor=pointer]:
+            - /url: city/36058/GA/Augusta-Richmond/apartments-for-rent
+        - listitem [ref=f66e526]:
+          - link "Austin apartments for rent" [ref=f66e527] [cursor=pointer]:
+            - /url: city/30818/TX/Austin/apartments-for-rent
+        - listitem [ref=f66e528]:
+          - link "Bakersfield apartments for rent" [ref=f66e529] [cursor=pointer]:
+            - /url: city/953/CA/Bakersfield/apartments-for-rent
+        - listitem [ref=f66e530]:
+          - link "Baltimore apartments for rent" [ref=f66e531] [cursor=pointer]:
+            - /url: city/1073/MD/Baltimore/apartments-for-rent
+        - listitem [ref=f66e532]:
+          - link "Barnegat apartments for rent" [ref=f66e533] [cursor=pointer]:
+            - /url: city/21288/NJ/Barnegat/apartments-for-rent
+        - listitem [ref=f66e534]:
+          - link "Baton Rouge apartments for rent" [ref=f66e535] [cursor=pointer]:
+            - /url: city/1336/LA/Baton-Rouge/apartments-for-rent
+        - listitem [ref=f66e536]:
+          - link "Birmingham apartments for rent" [ref=f66e537] [cursor=pointer]:
+            - /url: city/1823/AL/Birmingham/apartments-for-rent
+        - listitem [ref=f66e538]:
+          - link "Boston apartments for rent" [ref=f66e539] [cursor=pointer]:
+            - /url: city/1826/MA/Boston/apartments-for-rent
+        - listitem [ref=f66e540]:
+          - link "Charlotte apartments for rent" [ref=f66e541] [cursor=pointer]:
+            - /url: city/3105/NC/Charlotte/apartments-for-rent
+        - listitem [ref=f66e542]:
+          - link "Chattanooga apartments for rent" [ref=f66e543] [cursor=pointer]:
+            - /url: city/3641/TN/Chattanooga/apartments-for-rent
+        - listitem [ref=f66e544]:
+          - link "Chicago apartments for rent" [ref=f66e545] [cursor=pointer]:
+            - /url: city/29470/IL/Chicago/apartments-for-rent
+        - listitem [ref=f66e546]:
+          - link "Cincinnati apartments for rent" [ref=f66e547] [cursor=pointer]:
+            - /url: city/3879/OH/Cincinnati/apartments-for-rent
+        - listitem [ref=f66e548]:
+          - link "Cleveland apartments for rent" [ref=f66e549] [cursor=pointer]:
+            - /url: city/4145/OH/Cleveland/apartments-for-rent
+        - listitem [ref=f66e550]:
+          - link "Columbia apartments for rent" [ref=f66e551] [cursor=pointer]:
+            - /url: city/4149/SC/Columbia/apartments-for-rent
+        - listitem [ref=f66e552]:
+          - link "Columbus apartments for rent" [ref=f66e553] [cursor=pointer]:
+            - /url: city/4664/OH/Columbus/apartments-for-rent
+        - listitem [ref=f66e554]:
+          - link "Columbus apartments for rent" [ref=f66e555] [cursor=pointer]:
+            - /url: city/4901/GA/Columbus/apartments-for-rent
+        - listitem [ref=f66e556]:
+          - link "Dallas apartments for rent" [ref=f66e557] [cursor=pointer]:
+            - /url: city/30794/TX/Dallas/apartments-for-rent
+        - listitem [ref=f66e558]:
+          - link "Dayton apartments for rent" [ref=f66e559] [cursor=pointer]:
+            - /url: city/5413/OH/Dayton/apartments-for-rent
+        - listitem [ref=f66e560]:
+          - link "Denver apartments for rent" [ref=f66e561] [cursor=pointer]:
+            - /url: city/5155/CO/Denver/apartments-for-rent
+        - listitem [ref=f66e562]:
+          - link "Detroit apartments for rent" [ref=f66e563] [cursor=pointer]:
+            - /url: city/5665/MI/Detroit/apartments-for-rent
+        - listitem [ref=f66e564]:
+          - link "Durham apartments for rent" [ref=f66e565] [cursor=pointer]:
+            - /url: city/4909/NC/Durham/apartments-for-rent
+        - listitem [ref=f66e566]:
+          - link "Fayetteville apartments for rent" [ref=f66e567] [cursor=pointer]:
+            - /url: city/5903/NC/Fayetteville/apartments-for-rent
+        - listitem [ref=f66e568]:
+          - link "Fort Worth apartments for rent" [ref=f66e569] [cursor=pointer]:
+            - /url: city/30827/TX/Fort-Worth/apartments-for-rent
+        - listitem [ref=f66e570]:
+          - link "Fresno apartments for rent" [ref=f66e571] [cursor=pointer]:
+            - /url: city/6904/CA/Fresno/apartments-for-rent
+        - listitem [ref=f66e572]:
+          - link "Greensboro apartments for rent" [ref=f66e573] [cursor=pointer]:
+            - /url: city/7161/NC/Greensboro/apartments-for-rent
+        - listitem [ref=f66e574]:
+          - link "Houston apartments for rent" [ref=f66e575] [cursor=pointer]:
+            - /url: city/8903/TX/Houston/apartments-for-rent
+      - button "Show all content" [ref=f66e576] [cursor=pointer]: Show more
+    - generic [ref=f66e580]:
+      - text: Search for houses for rent by city
+      - link "View full list" [ref=f66e581] [cursor=pointer]:
+        - /url: rental-sitemap/houses
+      - list [ref=f66e582]:
+        - listitem [ref=f66e583]:
+          - link "Abilene houses for rent" [ref=f66e584] [cursor=pointer]:
+            - /url: city/243/TX/Abilene/houses-for-rent
+        - listitem [ref=f66e585]:
+          - link "Albany houses for rent" [ref=f66e586] [cursor=pointer]:
+            - /url: city/269/GA/Albany/houses-for-rent
+        - listitem [ref=f66e587]:
+          - link "Amarillo houses for rent" [ref=f66e588] [cursor=pointer]:
+            - /url: city/779/TX/Amarillo/houses-for-rent
+        - listitem [ref=f66e589]:
+          - link "Arlington houses for rent" [ref=f66e590] [cursor=pointer]:
+            - /url: city/1067/TX/Arlington/houses-for-rent
+        - listitem [ref=f66e591]:
+          - link "Atlanta houses for rent" [ref=f66e592] [cursor=pointer]:
+            - /url: city/30756/GA/Atlanta/houses-for-rent
+        - listitem [ref=f66e593]:
+          - link "Augusta houses for rent" [ref=f66e594] [cursor=pointer]:
+            - /url: city/36058/GA/Augusta-Richmond/houses-for-rent
+        - listitem [ref=f66e595]:
+          - link "Austin houses for rent" [ref=f66e596] [cursor=pointer]:
+            - /url: city/30818/TX/Austin/houses-for-rent
+        - listitem [ref=f66e597]:
+          - link "Bakersfield houses for rent" [ref=f66e598] [cursor=pointer]:
+            - /url: city/953/CA/Bakersfield/houses-for-rent
+        - listitem [ref=f66e599]:
+          - link "Birmingham houses for rent" [ref=f66e600] [cursor=pointer]:
+            - /url: city/1823/AL/Birmingham/houses-for-rent
+        - listitem [ref=f66e601]:
+          - link "Charlotte houses for rent" [ref=f66e602] [cursor=pointer]:
+            - /url: city/3105/NC/Charlotte/houses-for-rent
+        - listitem [ref=f66e603]:
+          - link "Chesapeake houses for rent" [ref=f66e604] [cursor=pointer]:
+            - /url: city/4144/VA/Chesapeake/houses-for-rent
+        - listitem [ref=f66e605]:
+          - link "Chicago houses for rent" [ref=f66e606] [cursor=pointer]:
+            - /url: city/29470/IL/Chicago/houses-for-rent
+        - listitem [ref=f66e607]:
+          - link "Clarksville houses for rent" [ref=f66e608] [cursor=pointer]:
+            - /url: city/3918/TN/Clarksville/houses-for-rent
+        - listitem [ref=f66e609]:
+          - link "Columbia houses for rent" [ref=f66e610] [cursor=pointer]:
+            - /url: city/4149/SC/Columbia/houses-for-rent
+        - listitem [ref=f66e611]:
+          - link "Columbus houses for rent" [ref=f66e612] [cursor=pointer]:
+            - /url: city/4664/OH/Columbus/houses-for-rent
+        - listitem [ref=f66e613]:
+          - link "Columbus houses for rent" [ref=f66e614] [cursor=pointer]:
+            - /url: city/4901/GA/Columbus/houses-for-rent
+        - listitem [ref=f66e615]:
+          - link "Concord houses for rent" [ref=f66e616] [cursor=pointer]:
+            - /url: city/3663/NC/Concord/houses-for-rent
+        - listitem [ref=f66e617]:
+          - link "Dallas houses for rent" [ref=f66e618] [cursor=pointer]:
+            - /url: city/30794/TX/Dallas/houses-for-rent
+        - listitem [ref=f66e619]:
+          - link "Dayton houses for rent" [ref=f66e620] [cursor=pointer]:
+            - /url: city/5413/OH/Dayton/houses-for-rent
+        - listitem [ref=f66e621]:
+          - link "Denver houses for rent" [ref=f66e622] [cursor=pointer]:
+            - /url: city/5155/CO/Denver/houses-for-rent
+        - listitem [ref=f66e623]:
+          - link "Destin houses for rent" [ref=f66e624] [cursor=pointer]:
+            - /url: city/4501/FL/Destin/houses-for-rent
+        - listitem [ref=f66e625]:
+          - link "Dothan houses for rent" [ref=f66e626] [cursor=pointer]:
+            - /url: city/5461/AL/Dothan/houses-for-rent
+        - listitem [ref=f66e627]:
+          - link "El Paso houses for rent" [ref=f66e628] [cursor=pointer]:
+            - /url: city/6171/TX/El-Paso/houses-for-rent
+        - listitem [ref=f66e629]:
+          - link "Eugene houses for rent" [ref=f66e630] [cursor=pointer]:
+            - /url: city/6142/OR/Eugene/houses-for-rent
+        - listitem [ref=f66e631]:
+          - link "Fayetteville houses for rent" [ref=f66e632] [cursor=pointer]:
+            - /url: city/5903/NC/Fayetteville/houses-for-rent
+        - listitem [ref=f66e633]:
+          - link "Fort Wayne houses for rent" [ref=f66e634] [cursor=pointer]:
+            - /url: city/6438/IA/Fort-Wayne/houses-for-rent
+        - listitem [ref=f66e635]:
+          - link "Fresno houses for rent" [ref=f66e636] [cursor=pointer]:
+            - /url: city/6904/CA/Fresno/houses-for-rent
+        - listitem [ref=f66e637]:
+          - link "Greensboro houses for rent" [ref=f66e638] [cursor=pointer]:
+            - /url: city/7161/NC/Greensboro/houses-for-rent
+        - listitem [ref=f66e639]:
+          - link "Greenville houses for rent" [ref=f66e640] [cursor=pointer]:
+            - /url: city/7891/SC/Greenville/houses-for-rent
+        - listitem [ref=f66e641]:
+          - link "Griffin houses for rent" [ref=f66e642] [cursor=pointer]:
+            - /url: city/8993/GA/Griffin/houses-for-rent
+      - button "Show all content" [ref=f66e643] [cursor=pointer]: Show more
+  - generic [ref=f66e653]:
+    - text: "Redfin Listing Fee: Qualify for a 1% listing fee if you select Redfin's standard listing product and also buy with Redfin within 365 days of closing on your Redfin listing. Terms apply. Redfin's listing fees range from 2.0%-3.0%, depending on services selected. Fees subject to minimums. Learn more about Redfin’s fees at"
+    - link "redfin.com/disclaimer" [ref=f66e654] [cursor=pointer]:
+      - /url: disclaimer
+    - text: ".Rocket Preferred Pricing: Clients who finance with Rocket Mortgage and either (a) purchase a home using a Redfin agent or Redfin partner agent or (b) buy a property where Redfin is the listing brokerage, are eligible for one of two offers from Rocket Mortgage: (1) A 1% interest rate reduction for the first year of the loan, or (2) A lender-paid credit of 0.75% of the loan amount, up to $6,000. Offer valid only on retail loans with conforming loan limits, and cannot be combined with any other discounts. Rocket Mortgage may cancel/modify this offer at any time. Additional restrictions/conditions apply. This is not a commitment to lend."
+  - generic [ref=f66e657]:
+    - generic [ref=f66e658]:
+      - paragraph [ref=f66e659]: Join us
+      - link "Become an Agent" [ref=f66e661] [cursor=pointer]:
+        - /url: https://careers.redfin.com/real-estate
+      - link "Get referrals" [ref=f66e663] [cursor=pointer]:
+        - /url: partners
+      - link "Careers" [ref=f66e665] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/
+      - generic [ref=f66e666]:
+        - paragraph [ref=f66e667]: Find homes faster
+        - link "Download the Redfin App on the Apple App Store" [ref=f66e669] [cursor=pointer]:
+          - /url: https://redfin.onelink.me/iy7h/wk66abnm
+          - img "Download the Redfin App on the Apple App Store" [ref=f66e670]
+        - link "Download the Redfin App from the Google Play Store" [ref=f66e672] [cursor=pointer]:
+          - /url: https://redfin.onelink.me/iy7h/wk66abnm
+          - img "Download the Redfin App from the Google Play Store" [ref=f66e673]
+    - generic [ref=f66e674]:
+      - paragraph [ref=f66e675]: About us
+      - link "Why Redfin?" [ref=f66e677] [cursor=pointer]:
+        - /url: why-redfin
+      - link "Community Impact" [ref=f66e679] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/culture/community
+      - link "Inclusion" [ref=f66e681] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/culture/inclusion
+      - link "Culture" [ref=f66e683] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/culture/philosophies
+      - link "Press" [ref=f66e685] [cursor=pointer]:
+        - /url: news/press-center/
+      - link "Investors" [ref=f66e687] [cursor=pointer]:
+        - /url: https://ir.rocketcompanies.com/
+      - link "Blog" [ref=f66e689] [cursor=pointer]:
+        - /url: blog/
+      - link "Real Estate News" [ref=f66e691] [cursor=pointer]:
+        - /url: news/
+    - generic [ref=f66e692]:
+      - paragraph [ref=f66e693]: Find us
+      - generic [ref=f66e694]:
+        - link "Contact Us" [ref=f66e696] [cursor=pointer]:
+          - /url: about/contact-us
+        - link "Help Center" [ref=f66e698] [cursor=pointer]:
+          - /url: https://support.redfin.com/hc/en-us
+        - button "Advertise" [ref=f66e701] [cursor=pointer]
+      - list [ref=f66e703]:
+        - listitem [ref=f66e704]:
+          - link "Redfin Facebook" [ref=f66e705] [cursor=pointer]:
+            - /url: https://www.facebook.com/redfin
+        - listitem [ref=f66e710]:
+          - link "Redfin Twitter" [ref=f66e711] [cursor=pointer]:
+            - /url: https://twitter.com/Redfin
+        - listitem [ref=f66e715]:
+          - link "Redfin TikTok" [ref=f66e716] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@redfinrealestate
+        - listitem [ref=f66e720]:
+          - link "Redfin Instagram" [ref=f66e721] [cursor=pointer]:
+            - /url: https://www.instagram.com/redfinrealestate/
+      - paragraph [ref=f66e725]: Subsidiaries
+      - generic [ref=f66e726]:
+        - link "Rent." [ref=f66e728] [cursor=pointer]:
+          - /url: https://www.rent.com/
+        - link "ApartmentGuide" [ref=f66e730] [cursor=pointer]:
+          - /url: https://www.apartmentguide.com/
+      - paragraph [ref=f66e731]: Affiliated Business
+      - generic [ref=f66e732]:
+        - link "Rocket Close" [ref=f66e734] [cursor=pointer]:
+          - /url: https://www.rocketclose.com/
+        - link "Rocket Mortgage" [ref=f66e736] [cursor=pointer]:
+          - /url: https://www.rocketmortgage.com/
+      - generic [ref=f66e737]:
+        - paragraph [ref=f66e738]: Countries
+        - paragraph [ref=f66e739]:
+          - generic [ref=f66e740]:
+            - img "US flag" [ref=f66e741]
+            - text: United States
+        - paragraph [ref=f66e742]:
+          - link "Canadian flagCanada" [ref=f66e743] [cursor=pointer]:
+            - /url: https://www.redfin.ca/
+            - img "Canadian flag" [ref=f66e744]
+            - text: Canada
+    - generic [ref=f66e746]:
+      - paragraph [ref=f66e747]: "Copyright: © 2026 Redfin. All rights reserved."
+      - paragraph [ref=f66e748]:
+        - text: "Updated September 2025: By searching, you agree to the"
+        - link "Terms of Use" [ref=f66e749] [cursor=pointer]:
+          - /url: about/terms-of-use
+        - text: ", and"
+        - link "Privacy Policy" [ref=f66e750] [cursor=pointer]:
+          - /url: about/privacy-policy
+        - text: .
+      - paragraph [ref=f66e751]:
+        - link "Do not sell or share my personal information" [ref=f66e752] [cursor=pointer]:
+          - /url: about/privacy/cookie
+        - text: .
+      - paragraph [ref=f66e753]: REDFIN and all REDFIN variants, WALK SCORE, and the R logos, are trademarks of Redfin Corporation, registered or pending in the USPTO.
+      - paragraph [ref=f66e754]:
+        - link "Redfin Brokerage Licenses" [ref=f66e755] [cursor=pointer]:
+          - /url: https://ssl.cdn-redfin.com/vLATEST/images/brokerage-licenses/State_Brokerage_License_Numbers.pdf
+      - paragraph [ref=f66e756]: "California DRE #01521930"
+      - paragraph [ref=f66e757]:
+        - text: Redfin is licensed to do business in New York as Redfin Real Estate.
+        - link "NY Standard Operating Procedures" [ref=f66e758] [cursor=pointer]:
+          - /url: https://redfin.widen.net/s/c2njc52hnk/redfin_new-york-standardized-operating-procedures
+      - paragraph [ref=f66e759]:
+        - text: New Mexico
+        - link "New Mexico Real Estate Licenses" [ref=f66e760] [cursor=pointer]:
+          - /url: https://ssl.cdn-redfin.com/vLATEST/images/nm-licenses/redfin_new_mexico_licenses.pdf
+          - text: Real Estate Licenses
+      - paragraph [ref=f66e761]:
+        - text: "TREC:"
+        - link "Info About Brokerage Services" [ref=f66e762] [cursor=pointer]:
+          - /url: https://ssl.cdn-redfin.com/vLATEST/images/about/ibs-statement/texas.pdf
+        - text: ","
+        - link "Consumer Protection Notice" [ref=f66e763] [cursor=pointer]:
+          - /url: https://www.trec.texas.gov/forms/consumer-protection-notice
+      - paragraph [ref=f66e764]:
+        - text: "All mortgage lending products and information are provided by Rocket Mortgage, LLC | NMLS #3030;"
+        - link "www.NMLSConsumerAccess.org" [ref=f66e765] [cursor=pointer]:
+          - /url: https://www.nmlsconsumeraccess.org/
+        - text: .
+        - link "Licensed in 50 states" [ref=f66e766] [cursor=pointer]:
+          - /url: https://www.rocketmortgage.com/legal/disclosures-licenses
+        - text: . This site is not authorized by the New York State Department of Financial Services for mortgage solicitation or loan applications activities related to properties located in the State of New York.
+      - paragraph [ref=f66e767]: Redfin Corporation is an affiliated business of Rocket Limited Partnership. Each company, and their subsidiaries, are separate legal entities operated and managed through its own management and governance structures.
+      - paragraph [ref=f66e768]:
+        - text: If you are using a screen reader, or having trouble reading this website, please call Redfin Customer Support for help at
+        - link "1-844-759-7732" [ref=f66e769] [cursor=pointer]:
+          - /url: tel:1-844-759-7732
+        - text: .
+      - paragraph [ref=f66e770]:
+        - link "Equal Housing Opportunity" [ref=f66e772] [cursor=pointer]:
+          - /url: about/terms-of-use#Equal_Housing_Opportunity
+          - img "Equal Housing Opportunity" [ref=f66e773]
+        - generic [ref=f66e774]:
+          - text: REDFIN IS COMMITTED TO AND ABIDES BY THE FAIR HOUSING ACT AND EQUAL OPPORTUNITY ACT. READ REDFIN'S
+          - link "FAIR HOUSING POLICY" [ref=f66e775] [cursor=pointer]:
+            - /url: about/fair-housing-policy
+          - text: AND THE
+          - link "NEW YORK STATE FAIR HOUSING NOTICE" [ref=f66e776] [cursor=pointer]:
+            - /url: https://www.dos.ny.gov/licensing/docs/FairHousingNotice_new.pdf
+          - text: .

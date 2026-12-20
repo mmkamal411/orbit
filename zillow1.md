@@ -1,0 +1,779 @@
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e9]:
+        - link [ref=e10] [cursor=pointer]:
+          - /url: "#skip-topnav-target"
+          - generic [ref=e11]: Skip main navigation
+        - banner [ref=e12]:
+          - navigation [ref=e13]:
+            - link [ref=e15] [cursor=pointer]:
+              - /url: /
+            - generic [ref=e17]:
+              - list [ref=e18]:
+                - listitem [ref=e19]:
+                  - link [ref=e20] [cursor=pointer]:
+                    - /url: "/homes/for_sale/"
+                    - generic [ref=e21]: Buy
+                - listitem [ref=e22]:
+                  - link [ref=e23] [cursor=pointer]:
+                    - /url: "/homes/for_rent/"
+                    - generic [ref=e24]: Rent
+                - listitem [ref=e25]:
+                  - link [ref=e26] [cursor=pointer]:
+                    - /url: "/sell/"
+                    - generic [ref=e27]: Sell
+                - listitem [ref=e28]:
+                  - link [ref=e29] [cursor=pointer]:
+                    - /url: "/homeloans/"
+                    - generic [ref=e30]: Get a mortgage
+                - listitem [ref=e31]:
+                  - link [ref=e32] [cursor=pointer]:
+                    - /url: "/professionals/real-estate-agent-reviews/"
+                    - generic [ref=e33]: Find an agent
+              - list [ref=e34]:
+                - listitem [ref=e35]:
+                  - link [ref=e36] [cursor=pointer]:
+                    - /url: /rental-manager/?source=topnav&itc=postbutton_sitenav
+                    - generic [ref=e37]: Manage rentals
+                - listitem [ref=e38]:
+                  - link [ref=e39] [cursor=pointer]:
+                    - /url: "/partners/advertise/"
+                    - generic [ref=e40]: Advertise
+              - list [ref=e41]:
+                - listitem [ref=e42]:
+                  - link [ref=e43] [cursor=pointer]:
+                    - /url: https://www.zillow.help/
+                    - generic [ref=e44]: Get help
+              - list [ref=e45]:
+                - listitem [ref=e46]:
+                  - link [ref=e47] [cursor=pointer]:
+                    - /url: /auth/user/login?login_mode=redirect&entry_point=topnav
+                    - button [ref=e48]: Sign in
+      - region [ref=e55]:
+        - button [ref=e56] [cursor=pointer]
+        - generic [ref=e59]:
+          - generic [ref=e61]:
+            - navigation [ref=e62]:
+              - link [ref=e65] [cursor=pointer]:
+                - /url: "/rochester-hills-mi/"
+                - generic [ref=e68]: Back to search
+              - generic [ref=e83]:
+                - button [ref=e84]:
+                  - button [ref=e85] [cursor=pointer]:
+                    - generic [ref=e88]: Save
+                - button [ref=e1074] [cursor=pointer]:
+                  - generic [ref=e1078]: Share
+                - button [ref=e96] [cursor=pointer]:
+                  - generic [ref=e99]: More
+            - tablist [ref=e102]:
+              - tab [selected] [ref=e103] [cursor=pointer]:
+                - generic [ref=e104]: Home value
+              - tab [ref=e105] [cursor=pointer]:
+                - generic [ref=e106]: Cost calculator
+              - tab [ref=e107] [cursor=pointer]:
+                - generic [ref=e108]: Home details
+              - tab [ref=e109] [cursor=pointer]:
+                - generic [ref=e110]: Neighborhood
+          - generic [ref=e115]:
+            - generic [ref=e116]: Off market
+            - generic [ref=e122]: Street View
+            - list [ref=e128]:
+              - listitem [ref=e129] [cursor=pointer]:
+                - button [ref=e131]
+          - generic [ref=e136]:
+            - generic [ref=e139]:
+              - generic [ref=e144]:
+                - strong [ref=e154] [cursor=pointer]:
+                  - text: Zestimate
+                  - superscript [ref=e155]: ®
+                - generic [ref=e156]:
+                  - generic [ref=e157]:
+                    - generic [ref=e158]: $487,600
+                    - heading [level=1] [ref=e163]: 1014 Whispering Knoll Ln, Rochester Hills, MI 48306
+                  - list [ref=e165]:
+                    - listitem [ref=e166]:
+                      - generic [ref=e167]:
+                        - generic [ref=e168]: "4"
+                        - generic [ref=e169]: beds
+                    - listitem [ref=e170]:
+                      - button [ref=e171] [cursor=pointer]:
+                        - generic [ref=e172]:
+                          - generic [ref=e173]: "3"
+                          - generic [ref=e174]: baths
+                    - listitem [ref=e175]:
+                      - generic [ref=e176]:
+                        - generic [ref=e177]: 2,604
+                        - generic [ref=e178]: sqft
+              - generic [ref=e183]:
+                - generic [ref=e184]:
+                  - generic [ref=e185]: "Est. refi payment:"
+                  - text: $3,356/mo
+                - link [ref=e187] [cursor=pointer]:
+                  - /url: /mortgages/#/landing&loanType=refinance&zipCode=48306&propertyValue=487600&propertyType=SingleFamilyHome&source=Z_NotForSaleHDP_Main&hdpSource=NFS_HDP
+                  - generic [ref=e190]: Refinance your loan
+              - list [ref=e194]:
+                - listitem [ref=e195]:
+                  - generic [ref=e198]: SingleFamily
+                - listitem [ref=e199]:
+                  - generic [ref=e202]: Built in 1979
+                - listitem [ref=e203]:
+                  - generic [ref=e206]: 0.34 Acres Lot
+                - listitem [ref=e207]:
+                  - generic [ref=e212]:
+                    - text: $487,600 Zestimate
+                    - superscript [ref=e213]: ®
+                - listitem [ref=e214]:
+                  - generic [ref=e218]: $187/sqft
+                - listitem [ref=e219]:
+                  - generic [ref=e224]:
+                    - text: $3,397 Rent Zestimate
+                    - superscript [ref=e225]: ®
+              - generic [ref=e228]:
+                - separator [ref=e229]
+                - heading [level=2] [ref=e230]: Home value
+                - generic [ref=e231]:
+                  - generic [ref=e232]:
+                    - generic [ref=e236]:
+                      - button [ref=e237] [cursor=pointer]:
+                        - paragraph [ref=e238]:
+                          - text: Zestimate
+                          - superscript [ref=e239]: ®
+                      - paragraph [ref=e240]: $487,600
+                    - generic [ref=e244]:
+                      - button [ref=e245] [cursor=pointer]:
+                        - paragraph [ref=e246]: Estimated sales range
+                      - paragraph [ref=e247]: $458,000 - $512,000
+                    - generic [ref=e251]:
+                      - button [ref=e252] [cursor=pointer]:
+                        - paragraph [ref=e253]:
+                          - text: Rent Zestimate
+                          - superscript [ref=e254]: ®
+                      - paragraph [ref=e255]: $3,397/mo
+                  - generic [ref=e257]:
+                    - generic [ref=e258]:
+                      - text: Help make your
+                      - generic [ref=e259]:
+                        - text: Zestimate
+                        - superscript [ref=e260]: ®
+                      - text: more accurate
+                    - link [ref=e261] [cursor=pointer]:
+                      - /url: /claiming/ClaimProperty.htm?cid=1797731758156&zpid=24420142&entry=CorrectFacts&section=HomeFacts&action=EditHomeFacts
+                      - generic [ref=e262]: Edit home facts
+                  - generic [ref=e263]:
+                    - generic [ref=e267]:
+                      - text: Zestimate
+                      - superscript [ref=e268]: ®
+                      - text: history
+                    - tablist [ref=e272]:
+                      - tab [selected] [ref=e273] [cursor=pointer]:
+                        - generic [ref=e277]: Home values
+                      - tab [ref=e278] [cursor=pointer]:
+                        - generic [ref=e282]: Rent Zestimate
+                      - tab [ref=e283] [cursor=pointer]:
+                        - generic [ref=e287]: Tax paid
+                    - paragraph [ref=e290]:
+                      - strong [ref=e291]: No data available at this time.
+              - generic [ref=e1085]:
+                - heading [level=3] [ref=e1086]: Market insights for 48306
+                - alert [ref=e1087]: Something went wrong loading market data. Please try again.
+              - group [ref=e296]:
+                - generic [ref=e297]:
+                  - generic [ref=e298]:
+                    - generic [ref=e299]: Estimated net proceeds
+                    - generic [ref=e300]: $439,492
+                  - generic [ref=e301]:
+                    - generic [ref=e302]:
+                      - generic [ref=e303]: Est. selling price of your home
+                      - textbox [ref=e305]: $487,600
+                    - slider [ref=e308]
+                  - generic [ref=e309]:
+                    - generic [ref=e310]:
+                      - generic [ref=e312]:
+                        - generic [ref=e313]: Est. remaining mortgage
+                        - button [aria-hidden] [ref=e314] [cursor=pointer]
+                      - textbox [ref=e318]: $753
+                    - slider [ref=e321]
+                  - separator [ref=e322]
+                  - generic [ref=e324] [cursor=pointer]:
+                    - generic [ref=e325]:
+                      - generic [ref=e326]: Est. prep & repair costs
+                      - button [aria-hidden] [ref=e327]
+                    - generic [ref=e330]: $6,000
+                  - separator [ref=e335]
+                  - generic [ref=e337] [cursor=pointer]:
+                    - generic [ref=e338]:
+                      - generic [ref=e339]: Est. closing costs
+                      - button [aria-hidden] [ref=e340]
+                    - generic [ref=e343]: $41,355
+                  - separator [ref=e348]
+                  - generic [ref=e349]:
+                    - generic [ref=e350]: Est. total selling costs (10%)
+                    - generic [ref=e351]: $47,355
+                - generic [ref=e352]: All calculations are estimates and provided for informational purposes only. Actual amounts may vary.
+              - generic [ref=e355]:
+                - generic [ref=e360]:
+                  - generic [ref=e361]:
+                    - generic [ref=e362]:
+                      - heading [level=2] [ref=e363]: Comparable homes
+                      - paragraph [ref=e364]: These are recently sold homes with similar features to this home, such as bedrooms, bathrooms, location, and square footage.
+                    - generic [ref=e365]:
+                      - button [disabled] [ref=e366]:
+                        - generic [ref=e367]: Previous items
+                      - button [ref=e370] [cursor=pointer]:
+                        - generic [ref=e371]: Next items
+                  - list [ref=e374]:
+                    - listitem [ref=e375]:
+                      - link [ref=e376] [cursor=pointer]:
+                        - /url: "/homedetails/1037-E-Fairview-Ln-Rochester-Hills-MI-48306/24420154_zpid/"
+                        - group [ref=e379]:
+                          - generic [ref=e380]:
+                            - generic [ref=e381]: $500,000
+                            - generic [ref=e386]:
+                              - generic [ref=e387]:
+                                - generic [ref=e388]: "4"
+                                - text: bd
+                              - separator [ref=e390]
+                              - generic [ref=e391]:
+                                - generic [ref=e392]: "3"
+                                - text: ba
+                              - separator [ref=e394]
+                              - generic [ref=e395]:
+                                - generic [ref=e396]: 2.4k
+                                - text: sqft
+                            - generic [ref=e398]: 1037 E Fairview Ln, Rochester Hills, MI 48306
+                            - generic [ref=e400]: Sold
+                          - button [ref=e406]:
+                            - generic [ref=e407]: Save
+                          - generic [ref=e417]: "MLS ID #50224179, Kasey Widman, Realty Executives Home Towne Shelby. MiRealSource"
+                    - listitem [ref=e418]:
+                      - link [ref=e419] [cursor=pointer]:
+                        - /url: "/homedetails/1952-Cedaredge-Rd-Rochester-Hills-MI-48306/24420811_zpid/"
+                        - group [ref=e422]:
+                          - generic [ref=e423]:
+                            - generic [ref=e424]: $490,000
+                            - generic [ref=e429]:
+                              - generic [ref=e430]:
+                                - generic [ref=e431]: "4"
+                                - text: bd
+                              - separator [ref=e433]
+                              - generic [ref=e434]:
+                                - generic [ref=e435]: "3"
+                                - text: ba
+                              - separator [ref=e437]
+                              - generic [ref=e438]:
+                                - generic [ref=e439]: 2.7k
+                                - text: sqft
+                            - generic [ref=e441]: 1952 Cedaredge Rd, Rochester Hills, MI 48306
+                            - generic [ref=e443]: Sold
+                          - button [ref=e449]:
+                            - generic [ref=e450]: Save
+                          - generic [ref=e460]: "MLS ID #20261051697, Constance V Thomas, RE/MAX First. Realcomp II"
+                    - listitem [ref=e461]:
+                      - link [ref=e462] [cursor=pointer]:
+                        - /url: "/homedetails/1171-Barneswood-Ln-Rochester-Hills-MI-48306/24419958_zpid/"
+                        - group [ref=e465]:
+                          - generic [ref=e466]:
+                            - generic [ref=e467]: $520,000
+                            - generic [ref=e472]:
+                              - generic [ref=e473]:
+                                - generic [ref=e474]: "4"
+                                - text: bd
+                              - separator [ref=e476]
+                              - generic [ref=e477]:
+                                - generic [ref=e478]: "3"
+                                - text: ba
+                              - separator [ref=e480]
+                              - generic [ref=e481]:
+                                - generic [ref=e482]: 2k
+                                - text: sqft
+                            - generic [ref=e484]: 1171 Barneswood Ln, Rochester Hills, MI 48306
+                            - generic [ref=e486]: Sold
+                          - button [ref=e492]:
+                            - generic [ref=e493]: Save
+                          - generic [ref=e503]: "MLS ID #20261078562, Patrick K Carolan, Coldwell Banker Professionals-Birm. Realcomp II"
+                    - listitem [ref=e504]:
+                      - link [ref=e505] [cursor=pointer]:
+                        - /url: "/homedetails/897-Augusta-Dr-Rochester-Hills-MI-48309/24423742_zpid/"
+                        - group [ref=e508]:
+                          - generic [ref=e509]:
+                            - generic [ref=e510]: $490,000
+                            - generic [ref=e515]:
+                              - generic [ref=e516]:
+                                - generic [ref=e517]: "4"
+                                - text: bd
+                              - separator [ref=e519]
+                              - generic [ref=e520]:
+                                - generic [ref=e521]: "3"
+                                - text: ba
+                              - separator [ref=e523]
+                              - generic [ref=e524]:
+                                - generic [ref=e525]: 2.6k
+                                - text: sqft
+                            - generic [ref=e527]: 897 Augusta Dr, Rochester Hills, MI 48309
+                            - generic [ref=e529]: Sold
+                          - button [ref=e535]:
+                            - generic [ref=e536]: Save
+                          - generic [ref=e546]: "MLS ID #20261026697, Kathy Coon, Berkshire Hathaway HomeServices MIRE. Realcomp II"
+                    - listitem [ref=e547]:
+                      - link [ref=e548] [cursor=pointer]:
+                        - /url: "/homedetails/1212-Barneswood-Ln-Rochester-Hills-MI-48306/24419978_zpid/"
+                        - group [ref=e551]:
+                          - generic [ref=e552]:
+                            - generic [ref=e553]: $463,000
+                            - generic [ref=e558]:
+                              - generic [ref=e559]:
+                                - generic [ref=e560]: "4"
+                                - text: bd
+                              - separator [ref=e562]
+                              - generic [ref=e563]:
+                                - generic [ref=e564]: "3"
+                                - text: ba
+                              - separator [ref=e566]
+                              - generic [ref=e567]:
+                                - generic [ref=e568]: 1.9k
+                                - text: sqft
+                            - generic [ref=e570]: 1212 Barneswood Ln, Rochester Hills, MI 48306
+                            - generic [ref=e572]: Sold
+                          - button [ref=e578]:
+                            - generic [ref=e579]: Save
+                - generic [ref=e586]:
+                  - generic [ref=e587]: Comparative value
+                  - paragraph [ref=e588]: Here's how this home's value estimate compares to similar homes nearby.
+                  - generic [ref=e589]:
+                    - generic [ref=e596]: "1"
+                    - generic [ref=e599]: "2"
+                    - generic [ref=e602]: "3"
+                    - generic [ref=e605]: "4"
+                    - generic [ref=e608]: "5"
+                  - generic [ref=e611]:
+                    - generic [ref=e612]: $450k
+                    - generic [ref=e613]: $500k
+                    - generic [ref=e614]: $550k
+                - separator [ref=e615]
+              - generic [ref=e620]:
+                - heading [level=2] [ref=e621]: Owner options
+                - generic [ref=e622]:
+                  - generic [ref=e623]:
+                    - generic [ref=e627]:
+                      - generic [ref=e628]: List your home for rent
+                      - paragraph [ref=e632]: Find your next renter with Zillow Rental Manager. Plus, with online applications, you can quickly screen prospective tenants – for free.
+                      - link [ref=e633] [cursor=pointer]:
+                        - /url: /rental-manager/?itc=NFSHDP_Rent
+                        - generic [ref=e634]: Learn more
+                    - generic [ref=e635]:
+                      - paragraph [ref=e636]: $3,397/mo
+                      - paragraph [ref=e637]:
+                        - generic [ref=e638]:
+                          - text: Rent Zestimate
+                          - superscript [ref=e639]: ®
+                  - generic [ref=e640]:
+                    - generic [ref=e644]:
+                      - generic [ref=e645]: Refinance and save
+                      - paragraph [ref=e648]: Refinancing to a lower rate could help reduce your monthly payments and save thousands over the life of the loan.
+                      - link [ref=e649] [cursor=pointer]:
+                        - /url: /refinance/?auto=true&zip=48306&value=487600&loantype=refinance#/location
+                        - generic [ref=e650]: See today's rates
+                    - generic [ref=e651]:
+                      - paragraph [ref=e652]: $3,356/mo
+                      - paragraph [ref=e653]: Est. payment
+                  - generic [ref=e658]:
+                    - generic [ref=e659]: Review your homeowners insurance
+                    - paragraph [ref=e662]: Zillow Insurance Services makes it easy to explore new coverage to see if you can save.
+                    - link [ref=e663] [cursor=pointer]:
+                      - /url: "#"
+                      - generic [ref=e664]: Get a quote
+              - generic [ref=e669]:
+                - heading [level=2] [ref=e670]: Explore your selling options
+                - generic [ref=e671]:
+                  - generic [ref=e676]:
+                    - paragraph [ref=e677]: Work with a Zillow partner agent
+                    - paragraph [ref=e678]: Leverage their expertise and Zillow's premium Showcase listings to get your home seen by more buyers.
+                    - link [ref=e679] [cursor=pointer]:
+                      - /url: "/professionals/real-estate-agent-reviews/"
+                      - generic [ref=e680]: Get started
+                  - generic [ref=e686]:
+                    - paragraph [ref=e687]: List with your own agent
+                    - paragraph [ref=e688]: Get your home in front of millions of buyers by listing it on Zillow.
+                    - link [ref=e689] [cursor=pointer]:
+                      - /url: "/sell/seller-resources/"
+                      - generic [ref=e690]: Learn how to do it
+                  - generic [ref=e696]:
+                    - paragraph [ref=e697]: Sell it yourself
+                    - paragraph [ref=e698]: Take full control of how buyers see your home on Zillow by listing For Sale by Owner (FSBO).
+                    - link [ref=e699] [cursor=pointer]:
+                      - /url: /for-sale-by-owner/?zpid=24420142
+                      - generic [ref=e700]: List your home
+              - generic [ref=e704]:
+                - separator [ref=e705]
+                - heading [level=2] [ref=e706]: Facts & features
+                - generic [ref=e707]:
+                  - generic [ref=e708]:
+                    - generic [ref=e709]:
+                      - heading [level=3] [ref=e711]: Interior
+                      - generic [ref=e712]:
+                        - generic [ref=e713]:
+                          - heading [level=6] [ref=e714]: Bedrooms & bathrooms
+                          - list [ref=e715]:
+                            - listitem [ref=e716]:
+                              - generic [ref=e717]: "Bedrooms: 4"
+                            - listitem [ref=e718]:
+                              - generic [ref=e719]: "Bathrooms: 3"
+                            - listitem [ref=e720]:
+                              - generic [ref=e721]: "Full bathrooms: 2"
+                            - listitem [ref=e722]:
+                              - generic [ref=e723]: "1/2 bathrooms: 1"
+                        - generic [ref=e724]:
+                          - heading [level=6] [ref=e725]: Heating
+                          - list [ref=e726]:
+                            - listitem [ref=e727]: Forced air
+                        - generic [ref=e728]:
+                          - heading [level=6] [ref=e729]: Features
+                          - list [ref=e730]:
+                            - listitem [ref=e731]:
+                              - generic [ref=e732]: "Basement: Partially finished"
+                            - listitem [ref=e733]:
+                              - generic [ref=e734]: "Has fireplace: Yes"
+                        - generic [ref=e735]:
+                          - heading [level=6] [ref=e736]: Interior area
+                          - list [ref=e737]:
+                            - listitem [ref=e738]:
+                              - generic [ref=e739]: "Total interior livable area: 2,604 sqft"
+                    - generic [ref=e740]:
+                      - heading [level=3] [ref=e742]: Property
+                      - generic [ref=e743]:
+                        - generic [ref=e744]:
+                          - heading [level=6] [ref=e745]: Parking
+                          - list [ref=e746]:
+                            - listitem [ref=e747]:
+                              - generic [ref=e748]: "Total spaces: 2"
+                            - listitem [ref=e749]:
+                              - generic [ref=e750]: "Parking features: Garage - Attached"
+                        - generic [ref=e751]:
+                          - heading [level=6] [ref=e752]: Lot
+                          - list [ref=e753]:
+                            - listitem [ref=e754]:
+                              - generic [ref=e755]: "Size: 0.34 Acres"
+                        - generic [ref=e756]:
+                          - heading [level=6] [ref=e757]: Details
+                          - list [ref=e758]:
+                            - listitem [ref=e759]:
+                              - generic [ref=e760]: "Parcel number: 1504453017"
+                    - generic [ref=e761]:
+                      - heading [level=3] [ref=e763]: Construction
+                      - generic [ref=e764]:
+                        - generic [ref=e765]:
+                          - heading [level=6] [ref=e766]: Type & style
+                          - list [ref=e767]:
+                            - listitem [ref=e768]:
+                              - generic [ref=e769]: "Home type: SingleFamily"
+                        - generic [ref=e770]:
+                          - heading [level=6] [ref=e771]: Materials
+                          - list [ref=e772]:
+                            - listitem [ref=e773]:
+                              - generic [ref=e774]: "Roof: Asphalt"
+                        - generic [ref=e775]:
+                          - heading [level=6] [ref=e776]: Condition
+                          - list [ref=e777]:
+                            - listitem [ref=e778]:
+                              - generic [ref=e779]: "Year built: 1979"
+                    - generic [ref=e780]:
+                      - heading [level=3] [ref=e782]: Community & HOA
+                      - generic [ref=e783]:
+                        - generic [ref=e784]:
+                          - heading [level=6] [ref=e785]: HOA
+                          - list [ref=e786]:
+                            - listitem [ref=e787]:
+                              - generic [ref=e788]: "Has HOA: Yes"
+                            - listitem [ref=e789]:
+                              - generic [ref=e790]: "HOA fee: $18 monthly"
+                        - generic [ref=e791]:
+                          - heading [level=6] [ref=e792]: Location
+                          - list [ref=e793]:
+                            - listitem [ref=e794]:
+                              - generic [ref=e795]: "Region: Rochester Hills"
+                    - generic [ref=e796]:
+                      - heading [level=3] [ref=e798]: Financial & listing details
+                      - list [ref=e801]:
+                        - listitem [ref=e802]:
+                          - generic [ref=e803]: "Price per square foot: $187/sqft"
+                        - listitem [ref=e804]:
+                          - generic [ref=e805]: "Tax assessed value: $456,920"
+                  - button [ref=e1090] [cursor=pointer]:
+                    - generic [ref=e1093]: Show more
+              - heading [level=5] [ref=e1098]: Services availability
+            - generic [ref=e823]:
+              - group [ref=e826]:
+                - generic [ref=e827]:
+                  - heading [level=5] [ref=e828]: Get a cash offer in 3 minutes
+                  - generic [ref=e829]:
+                    - generic [ref=e830]: Find out how much your home could sell for in as little as 3 minutes with a no-obligation cash offer.
+                    - generic [ref=e831]:
+                      - generic [ref=e832]: Estimated market value
+                      - heading [level=4] [ref=e836]:
+                        - generic [ref=e837]: $487,600
+                      - button [ref=e839] [cursor=pointer]: What is this number?
+                  - button [ref=e841] [cursor=pointer]:
+                    - generic [ref=e842]: Start now
+              - button [ref=e844] [cursor=pointer]:
+                - generic [ref=e845]: Claim home
+          - generic [ref=e848]:
+            - list [ref=e851]:
+              - listitem [ref=e852]:
+                - link [ref=e853] [cursor=pointer]:
+                  - /url: "/mi/"
+                  - text: Michigan
+              - listitem [ref=e854]:
+                - generic [aria-hidden] [ref=e855]: •
+                - link [ref=e856] [cursor=pointer]:
+                  - /url: "/oakland-county-mi/"
+                  - text: Oakland County
+              - listitem [ref=e857]:
+                - generic [aria-hidden] [ref=e858]: •
+                - link [ref=e859] [cursor=pointer]:
+                  - /url: "/rochester-hills-mi/"
+                  - text: Rochester Hills
+              - listitem [ref=e860]:
+                - generic [aria-hidden] [ref=e861]: •
+                - link [ref=e862] [cursor=pointer]:
+                  - /url: "/rochester-hills-mi-48306/"
+                  - text: "48306"
+              - listitem [ref=e863]:
+                - generic [aria-hidden] [ref=e864]: •
+                - strong [ref=e865]: 1014 Whispering Knoll Ln
+            - generic [ref=e867]:
+              - generic [ref=e868]:
+                - heading [level=2] [ref=e869]: Nearby cities
+                - list [ref=e871]:
+                  - listitem [ref=e872]:
+                    - link [ref=e873] [cursor=pointer]:
+                      - /url: "/bloomfield-hills-mi/"
+                      - generic [ref=e874]: Bloomfield Hills Real estate
+                  - listitem [ref=e875]:
+                    - link [ref=e876] [cursor=pointer]:
+                      - /url: "/farmington-hills-mi/"
+                      - generic [ref=e877]: Farmington Hills Real estate
+                  - listitem [ref=e878]:
+                    - link [ref=e879] [cursor=pointer]:
+                      - /url: "/novi-mi/"
+                      - generic [ref=e880]: Novi Real estate
+                  - listitem [ref=e881]:
+                    - link [ref=e882] [cursor=pointer]:
+                      - /url: "/pontiac-mi/"
+                      - generic [ref=e883]: Pontiac Real estate
+                  - listitem [ref=e884]:
+                    - link [ref=e885] [cursor=pointer]:
+                      - /url: "/rochester-hills-mi/"
+                      - generic [ref=e886]: Rochester Hills Real estate
+                  - listitem [ref=e887]:
+                    - link [ref=e888] [cursor=pointer]:
+                      - /url: "/royal-oak-mi/"
+                      - generic [ref=e889]: Royal Oak Real estate
+                  - listitem [ref=e890]:
+                    - link [ref=e891] [cursor=pointer]:
+                      - /url: "/southfield-mi/"
+                      - generic [ref=e892]: Southfield Real estate
+                  - listitem [ref=e893]:
+                    - link [ref=e894] [cursor=pointer]:
+                      - /url: "/troy-mi/"
+                      - generic [ref=e895]: Troy Real estate
+                  - listitem [ref=e896]:
+                    - link [ref=e897] [cursor=pointer]:
+                      - /url: "/waterford-mi/"
+                      - generic [ref=e898]: Waterford Real estate
+                  - listitem [ref=e899]:
+                    - link [ref=e900] [cursor=pointer]:
+                      - /url: "/west-bloomfield-mi/"
+                      - generic [ref=e901]: West Bloomfield Real estate
+                - button [ref=e903] [cursor=pointer]:
+                  - generic [ref=e906]: Show more
+              - contentinfo [ref=e909]:
+                - navigation [ref=e911]:
+                  - list [ref=e912]:
+                    - listitem [ref=e913]:
+                      - link [ref=e914] [cursor=pointer]:
+                        - /url: "/z/corp/about/"
+                        - text: About
+                    - listitem [ref=e915]:
+                      - link [ref=e916] [cursor=pointer]:
+                        - /url: "/zestimate/"
+                        - text: Zestimates
+                    - listitem [ref=e917]:
+                      - link [ref=e918] [cursor=pointer]:
+                        - /url: "/news/"
+                        - text: News
+                    - listitem [ref=e919]:
+                      - link [ref=e920] [cursor=pointer]:
+                        - /url: "/research/"
+                        - text: Research
+                    - listitem [ref=e921]:
+                      - link [ref=e922] [cursor=pointer]:
+                        - /url: "/careers/"
+                        - text: Careers
+                    - listitem [ref=e923]:
+                      - link [ref=e924] [cursor=pointer]:
+                        - /url: "/careers/global-applicant-privacy-notice/"
+                        - text: Applicant Privacy Notice
+                    - listitem [ref=e925]:
+                      - link [ref=e926] [cursor=pointer]:
+                        - /url: https://www.zillow.help/
+                        - text: Help
+                    - listitem [ref=e927]:
+                      - link [ref=e928] [cursor=pointer]:
+                        - /url: "/partners/advertise/"
+                        - text: Advertise
+                    - listitem [ref=e929]:
+                      - link [ref=e930] [cursor=pointer]:
+                        - /url: "/rental-manager/resources/fair-housing-guide/"
+                        - text: Fair Housing Guide
+                    - listitem [ref=e931]:
+                      - link [ref=e932] [cursor=pointer]:
+                        - /url: https://advocacy.zillowgroup.com/
+                        - text: Advocacy
+                    - listitem [ref=e933]:
+                      - link [ref=e934] [cursor=pointer]:
+                        - /url: "/z/corp/terms/"
+                        - text: Terms of use
+                    - listitem [ref=e935]:
+                      - link [ref=e936] [cursor=pointer]:
+                        - /url: https://www.zillowgroup.com/zg-privacy-policy/
+                        - text: Privacy Notice
+                    - listitem [ref=e937]:
+                      - link [ref=e938] [cursor=pointer]:
+                        - /url: https://www.zillowgroup.com/zg-privacy-policy/#third-party
+                        - text: Ad Choices
+                    - listitem [ref=e939]:
+                      - link [ref=e940] [cursor=pointer]:
+                        - /url: javascript:;
+                        - text: Cookie Preference
+                    - listitem [ref=e941]:
+                      - link [ref=e942] [cursor=pointer]:
+                        - /url: "/learn/"
+                        - text: Learn
+                    - listitem [ref=e943]:
+                      - link [ref=e944] [cursor=pointer]:
+                        - /url: "/tech/"
+                        - text: AI
+                    - listitem [ref=e945]:
+                      - link [ref=e946] [cursor=pointer]:
+                        - /url: "/buy/app-download/"
+                        - text: Mobile Apps
+                  - list [ref=e947]:
+                    - listitem [ref=e948]:
+                      - link [ref=e949] [cursor=pointer]:
+                        - /url: https://www.trulia.com/
+                        - text: Trulia
+                    - listitem [ref=e950]:
+                      - link [ref=e951] [cursor=pointer]:
+                        - /url: https://streeteasy.com/
+                        - text: StreetEasy
+                    - listitem [ref=e952]:
+                      - link [ref=e953] [cursor=pointer]:
+                        - /url: https://hotpads.com/
+                        - text: HotPads
+                    - listitem [ref=e954]:
+                      - link [ref=e955] [cursor=pointer]:
+                        - /url: https://outeast.com/
+                        - text: Out East
+                  - link [ref=e957] [cursor=pointer]:
+                    - /url: https://privacy.zillowgroup.com/cookie
+                    - text: Do Not Sell or Share My Personal Information
+                    - generic [aria-hidden] [ref=e958]: →
+                - generic [ref=e959]:
+                  - paragraph [ref=e961]:
+                    - text: Zillow Group is committed to ensuring digital accessibility for individuals with disabilities. We are continuously working to improve the accessibility of our web experience for everyone, and we welcome feedback and accommodation requests. If you wish to report an issue or seek an accommodation, please
+                    - link [ref=e962] [cursor=pointer]:
+                      - /url: https://www.zillow.help/contact-us
+                      - text: let us know
+                    - text: .
+                  - paragraph [ref=e964]:
+                    - link [ref=e965] [cursor=pointer]:
+                      - /url: "/affiliated-business-arrangement-disclosure/"
+                      - text: Affiliated Business Arrangement Disclosure
+                    - text: Zillow, Inc. holds real estate brokerage
+                    - link [ref=e966] [cursor=pointer]:
+                      - /url: "/c/info/real-estate-licenses/"
+                      - text: licenses
+                    - text: in multiple states. Zillow (Canada), Inc. holds real estate brokerage
+                    - link [ref=e967] [cursor=pointer]:
+                      - /url: "/c/info/real-estate-licenses/"
+                      - text: licenses
+                    - text: "in multiple provinces. All mortgage lending products and information provided by Zillow Home Loans, LLC, NMLS #10287."
+                    - link [ref=e968] [cursor=pointer]:
+                      - /url: https://www.nmlsconsumeraccess.org/
+                      - text: NMLS Consumer Access
+                    - text: Licensed Mortgage Banker, N.Y.S. Department of Financial Services 2600 Michelson Drive, Suite 1201, Irvine, CA 92612 | Equal Housing Lender |
+                    - link [ref=e969] [cursor=pointer]:
+                      - /url: "/homeloans/licensing/"
+                      - text: Licensing Information
+                    - link [ref=e970] [cursor=pointer]:
+                      - /url: https://www.zillowstatic.com/s3/pfs/static/SOP_NYS_10-4-23.pdf
+                      - text: § 442-H New York Standard Operating Procedures
+                    - link [ref=e971] [cursor=pointer]:
+                      - /url: https://www.zillowstatic.com/s3/pfs/static/fairhousingnotice_10-4-23.pdf
+                      - text: § New York Fair Housing Notice
+                    - text: "TREC:"
+                    - link [ref=e972] [cursor=pointer]:
+                      - /url: https://delivery.digitallibrary.zillowgroup.com/public/TRECNO.IABS1-1INFORMATIONABOUTBROKERAGESERVICES_pdf_Original.pdf
+                      - text: Information about brokerage services
+                    - text: ","
+                    - link [ref=e973] [cursor=pointer]:
+                      - /url: https://www.trec.texas.gov/forms/consumer-protection-notice
+                      - text: Consumer protection notice
+                    - text: "California DRE #1522444"
+                    - link [ref=e974] [cursor=pointer]:
+                      - /url: "/c/info/contact-us/"
+                      - text: Contact Zillow, Inc. Brokerage
+                  - paragraph [ref=e976]: For listings in Canada, the trademarks REALTOR®, REALTORS®, and the REALTOR® logo are controlled by The Canadian Real Estate Association (CREA) and identify real estate professionals who are members of CREA. The trademarks MLS®, Multiple Listing Service® and the associated logos are owned by CREA and identify the quality of services provided by real estate professionals who are members of CREA. Used under license.
+                  - list [ref=e977]:
+                    - listitem [ref=e978]:
+                      - link [ref=e979] [cursor=pointer]:
+                        - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_ios-download
+                    - listitem [ref=e981]:
+                      - link [ref=e982] [cursor=pointer]:
+                        - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_android-download
+                  - list [ref=e984]:
+                    - listitem [ref=e985]:
+                      - link [ref=e986] [cursor=pointer]:
+                        - /url: /
+                    - listitem [ref=e988]:
+                      - generic [ref=e989]:
+                        - text: "Follow us:"
+                        - link [ref=e990] [cursor=pointer]:
+                          - /url: http://www.facebook.com/Zillow
+                          - generic [ref=e994]: Visit us on facebook
+                        - link [ref=e995] [cursor=pointer]:
+                          - /url: https://www.instagram.com/zillow
+                          - generic [ref=e1002]: Visit us on instagram
+                        - link [ref=e1003] [cursor=pointer]:
+                          - /url: https://www.tiktok.com/@zillow
+                          - generic [ref=e1007]: Visit us on tiktok
+                    - listitem [ref=e1008]:
+                      - generic [ref=e1009]: © 2006 to 2026 Zillow
+                      - generic [aria-hidden] [ref=e1010]: © 2006-2026 Zillow
+                      - link [ref=e1012] [cursor=pointer]:
+                        - /url: https://www.hud.gov/program_offices/fair_housing_equal_opp
+                        - generic [ref=e1019]: Equal Housing Opportunity
+    - generic [ref=e1034]:
+      - link [ref=e1035] [cursor=pointer]:
+        - /url: /homes
+        - generic [ref=e1036]: Search
+      - link [ref=e1042] [cursor=pointer]:
+        - /url: "/login/updates/"
+        - generic [ref=e1043]: Updates
+      - link [ref=e1049] [cursor=pointer]:
+        - /url: "/login/favorites/"
+        - generic [ref=e1050]: Favorites
+      - link [ref=e1056] [cursor=pointer]:
+        - /url: /plan
+        - generic [ref=e1057]: Plan
+      - link [ref=e1063] [cursor=pointer]:
+        - /url: "/login/inbox/"
+        - generic [ref=e1064]: Inbox
+  - alert [ref=e1070]
+  - iframe [active] [ref=e1071]:
+    - /baseURI: https://www.zillow.com/homedetails/1014-Whispering-Knoll-Ln-Rochester-Hills-MI-48306/24420142_zpid/
+    - generic [ref=f3e2]:
+      - generic [ref=f3e3]: Before we continue...
+      - generic [ref=f3e4]: Press & Hold to confirm you area human (and not a bot).
+      - generic [ref=f3e6]: Reference ID 7ae86020-fc18-11f1-bd87-8b467066ce4f

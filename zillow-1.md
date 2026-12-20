@@ -1,0 +1,1057 @@
+- generic [ref=f204e1]:
+  - generic:
+    - generic:
+      - list
+  - generic [ref=f204e5]:
+    - generic [ref=f204e6]:
+      - generic [ref=f204e9]:
+        - link "Skip main navigation" [ref=f204e10] [cursor=pointer]:
+          - /url: "#skip-topnav-target"
+        - banner [ref=f204e12]:
+          - navigation "main" [ref=f204e13]:
+            - link "Zillow Real Estate" [ref=f204e15] [cursor=pointer]:
+              - /url: /
+              - img "Zillow logo" [ref=f204e16]
+            - generic [ref=f204e17]:
+              - list [ref=f204e18]:
+                - listitem [ref=f204e19]:
+                  - link "Buy" [ref=f204e20] [cursor=pointer]:
+                    - /url: "/homes/for_sale/"
+                - listitem [ref=f204e22]:
+                  - link "Rent" [ref=f204e23] [cursor=pointer]:
+                    - /url: "/homes/for_rent/"
+                - listitem [ref=f204e25]:
+                  - link "Sell" [ref=f204e26] [cursor=pointer]:
+                    - /url: "/sell/"
+                - listitem [ref=f204e28]:
+                  - link "Get a mortgage" [ref=f204e29] [cursor=pointer]:
+                    - /url: "/homeloans/"
+                - listitem [ref=f204e31]:
+                  - link "Find an agent" [ref=f204e32] [cursor=pointer]:
+                    - /url: "/professionals/real-estate-agent-reviews/"
+              - list [ref=f204e34]:
+                - listitem [ref=f204e35]:
+                  - link "Manage rentals" [ref=f204e36] [cursor=pointer]:
+                    - /url: /rental-manager/?source=topnav&itc=postbutton_sitenav
+                - listitem [ref=f204e38]:
+                  - link "Advertise" [ref=f204e39] [cursor=pointer]:
+                    - /url: "/partners/advertise/"
+              - list [ref=f204e41]:
+                - listitem [ref=f204e42]:
+                  - link "Get help" [ref=f204e43] [cursor=pointer]:
+                    - /url: https://www.zillow.help/
+              - list [ref=f204e45]:
+                - listitem [ref=f204e46]:
+                  - link [ref=f204e47] [cursor=pointer]:
+                    - /url: /auth/user/login?login_mode=redirect&entry_point=topnav
+                    - button "Sign in" [ref=f204e48]
+      - generic [ref=f204e49]:
+        - region "3073 Elmendorf Ln NW, Kennesaw, GA 30144" [ref=f204e55]:
+          - button "close" [ref=f204e56] [cursor=pointer]
+          - generic [active] [ref=f204e59]:
+            - generic [ref=f204e61]:
+              - navigation [ref=f204e62]:
+                - link "Back to search" [ref=f204e65] [cursor=pointer]:
+                  - /url: "/kennesaw-ga/"
+                - img "Zillow logo" [ref=f204e69]
+                - generic [ref=f204e83]:
+                  - button [ref=f204e84]:
+                    - button "Save" [ref=f204e85] [cursor=pointer]
+                  - button "Share" [ref=f204e1613] [cursor=pointer]
+                  - button "More" [ref=f204e96] [cursor=pointer]
+              - tablist "skip link list" [ref=f204e102]:
+                - tab "Home value" [ref=f204e103] [cursor=pointer]
+                - tab "Cost calculator" [ref=f204e105] [cursor=pointer]
+                - tab "Home details" [selected] [ref=f204e107] [cursor=pointer]
+                - tab "Neighborhood" [ref=f204e109] [cursor=pointer]
+            - generic [ref=f204e115]:
+              - generic [ref=f204e116]: Off market
+              - generic [ref=f204e122]: Street View
+              - list "media gallery tiles" [ref=f204e128]:
+                - listitem [ref=f204e129] [cursor=pointer]:
+                  - button "view larger view of the 1 photo of this home" [ref=f204e131]:
+                    - img "1st image of 3073 Elmendorf Ln NW" [ref=f204e134]
+            - generic [ref=f204e136]:
+              - generic [ref=f204e139]:
+                - generic [ref=f204e144]:
+                  - generic [ref=f204e147] [cursor=pointer]:
+                    - img "Zillow Home logo" [ref=f204e148]
+                    - strong [ref=f204e154]:
+                      - text: Zestimate
+                      - superscript [ref=f204e155]: ®
+                  - generic [ref=f204e156]:
+                    - generic [ref=f204e157]:
+                      - generic [ref=f204e158]: $433,900
+                      - heading "3073 Elmendorf Ln NW, Kennesaw, GA 30144" [level=1] [ref=f204e163]
+                    - list "Bed bath sqft facts" [ref=f204e165]:
+                      - listitem [ref=f204e166]:
+                        - generic [ref=f204e167]:
+                          - generic [ref=f204e168]: "4"
+                          - generic [ref=f204e169]: beds
+                      - listitem [ref=f204e170]:
+                        - generic [ref=f204e171]:
+                          - generic [ref=f204e172]: "2"
+                          - generic [ref=f204e173]: baths
+                      - listitem [ref=f204e174]:
+                        - generic [ref=f204e175]:
+                          - generic [ref=f204e176]: 2,561
+                          - generic [ref=f204e177]: sqft
+                - generic [ref=f204e182]:
+                  - generic [ref=f204e183]:
+                    - generic [ref=f204e184]: "Est. refi payment:"
+                    - text: $2,747/mo
+                  - link "Refinance your loan" [ref=f204e186] [cursor=pointer]:
+                    - /url: /mortgages/#/landing&loanType=refinance&zipCode=30144&propertyValue=433900&propertyType=SingleFamilyHome&source=Z_NotForSaleHDP_Main&hdpSource=NFS_HDP
+                - list "At a glance facts" [ref=f204e193]:
+                  - listitem [ref=f204e194]:
+                    - generic [ref=f204e197]: SingleFamily
+                  - listitem [ref=f204e198]:
+                    - generic [ref=f204e201]: Built in 2000
+                  - listitem [ref=f204e202]:
+                    - generic [ref=f204e205]: 10,018 Square Feet Lot
+                  - listitem [ref=f204e206]:
+                    - generic [ref=f204e211]:
+                      - text: $433,900 Zestimate
+                      - superscript [ref=f204e212]: ®
+                  - listitem [ref=f204e213]:
+                    - generic [ref=f204e217]: $169/sqft
+                  - listitem [ref=f204e218]:
+                    - generic [ref=f204e223]:
+                      - text: $2,534 Rent Zestimate
+                      - superscript [ref=f204e224]: ®
+                - generic [ref=f204e227]:
+                  - separator [ref=f204e228]
+                  - heading "Home value" [level=2] [ref=f204e229]
+                  - generic [ref=f204e230]:
+                    - generic [ref=f204e231]:
+                      - generic [ref=f204e235]:
+                        - button [ref=f204e236] [cursor=pointer]:
+                          - paragraph [ref=f204e237]:
+                            - text: Zestimate
+                            - superscript [ref=f204e238]: ®
+                        - paragraph [ref=f204e239]: $433,900
+                      - generic [ref=f204e243]:
+                        - button [ref=f204e244] [cursor=pointer]:
+                          - paragraph [ref=f204e245]: Estimated sales range
+                        - paragraph [ref=f204e246]: $404,000 - $456,000
+                      - generic [ref=f204e250]:
+                        - button [ref=f204e251] [cursor=pointer]:
+                          - paragraph [ref=f204e252]:
+                            - text: Rent Zestimate
+                            - superscript [ref=f204e253]: ®
+                        - paragraph [ref=f204e254]: $2,534/mo
+                    - generic [ref=f204e256]:
+                      - generic [ref=f204e257]:
+                        - text: Help make your
+                        - generic [ref=f204e258]:
+                          - text: Zestimate
+                          - superscript [ref=f204e259]: ®
+                        - text: more accurate
+                      - link "Edit home facts" [ref=f204e260] [cursor=pointer]:
+                        - /url: /claiming/ClaimProperty.htm?cid=1797709767835&zpid=60163421&entry=CorrectFacts&section=HomeFacts&action=EditHomeFacts
+                    - generic [ref=f204e262]:
+                      - generic [ref=f204e263]:
+                        - generic [ref=f204e265]:
+                          - generic [ref=f204e266]:
+                            - text: Zestimate
+                            - superscript [ref=f204e267]: ®
+                            - text: history
+                          - button "Table view" [ref=f204e696] [cursor=pointer]
+                        - strong [ref=f204e699]: +70% in last 10 years
+                      - tablist "Metrics tabs" [ref=f204e271]:
+                        - tab "Home values" [selected] [ref=f204e272] [cursor=pointer]
+                        - tab "Rent Zestimate" [ref=f204e277] [cursor=pointer]
+                        - tab "Tax paid" [ref=f204e282] [cursor=pointer]
+                      - generic [ref=f204e700]:
+                        - paragraph [ref=f204e703]: $433.9K
+                        - img [ref=f204e704]:
+                          - generic [ref=f204e706]:
+                            - generic [ref=f204e707]: "2018"
+                            - generic [ref=f204e709]: "2020"
+                            - generic [ref=f204e711]: "2022"
+                            - generic [ref=f204e713]: "2024"
+                            - generic [ref=f204e715]: "2026"
+                          - generic [ref=f204e717]:
+                            - generic [ref=f204e718]: $250K
+                            - generic [ref=f204e720]: $300K
+                            - generic [ref=f204e722]: $350K
+                            - generic [ref=f204e724]: $400K
+                            - generic [ref=f204e726]: $450K
+                            - generic [ref=f204e728]: $500K
+                    - button "Table view" [ref=f204e734] [cursor=pointer]
+                - generic [ref=f204e742]:
+                  - heading "Market insights for 30144" [level=3] [ref=f204e743]
+                  - generic [ref=f204e744]:
+                    - generic [ref=f204e746]:
+                      - generic [ref=f204e747]:
+                        - generic [ref=f204e748]: Strong buyer market
+                        - img [aria-hidden] [ref=f204e749] [cursor=pointer]
+                      - generic [ref=f204e752]:
+                        - generic [ref=f204e753]: "25"
+                        - generic [ref=f204e754]: /100
+                      - text: Market index
+                      - meter "Market index 25 out of 100" [ref=f204e755]
+                      - generic [ref=f204e762]:
+                        - generic [ref=f204e763]: Buyers market
+                        - generic [ref=f204e764]: Sellers market
+                    - generic [ref=f204e766]:
+                      - generic [ref=f204e767]:
+                        - generic [ref=f204e768]: "-1.3%"
+                        - generic [ref=f204e769]: 1-year price forecast
+                      - generic [ref=f204e770]:
+                        - generic [ref=f204e771]: 44 days
+                        - generic [ref=f204e772]: Median days to pending
+                      - generic [ref=f204e773]:
+                        - generic [ref=f204e774]: "53"
+                        - generic [ref=f204e775]: New listings in the last 30 days
+                      - generic [ref=f204e776]:
+                        - generic [ref=f204e777]: "260"
+                        - generic [ref=f204e778]: Active listings for sale
+                  - button "Explore selling options" [ref=f204e781] [cursor=pointer]
+                - generic [ref=f204e791]:
+                  - generic [ref=f204e792]:
+                    - generic [ref=f204e793]: Listing agent matches for 30144
+                    - generic [ref=f204e795]:
+                      - button "Previous" [disabled] [ref=f204e796]:
+                        - generic [ref=f204e797]: Previous items
+                      - button "Next" [ref=f204e800] [cursor=pointer]:
+                        - generic [ref=f204e801]: Next items
+                  - generic [ref=f204e808]:
+                    - text: These agent
+                    - button "matches" [ref=f204e809] [cursor=pointer]
+                    - text: are featured based on their recent sales in this area.
+                  - list [ref=f204e810]:
+                    - listitem [ref=f204e811]:
+                      - button "Unlock Realty profile photo Unlock Realty 4.9 (393) Unlock Realty 304 recent sales 13 sales near you" [ref=f204e812] [cursor=pointer]:
+                        - generic [ref=f204e813]:
+                          - img "Unlock Realty profile photo" [ref=f204e816]
+                          - generic [ref=f204e817]:
+                            - generic [ref=f204e818]:
+                              - generic [ref=f204e819]: Unlock Realty
+                              - generic [ref=f204e821]:
+                                - generic [ref=f204e822]: "4.9"
+                                - generic [ref=f204e825]: (393)
+                            - generic [ref=f204e826]: Unlock Realty
+                            - generic [ref=f204e827]:
+                              - generic [ref=f204e828]: "304"
+                              - generic [ref=f204e829]: recent sales
+                            - generic [ref=f204e830]:
+                              - generic [ref=f204e831]: "13"
+                              - generic [ref=f204e832]: sales near you
+                    - listitem [ref=f204e833]:
+                      - button "John Woodtke profile photo John Woodtke 5.0 (303) Atlanta Communities 36 recent sales 6 sales near you" [ref=f204e834] [cursor=pointer]:
+                        - generic [ref=f204e835]:
+                          - img "John Woodtke profile photo" [ref=f204e838]
+                          - generic [ref=f204e839]:
+                            - generic [ref=f204e840]:
+                              - generic [ref=f204e841]: John Woodtke
+                              - generic [ref=f204e843]:
+                                - generic [ref=f204e844]: "5.0"
+                                - generic [ref=f204e847]: (303)
+                            - generic [ref=f204e848]: Atlanta Communities
+                            - generic [ref=f204e849]:
+                              - generic [ref=f204e850]: "36"
+                              - generic [ref=f204e851]: recent sales
+                            - generic [ref=f204e852]:
+                              - generic [ref=f204e853]: "6"
+                              - generic [ref=f204e854]: sales near you
+                    - listitem [ref=f204e855]:
+                      - button "Brooke Watson profile photo Brooke Watson 5.0 (74) Century 21 Results 20 recent sales 7 sales near you" [ref=f204e856] [cursor=pointer]:
+                        - generic [ref=f204e857]:
+                          - img "Brooke Watson profile photo" [ref=f204e860]
+                          - generic [ref=f204e861]:
+                            - generic [ref=f204e862]:
+                              - generic [ref=f204e863]: Brooke Watson
+                              - generic [ref=f204e865]:
+                                - generic [ref=f204e866]: "5.0"
+                                - generic [ref=f204e869]: (74)
+                            - generic [ref=f204e870]: Century 21 Results
+                            - generic [ref=f204e871]:
+                              - generic [ref=f204e872]: "20"
+                              - generic [ref=f204e873]: recent sales
+                            - generic [ref=f204e874]:
+                              - generic [ref=f204e875]: "7"
+                              - generic [ref=f204e876]: sales near you
+                - group [ref=f204e877]:
+                  - generic [ref=f204e878]:
+                    - generic [ref=f204e879]:
+                      - generic [ref=f204e880]: Estimated net proceeds
+                      - generic [ref=f204e881]: $315,551
+                    - generic [ref=f204e882]:
+                      - generic [ref=f204e883]:
+                        - generic [ref=f204e884]: Est. selling price of your home
+                        - textbox [ref=f204e886]: $433,900
+                      - slider [ref=f204e889]
+                    - generic [ref=f204e890]:
+                      - generic [ref=f204e891]:
+                        - generic [ref=f204e893]:
+                          - generic [ref=f204e894]: Est. remaining mortgage
+                          - button [aria-hidden] [ref=f204e895] [cursor=pointer]
+                        - textbox [ref=f204e899]: $78,905
+                      - slider [ref=f204e902]
+                    - separator [ref=f204e903]
+                    - generic [ref=f204e905] [cursor=pointer]:
+                      - generic [ref=f204e906]:
+                        - generic [ref=f204e907]: Est. prep & repair costs
+                        - button [aria-hidden] [ref=f204e908]
+                      - generic [ref=f204e911]: $6,000
+                    - separator [ref=f204e916]
+                    - generic [ref=f204e918] [cursor=pointer]:
+                      - generic [ref=f204e919]:
+                        - generic [ref=f204e920]: Est. closing costs
+                        - button [aria-hidden] [ref=f204e921]
+                      - generic [ref=f204e924]: $33,443
+                    - separator [ref=f204e929]
+                    - generic [ref=f204e930]:
+                      - generic [ref=f204e931]: Est. total selling costs (9%)
+                      - generic [ref=f204e932]: $39,443
+                  - generic [ref=f204e933]: All calculations are estimates and provided for informational purposes only. Actual amounts may vary.
+                - generic [ref=f204e301]:
+                  - generic [ref=f204e1618]:
+                    - button "Skip carousel"
+                    - generic [ref=f204e942]:
+                      - generic [ref=f204e943]:
+                        - generic [ref=f204e944]:
+                          - heading "Comparable homes" [level=2] [ref=f204e945]
+                          - paragraph [ref=f204e946]: These are recently sold homes with similar features to this home, such as bedrooms, bathrooms, location, and square footage.
+                        - generic [ref=f204e947]:
+                          - button "Previous" [disabled] [ref=f204e948]:
+                            - generic [ref=f204e949]: Previous items
+                          - button "Next" [ref=f204e952] [cursor=pointer]:
+                            - generic [ref=f204e953]: Next items
+                      - list [ref=f204e956]:
+                        - listitem [ref=f204e957]:
+                          - link [ref=f204e958] [cursor=pointer]:
+                            - /url: "/homedetails/2873-Donamire-Ln-NW-Kennesaw-GA-30144/60162830_zpid/"
+                            - group "2873 Donamire Ln NW, Kennesaw, GA 30144" [ref=f204e961]:
+                              - generic [ref=f204e962]:
+                                - generic [ref=f204e963]: $463,000
+                                - generic [ref=f204e968]:
+                                  - generic [ref=f204e969]:
+                                    - generic [ref=f204e970]: "4"
+                                    - text: bd
+                                  - separator [ref=f204e972]
+                                  - generic [ref=f204e973]:
+                                    - generic [ref=f204e974]: "3"
+                                    - text: ba
+                                  - separator [ref=f204e976]
+                                  - generic [ref=f204e977]:
+                                    - generic [ref=f204e978]: 2.4k
+                                    - text: sqft
+                                - generic [ref=f204e980]: 2873 Donamire Ln NW, Kennesaw, GA 30144
+                                - generic [ref=f204e982]: Closed
+                              - generic [ref=f204e986]:
+                                - button "Save" [ref=f204e988]
+                                - img "2873 Donamire Ln NW, Kennesaw, GA 30144" [ref=f204e995]
+                                - img "GAMLS" [ref=f204e998]
+                              - generic [ref=f204e999]: "MLS ID #10848171, Cody Kuhn, Keller Williams Realty. GAMLS"
+                        - listitem [ref=f204e1000]:
+                          - link [ref=f204e1001] [cursor=pointer]:
+                            - /url: "/homedetails/3938-Lullwater-Main-NW-Kennesaw-GA-30144/14372547_zpid/"
+                            - group "3938 Lullwater Main NW, Kennesaw, GA 30144" [ref=f204e1004]:
+                              - generic [ref=f204e1005]:
+                                - generic [ref=f204e1006]: $425,000
+                                - generic [ref=f204e1011]:
+                                  - generic [ref=f204e1012]:
+                                    - generic [ref=f204e1013]: "4"
+                                    - text: bd
+                                  - separator [ref=f204e1015]
+                                  - generic [ref=f204e1016]:
+                                    - generic [ref=f204e1017]: "3"
+                                    - text: ba
+                                  - separator [ref=f204e1019]
+                                  - generic [ref=f204e1020]:
+                                    - generic [ref=f204e1021]: 2.6k
+                                    - text: sqft
+                                - generic [ref=f204e1023]: 3938 Lullwater Main NW, Kennesaw, GA 30144
+                                - generic [ref=f204e1025]: Closed
+                              - generic [ref=f204e1029]:
+                                - button "Save" [ref=f204e1031]
+                                - img "3938 Lullwater Main NW, Kennesaw, GA 30144" [ref=f204e1038]
+                                - img "GAMLS" [ref=f204e1041]
+                              - generic [ref=f204e1042]: "MLS ID #10779909, Ivy Evans-Sledge, HomeSmart. GAMLS"
+                        - listitem [ref=f204e1043]:
+                          - link [ref=f204e1044] [cursor=pointer]:
+                            - /url: "/homedetails/2730-Spindletop-Ln-NW-Kennesaw-GA-30144/60163203_zpid/"
+                            - group "2730 Spindletop Ln NW, Kennesaw, GA 30144" [ref=f204e1047]:
+                              - generic [ref=f204e1048]:
+                                - generic [ref=f204e1049]: $450,000
+                                - generic [ref=f204e1054]:
+                                  - generic [ref=f204e1055]:
+                                    - generic [ref=f204e1056]: "4"
+                                    - text: bd
+                                  - separator [ref=f204e1058]
+                                  - generic [ref=f204e1059]:
+                                    - generic [ref=f204e1060]: "3"
+                                    - text: ba
+                                  - separator [ref=f204e1062]
+                                  - generic [ref=f204e1063]:
+                                    - generic [ref=f204e1064]: 2.6k
+                                    - text: sqft
+                                - generic [ref=f204e1066]: 2730 Spindletop Ln NW, Kennesaw, GA 30144
+                                - generic [ref=f204e1068]: Closed
+                              - generic [ref=f204e1072]:
+                                - button "Save" [ref=f204e1074]
+                                - img "2730 Spindletop Ln NW, Kennesaw, GA 30144" [ref=f204e1081]
+                                - img "GAMLS" [ref=f204e1084]
+                              - generic [ref=f204e1085]: "MLS ID #10781183, Laurie D Sellers, Atlanta Communities. GAMLS"
+                        - listitem [ref=f204e1086]:
+                          - link [ref=f204e1087] [cursor=pointer]:
+                            - /url: "/homedetails/3649-Bancroft-Main-NW-Kennesaw-GA-30144/14372653_zpid/"
+                            - group "3649 Bancroft Main NW, Kennesaw, GA 30144" [ref=f204e1090]:
+                              - generic [ref=f204e1091]:
+                                - generic [ref=f204e1092]: $460,000
+                                - generic [ref=f204e1097]:
+                                  - generic [ref=f204e1098]:
+                                    - generic [ref=f204e1099]: "4"
+                                    - text: bd
+                                  - separator [ref=f204e1101]
+                                  - generic [ref=f204e1102]:
+                                    - generic [ref=f204e1103]: "3"
+                                    - text: ba
+                                  - separator [ref=f204e1105]
+                                  - generic [ref=f204e1106]:
+                                    - generic [ref=f204e1107]: 2.5k
+                                    - text: sqft
+                                - generic [ref=f204e1109]: 3649 Bancroft Main NW, Kennesaw, GA 30144
+                                - generic [ref=f204e1111]: Closed
+                              - generic [ref=f204e1115]:
+                                - button "Save" [ref=f204e1117]
+                                - img "3649 Bancroft Main NW, Kennesaw, GA 30144" [ref=f204e1124]
+                                - img "GAMLS" [ref=f204e1127]
+                              - generic [ref=f204e1128]: "MLS ID #10778257, Tamara Stout, Century 21 Results. GAMLS"
+                        - listitem [ref=f204e1129]:
+                          - link [ref=f204e1130] [cursor=pointer]:
+                            - /url: "/homedetails/3848-Kirkwood-Run-NW-Kennesaw-GA-30144/14372488_zpid/"
+                            - group "3848 Kirkwood Run NW, Kennesaw, GA 30144" [ref=f204e1133]:
+                              - generic [ref=f204e1134]:
+                                - generic [ref=f204e1135]: $397,000
+                                - generic [ref=f204e1140]:
+                                  - generic [ref=f204e1141]:
+                                    - generic [ref=f204e1142]: "4"
+                                    - text: bd
+                                  - separator [ref=f204e1144]
+                                  - generic [ref=f204e1145]:
+                                    - generic [ref=f204e1146]: "3"
+                                    - text: ba
+                                  - separator [ref=f204e1148]
+                                  - generic [ref=f204e1149]:
+                                    - generic [ref=f204e1150]: 2.5k
+                                    - text: sqft
+                                - generic [ref=f204e1152]: 3848 Kirkwood Run NW, Kennesaw, GA 30144
+                                - generic [ref=f204e1154]: Closed
+                              - generic [ref=f204e1158]:
+                                - button "Save" [ref=f204e1160]
+                                - img "3848 Kirkwood Run NW, Kennesaw, GA 30144" [ref=f204e1167]
+                                - img "GAMLS" [ref=f204e1170]
+                              - generic [ref=f204e1171]: "MLS ID #10820761, Noelle Foster, Stewart Brokers. GAMLS"
+                    - button "Skip carousel"
+                  - generic [ref=f204e1173]:
+                    - generic [ref=f204e1174]: Comparative value
+                    - paragraph [ref=f204e1175]: Here's how this home's value estimate compares to similar homes nearby.
+                    - generic [ref=f204e1176]:
+                      - generic:
+                        - generic [ref=f204e1183]: "1"
+                        - generic [ref=f204e1186]: "2"
+                        - generic [ref=f204e1189]: "3"
+                        - generic [ref=f204e1192]: "4"
+                        - generic [ref=f204e1195]: "5"
+                    - generic [ref=f204e1198]:
+                      - generic [ref=f204e1199]: $350k
+                      - generic [ref=f204e1200]: $425k
+                      - generic [ref=f204e1201]: $500k
+                  - separator [ref=f204e306]
+                - generic [ref=f204e311]:
+                  - heading "Owner options" [level=2] [ref=f204e312]
+                  - generic [ref=f204e313]:
+                    - generic [ref=f204e314]:
+                      - generic [ref=f204e318]:
+                        - generic [ref=f204e319]: List your home for rent
+                        - paragraph [ref=f204e323]: Find your next renter with Zillow Rental Manager. Plus, with online applications, you can quickly screen prospective tenants – for free.
+                        - link "Learn more" [ref=f204e324] [cursor=pointer]:
+                          - /url: /rental-manager/?itc=NFSHDP_Rent
+                      - generic [ref=f204e326]:
+                        - paragraph [ref=f204e327]: $2,534/mo
+                        - paragraph [ref=f204e328]:
+                          - generic [ref=f204e329]:
+                            - text: Rent Zestimate
+                            - superscript [ref=f204e330]: ®
+                    - generic [ref=f204e331]:
+                      - generic [ref=f204e335]:
+                        - generic [ref=f204e336]: Refinance and save
+                        - paragraph [ref=f204e339]: Refinancing to a lower rate could help reduce your monthly payments and save thousands over the life of the loan.
+                        - link "See today's rates" [ref=f204e340] [cursor=pointer]:
+                          - /url: /refinance/?auto=true&zip=30144&value=433900&loantype=refinance#/location
+                      - generic [ref=f204e342]:
+                        - paragraph [ref=f204e343]: $2,747/mo
+                        - paragraph [ref=f204e344]: Est. payment
+                    - generic [ref=f204e1206]:
+                      - generic [ref=f204e1207]: Review your homeowners insurance
+                      - paragraph [ref=f204e1210]: Zillow Insurance Services makes it easy to explore new coverage to see if you can save.
+                      - link "Get a quote" [ref=f204e1211] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f204e349]:
+                  - heading "Explore your selling options" [level=2] [ref=f204e350]
+                  - generic [ref=f204e351]:
+                    - generic [ref=f204e356]:
+                      - paragraph [ref=f204e357]: Work with a Zillow partner agent
+                      - paragraph [ref=f204e358]: Leverage their expertise and Zillow's premium Showcase listings to get your home seen by more buyers.
+                      - link "Get started" [ref=f204e359] [cursor=pointer]:
+                        - /url: "/professionals/real-estate-agent-reviews/"
+                    - generic [ref=f204e366]:
+                      - paragraph [ref=f204e367]: List with your own agent
+                      - paragraph [ref=f204e368]: Get your home in front of millions of buyers by listing it on Zillow.
+                      - link "Learn how to do it" [ref=f204e369] [cursor=pointer]:
+                        - /url: "/sell/seller-resources/"
+                    - generic [ref=f204e376]:
+                      - paragraph [ref=f204e377]: Sell it yourself
+                      - paragraph [ref=f204e378]: Take full control of how buyers see your home on Zillow by listing For Sale by Owner (FSBO).
+                      - link "List your home" [ref=f204e379] [cursor=pointer]:
+                        - /url: /for-sale-by-owner/?zpid=60163421
+                - generic [ref=f204e1214]:
+                  - separator [ref=f204e1215]
+                  - heading "What's special" [level=2] [ref=f204e1216]
+                  - generic:
+                    - list
+                  - article [ref=f204e1217]:
+                    - paragraph [ref=f204e1219]: This 2561 square foot single family home has 4 bedrooms and 2.5 bathrooms. This home is located at 3073 Elmendorf Ln NW, Kennesaw, GA 30144.
+                    - button [ref=f204e1220] [cursor=pointer]:
+                      - button "Show more" [ref=f204e1222]
+                - generic:
+                  - generic:
+                    - contentinfo "MLS information"
+                - generic [ref=f204e384]:
+                  - separator [ref=f204e385]
+                  - heading "Facts & features" [level=2] [ref=f204e386]
+                  - generic [ref=f204e387]:
+                    - generic [ref=f204e388]:
+                      - generic [ref=f204e389]:
+                        - heading "Interior" [level=3] [ref=f204e391]
+                        - generic [ref=f204e392]:
+                          - generic [ref=f204e393]:
+                            - heading "Bedrooms & bathrooms" [level=6] [ref=f204e394]
+                            - list [ref=f204e395]:
+                              - listitem [ref=f204e396]:
+                                - generic [ref=f204e397]: "Bedrooms: 4"
+                              - listitem [ref=f204e1226]:
+                                - generic [ref=f204e1227]: "Bathrooms: 2.5"
+                          - generic [ref=f204e1228]:
+                            - heading "Heating" [level=6] [ref=f204e1229]
+                            - list [ref=f204e1230]:
+                              - listitem [ref=f204e1231]: Other
+                          - generic [ref=f204e1232]:
+                            - heading "Cooling" [level=6] [ref=f204e1233]
+                            - list [ref=f204e1234]:
+                              - listitem [ref=f204e1235]: Central
+                          - generic [ref=f204e1236]:
+                            - heading "Features" [level=6] [ref=f204e1237]
+                            - list [ref=f204e1238]:
+                              - listitem [ref=f204e1239]:
+                                - generic [ref=f204e1240]: "Has fireplace: Yes"
+                          - generic [ref=f204e1241]:
+                            - heading "Interior area" [level=6] [ref=f204e1242]
+                            - list [ref=f204e1243]:
+                              - listitem [ref=f204e1244]:
+                                - generic [ref=f204e1245]: "Total interior livable area: 2,561 sqft"
+                      - generic [ref=f204e398]:
+                        - heading "Property" [level=3] [ref=f204e400]
+                        - generic [ref=f204e401]:
+                          - generic [ref=f204e402]:
+                            - heading "Parking" [level=6] [ref=f204e403]
+                            - list [ref=f204e404]:
+                              - listitem [ref=f204e405]:
+                                - generic [ref=f204e406]: "Parking features: Garage - Attached"
+                          - generic [ref=f204e1246]:
+                            - heading "Features" [level=6] [ref=f204e1247]
+                            - list [ref=f204e1248]:
+                              - listitem [ref=f204e1249]:
+                                - generic [ref=f204e1250]: "Exterior features: Brick"
+                          - generic [ref=f204e407]:
+                            - heading "Lot" [level=6] [ref=f204e408]
+                            - list [ref=f204e409]:
+                              - listitem [ref=f204e410]:
+                                - generic [ref=f204e411]: "Size: 10,018 Square Feet"
+                          - generic [ref=f204e1251]:
+                            - heading "Details" [level=6] [ref=f204e1252]
+                            - list [ref=f204e1253]:
+                              - listitem [ref=f204e1254]:
+                                - generic [ref=f204e1255]: "Parcel number: 20010303120"
+                      - generic [ref=f204e412]:
+                        - heading "Construction" [level=3] [ref=f204e414]
+                        - generic [ref=f204e415]:
+                          - generic [ref=f204e416]:
+                            - heading "Type & style" [level=6] [ref=f204e417]
+                            - list [ref=f204e418]:
+                              - listitem [ref=f204e419]:
+                                - generic [ref=f204e420]: "Home type: SingleFamily"
+                          - generic [ref=f204e1256]:
+                            - heading "Materials" [level=6] [ref=f204e1257]
+                            - list [ref=f204e1258]:
+                              - listitem [ref=f204e1259]: brick
+                          - generic [ref=f204e421]:
+                            - heading "Condition" [level=6] [ref=f204e422]
+                            - list [ref=f204e423]:
+                              - listitem [ref=f204e424]:
+                                - generic [ref=f204e425]: "Year built: 2000"
+                      - generic [ref=f204e1260]:
+                        - heading "Community & HOA" [level=3] [ref=f204e1262]
+                        - generic [ref=f204e1263]:
+                          - generic [ref=f204e1264]:
+                            - heading "HOA" [level=6] [ref=f204e1265]
+                            - list [ref=f204e1266]:
+                              - listitem [ref=f204e1267]:
+                                - generic [ref=f204e1268]: "Has HOA: Yes"
+                              - listitem [ref=f204e1269]:
+                                - generic [ref=f204e1270]: "HOA fee: $43 monthly"
+                          - generic [ref=f204e1271]:
+                            - heading "Location" [level=6] [ref=f204e1272]
+                            - list [ref=f204e1273]:
+                              - listitem [ref=f204e1274]:
+                                - generic [ref=f204e1275]: "Region: Kennesaw"
+                      - generic [ref=f204e426]:
+                        - heading "Financial & listing details" [level=3] [ref=f204e428]
+                        - list [ref=f204e431]:
+                          - listitem [ref=f204e432]:
+                            - generic [ref=f204e433]: "Price per square foot: $169/sqft"
+                          - listitem [ref=f204e1276]:
+                            - generic [ref=f204e1277]: "Tax assessed value: $450,600"
+                          - listitem [ref=f204e1278]:
+                            - generic [ref=f204e1279]: "Annual tax amount: $4,618"
+                    - button "Show more" [ref=f204e1621] [cursor=pointer]
+                - generic [ref=f204e1288]:
+                  - heading "Services availability" [level=5] [ref=f204e1290]
+                  - iframe [ref=f204e1294]:
+                    - /baseURI: https://32df91210d97fe67f8649f6627760b5a.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+                    - generic [ref=f213e1]:
+                      - link "Hyper-fast internet " [ref=f213e3] [cursor=pointer]:
+                        - /url: https://adclick.g.doubleclick.net/pcs/click%253Fxai%253DAKAOjsv4E-j39gOtzQG797YyOIdcC0-JprMU5calq0cLYQuDBvMQc2SMT3bH6tZRicnrt5z9ZAJAZTGZFYuXLGPCodNAo-dku1NJmlNpsM_JVJjlVCGXHvKaarKEGE-NKOWB986PH9VyR0vbNfBJcHzO1RfvQzmK9GJcV_iwtaDIOKmhlBOkA7GtPOzrfzLCQPeuuIShEaBC3YS2X7YhSXGQDarWnEA879sGFFyNlavJObAwdtJ5LCUwtBgXLhXxe0JAxWrlBVgqxXglde5umQ7XTwPZQv4w9ux5yp9COQEJyNomT4ZEgSoire74UEzXuKnPcLhnngw_dyfiYaJlzULEnV7uveTbqmoB3Djl1Ng0tJuj4zY-DJZg-15cbFWwoqQQxMB27j37U6ebndBkCQhNS61EfbyzNizc1QR-j5KEqC1ngyxM1E5q%2526sai%253DAMfl-YThZR37VWfZFg59TzU0jXsAkH-yBAsRuL2ksia6yE9_lp_wYUw6zsclu_aW_pNRvh79qaZHxVofjkDha0xfAkS5rpSRu-isRS4wedFpaohnaEsSX_UMD5EOZ023H3cCz0OXxeAsjMeJs4jC-OkpojJwPniTOo9QrCrmvos5LcatX081RsheOq3URlHzr-jmyaW13yF_uZNWVDh9GV0ZWez62c3oQMqEDkduPqD1Votbq8fg10EySleX0esHofuimvgVb3qrAZK1h7JWTAqYcn8i2zP2Dy9y_Ip2jPBr4n-ulPOPPkAxtpEtPNgmCkxTTU4kUN4zgAeAC8JQD_3KkaCwQdJAa5jbPbZ54V4TVv6s_hln_bwjgF5LrZ2JU7diVjyiawKS4kxn7gQOrWxLwqXVnlE_FlC968ZVVRTV%2526sig%253DCg0ArKJSzIY6bfologJYEAE%2526fbs_aeid%253D%25255Bgw_fbsaeid%25255D%2526urlfix%253D1%2526adurl%253Dhttps://ad.doubleclick.net/ddm/trackclk/N424004.127722ZILLOWINC/B34834059.459136881;dc_trk_aid=653280585;dc_trk_cid=266097277;u=__AP1_np_ia_1712338803PA__;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=;gdpr_consent=;ltd=;dc_tdv=1
+                        - generic [ref=f213e5]:
+                          - generic [ref=f213e7]:
+                            - text: Hyper-fast internet
+                            - generic [ref=f213e8]: 
+                          - text: 
+                      - iframe
+                - generic [ref=f204e1296]:
+                  - separator [ref=f204e1297]
+                  - heading "Price history" [level=2] [ref=f204e1298]
+                  - table [ref=f204e1301]:
+                    - rowgroup [ref=f204e1302]:
+                      - row [ref=f204e1303]:
+                        - columnheader "Date" [ref=f204e1304]
+                        - columnheader "Event" [ref=f204e1305]
+                        - columnheader "Price" [ref=f204e1306]
+                    - rowgroup [ref=f204e1307]:
+                      - row [ref=f204e1308]:
+                        - cell "11/17/2005" [ref=f204e1309]
+                        - cell "Sold" [ref=f204e1311]
+                        - cell "$228,500 +19.7% $89/sqft" [ref=f204e1313]:
+                          - generic [ref=f204e1314]:
+                            - generic [ref=f204e1315]: $228,500
+                            - generic [ref=f204e1316]: +19.7%
+                          - generic [ref=f204e1317]: $89/sqft
+                      - row [ref=f204e1318]:
+                        - 'cell "Source: Public Record Report a problem" [ref=f204e1319]':
+                          - generic [ref=f204e1320]:
+                            - generic [ref=f204e1321]:
+                              - text: "Source:"
+                              - generic [ref=f204e1322]: Public Record
+                            - link "Report a problem" [ref=f204e1325] [cursor=pointer]:
+                              - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                              - text: Report
+                              - generic [ref=f204e1326]: a problem
+                      - row [ref=f204e1327]:
+                        - cell "12/28/2000" [ref=f204e1328]
+                        - cell "Sold" [ref=f204e1330]
+                        - cell "$190,900 $75/sqft" [ref=f204e1332]:
+                          - generic [ref=f204e1333]: $190,900
+                          - generic [ref=f204e1335]: $75/sqft
+                      - row [ref=f204e1336]:
+                        - 'cell "Source: Public Record Report a problem" [ref=f204e1337]':
+                          - generic [ref=f204e1338]:
+                            - generic [ref=f204e1339]:
+                              - text: "Source:"
+                              - generic [ref=f204e1340]: Public Record
+                            - link "Report a problem" [ref=f204e1343] [cursor=pointer]:
+                              - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                              - text: Report
+                              - generic [ref=f204e1344]: a problem
+                - generic [ref=f204e1346]:
+                  - separator [ref=f204e1347]
+                  - heading "Public tax history" [level=2] [ref=f204e1348]
+                  - generic [ref=f204e1349]:
+                    - table [ref=f204e1351]:
+                      - rowgroup [ref=f204e1352]:
+                        - row [ref=f204e1353]:
+                          - columnheader "Year" [ref=f204e1354]
+                          - columnheader "Property taxes" [ref=f204e1355]
+                          - columnheader "Tax assessment" [ref=f204e1356]
+                      - rowgroup [ref=f204e1357]:
+                        - row [ref=f204e1358]:
+                          - cell "2024" [ref=f204e1359]
+                          - cell "$4,618 +13.3%" [ref=f204e1361]
+                          - cell "$180,240" [ref=f204e1363]
+                        - row [ref=f204e1365]:
+                          - cell "2023" [ref=f204e1366]
+                          - cell "$4,075 +14.7%" [ref=f204e1368]
+                          - cell "$180,240 +38.6%" [ref=f204e1370]
+                        - row [ref=f204e1372]:
+                          - cell "2022" [ref=f204e1373]
+                          - cell "$3,553" [ref=f204e1375]
+                          - cell "$130,064" [ref=f204e1377]
+                      - rowgroup [ref=f204e1379]:
+                        - row [ref=f204e1380]:
+                          - cell [ref=f204e1381]:
+                            - button "Show more" [ref=f204e1383] [cursor=pointer]
+                    - generic [ref=f204e1388]:
+                      - text: Find assessor info on the
+                      - link "county website" [ref=f204e1389] [cursor=pointer]:
+                        - /url: /county-assessor-redirect-page?COUNTY_ID=13067&FORCE_GENERIC=false&PARCEL_NUM=20010303120
+                - generic [ref=f204e1391]:
+                  - separator [ref=f204e1392]
+                  - generic [ref=f204e1393]:
+                    - 'heading "Neighborhood: 30144" [level=2] [ref=f204e1394]'
+                    - generic [ref=f204e1395]:
+                      - button [ref=f204e1396] [cursor=pointer]
+                      - generic [ref=f204e1400]:
+                        - group "zoom buttons" [ref=f204e1402]:
+                          - button "zoom in" [ref=f204e1403] [cursor=pointer]
+                          - button "zoom out" [ref=f204e1406] [cursor=pointer]
+                        - group "Map view toggle buttons" [ref=f204e1410]:
+                          - button "Lot lines" [pressed] [ref=f204e1411] [cursor=pointer]
+                          - button "Road" [ref=f204e1415] [cursor=pointer]
+                          - button "Satellite" [ref=f204e1420] [cursor=pointer]
+                        - button "neighborhood-street-view-tile" [ref=f204e1424]:
+                          - button "Open street view dialog" [ref=f204e1425] [cursor=pointer]:
+                            - generic [ref=f204e1427]: Street view
+                - generic [ref=f204e1434]:
+                  - separator [ref=f204e1435]
+                  - heading "Getting around" [level=2] [ref=f204e1436]
+                  - generic [ref=f204e1437]:
+                    - generic [ref=f204e1443]:
+                      - button [ref=f204e1444] [cursor=pointer]:
+                        - generic [ref=f204e1445]:
+                          - text: Walk Score
+                          - superscript [ref=f204e1446]: ®
+                      - generic [ref=f204e1447]:
+                        - link "2" [ref=f204e1448] [cursor=pointer]:
+                          - /url: https://www.walkscore.com/score/loc/lat=34.04036/lng=-84.63543/?utm_source=zillow2.com&utm_medium=ws_api&utm_campaign=ws_api
+                        - text: / 100
+                      - generic [ref=f204e1450]: Car-Dependent
+                    - generic [ref=f204e1456]:
+                      - button [ref=f204e1457] [cursor=pointer]:
+                        - generic [ref=f204e1458]:
+                          - text: Bike Score
+                          - superscript [ref=f204e1459]: ®
+                      - generic [ref=f204e1460]:
+                        - link "11" [ref=f204e1461] [cursor=pointer]:
+                          - /url: https://www.walkscore.com/score/loc/lat=34.04036/lng=-84.63543/?utm_source=zillow2.com&utm_medium=ws_api&utm_campaign=ws_api
+                        - text: / 100
+                      - generic [ref=f204e1463]: Somewhat Bikeable
+                - generic [ref=f204e1467]:
+                  - separator [ref=f204e1468]
+                  - heading "Nearby schools" [level=2] [ref=f204e1469]
+                  - generic [ref=f204e1471]:
+                    - button [ref=f204e1476] [cursor=pointer]:
+                      - generic [ref=f204e1477]:
+                        - text: "Source: GreatSchools"
+                        - superscript [ref=f204e1478]: ®
+                    - generic [ref=f204e1479]:
+                      - generic [ref=f204e1481] [cursor=pointer]:
+                        - generic [ref=f204e1483]:
+                          - generic [ref=f204e1484]: Kennesaw Elementary School
+                          - generic [ref=f204e1485]: Grades PK-2 • 0.7 miles
+                        - generic [ref=f204e1486]:
+                          - generic [ref=f204e1487]: N/A
+                          - generic [ref=f204e1490]:
+                            - text: GreatSchools
+                            - superscript [ref=f204e1491]: ®
+                            - text: Rating
+                      - generic [ref=f204e1492] [cursor=pointer]:
+                        - generic [ref=f204e1493]:
+                          - generic [ref=f204e1495]:
+                            - generic [ref=f204e1496]: Awtrey Middle School
+                            - generic [ref=f204e1497]: Grades 6-8 • 0.7 miles
+                          - generic [ref=f204e1498]:
+                            - generic [ref=f204e1499]:
+                              - generic [ref=f204e1500]: "5"
+                              - generic [ref=f204e1501]: /10
+                            - generic [ref=f204e1503]:
+                              - text: GreatSchools
+                              - superscript [ref=f204e1504]: ®
+                              - text: Rating
+                        - generic [ref=f204e1505]:
+                          - generic [ref=f204e1506]:
+                            - generic [ref=f204e1507]: Test score
+                            - generic [ref=f204e1508]: 7/10
+                          - generic [ref=f204e1509]:
+                            - generic [ref=f204e1510]: Student progress
+                            - generic [ref=f204e1511]: 3/10
+                      - generic [ref=f204e1512] [cursor=pointer]:
+                        - generic [ref=f204e1513]:
+                          - generic [ref=f204e1515]:
+                            - generic [ref=f204e1516]: North Cobb High School
+                            - generic [ref=f204e1517]: Grades 9-12 • 0.8 miles
+                          - generic [ref=f204e1518]:
+                            - generic [ref=f204e1519]:
+                              - generic [ref=f204e1520]: "6"
+                              - generic [ref=f204e1521]: /10
+                            - generic [ref=f204e1523]:
+                              - text: GreatSchools
+                              - superscript [ref=f204e1524]: ®
+                              - text: Rating
+                        - generic [ref=f204e1525]:
+                          - generic [ref=f204e1526]:
+                            - generic [ref=f204e1527]: Test score
+                            - generic [ref=f204e1528]: 7/10
+                          - generic [ref=f204e1529]:
+                            - generic [ref=f204e1530]: College readiness
+                            - generic [ref=f204e1531]: 6/10
+                    - button "More school details" [ref=f204e1534] [cursor=pointer]
+                - generic [ref=f204e1539]:
+                  - separator [ref=f204e1540]
+                  - generic [ref=f204e1544]:
+                    - heading "Local legal protections" [level=4] [ref=f204e1546]
+                    - generic [ref=f204e1547]:
+                      - generic [ref=f204e1551]:
+                        - text: Current
+                        - button "legal protections" [ref=f204e1552] [cursor=pointer]
+                        - text: at the county level in Cobb County
+                      - button "See more" [ref=f204e1554] [cursor=pointer]
+                - group [ref=f204e1563]:
+                  - generic [ref=f204e1564]:
+                    - heading "Get a cash offer in 3 minutes" [level=5] [ref=f204e1565]
+                    - generic [ref=f204e1566]:
+                      - generic [ref=f204e1567]: Find out how much your home could sell for in as little as 3 minutes with a no-obligation cash offer.
+                      - generic [ref=f204e1568]:
+                        - generic [ref=f204e1569]:
+                          - generic [ref=f204e1570]: Estimated market value
+                          - heading "$433,900" [level=4] [ref=f204e1572]
+                        - button "What is this number?" [ref=f204e1575] [cursor=pointer]
+                    - button "Unlock your offer" [ref=f204e1577] [cursor=pointer]
+              - generic [ref=f204e450]:
+                - group [ref=f204e453]:
+                  - generic [ref=f204e454]:
+                    - heading "Get a cash offer in 3 minutes" [level=5] [ref=f204e455]
+                    - generic [ref=f204e456]:
+                      - generic [ref=f204e457]: Find out how much your home could sell for in as little as 3 minutes with a no-obligation cash offer.
+                      - generic [ref=f204e458]:
+                        - generic [ref=f204e459]: Estimated market value
+                        - heading "$433,900" [level=4] [ref=f204e463]
+                        - button "What is this number?" [ref=f204e466] [cursor=pointer]
+                    - button "Start now" [ref=f204e468] [cursor=pointer]
+                - button "Claim home" [ref=f204e471] [cursor=pointer]
+            - generic [ref=f204e475]:
+              - list [ref=f204e477]:
+                - listitem [ref=f204e478]:
+                  - link "Georgia" [ref=f204e479] [cursor=pointer]:
+                    - /url: "/ga/"
+                - listitem [ref=f204e1581]:
+                  - generic [aria-hidden] [ref=f204e1582]: •
+                  - link "Cobb County" [ref=f204e1583] [cursor=pointer]:
+                    - /url: "/cobb-county-ga/"
+                - listitem [ref=f204e480]:
+                  - generic [aria-hidden] [ref=f204e481]: •
+                  - link "Kennesaw" [ref=f204e482] [cursor=pointer]:
+                    - /url: "/kennesaw-ga/"
+                - listitem [ref=f204e483]:
+                  - generic [aria-hidden] [ref=f204e484]: •
+                  - link "30144" [ref=f204e485] [cursor=pointer]:
+                    - /url: "/kennesaw-ga-30144/"
+                - listitem [ref=f204e486]:
+                  - generic [aria-hidden] [ref=f204e487]: •
+                  - strong [ref=f204e488]: 3073 Elmendorf Ln NW
+              - generic [ref=f204e489]:
+                - generic [ref=f204e490]:
+                  - heading "Nearby cities" [level=2] [ref=f204e1584]
+                  - list [ref=f204e1586]:
+                    - listitem [ref=f204e1587]:
+                      - link "Acworth Real estate" [ref=f204e1588] [cursor=pointer]:
+                        - /url: "/acworth-ga/"
+                    - listitem [ref=f204e1590]:
+                      - link "Austell Real estate" [ref=f204e1591] [cursor=pointer]:
+                        - /url: "/austell-ga/"
+                    - listitem [ref=f204e1593]:
+                      - link "Kennesaw Real estate" [ref=f204e1594] [cursor=pointer]:
+                        - /url: "/kennesaw-ga/"
+                    - listitem [ref=f204e1596]:
+                      - link "Mableton Real estate" [ref=f204e1597] [cursor=pointer]:
+                        - /url: "/mableton-ga/"
+                    - listitem [ref=f204e1599]:
+                      - link "Marietta Real estate" [ref=f204e1600] [cursor=pointer]:
+                        - /url: "/marietta-ga/"
+                    - listitem [ref=f204e1602]:
+                      - link "Powder Springs Real estate" [ref=f204e1603] [cursor=pointer]:
+                        - /url: "/powder-springs-ga/"
+                    - listitem [ref=f204e1605]:
+                      - link "Smyrna Real estate" [ref=f204e1606] [cursor=pointer]:
+                        - /url: "/smyrna-ga/"
+                    - listitem [ref=f204e1608]:
+                      - link "Vinings Real estate" [ref=f204e1609] [cursor=pointer]:
+                        - /url: "/vinings-ga/"
+                  - button "Show more" [ref=f204e528] [cursor=pointer]
+                - contentinfo [ref=f204e534]:
+                  - navigation [ref=f204e536]:
+                    - list [ref=f204e537]:
+                      - listitem [ref=f204e538]:
+                        - link "About" [ref=f204e539] [cursor=pointer]:
+                          - /url: "/z/corp/about/"
+                      - listitem [ref=f204e540]:
+                        - link "Zestimates" [ref=f204e541] [cursor=pointer]:
+                          - /url: "/zestimate/"
+                      - listitem [ref=f204e542]:
+                        - link "News" [ref=f204e543] [cursor=pointer]:
+                          - /url: "/news/"
+                      - listitem [ref=f204e544]:
+                        - link "Research" [ref=f204e545] [cursor=pointer]:
+                          - /url: "/research/"
+                      - listitem [ref=f204e546]:
+                        - link "Careers" [ref=f204e547] [cursor=pointer]:
+                          - /url: "/careers/"
+                      - listitem [ref=f204e548]:
+                        - link "Applicant Privacy Notice" [ref=f204e549] [cursor=pointer]:
+                          - /url: "/careers/global-applicant-privacy-notice/"
+                      - listitem [ref=f204e550]:
+                        - link "Help" [ref=f204e551] [cursor=pointer]:
+                          - /url: https://www.zillow.help/
+                      - listitem [ref=f204e552]:
+                        - link "Advertise" [ref=f204e553] [cursor=pointer]:
+                          - /url: "/partners/advertise/"
+                      - listitem [ref=f204e554]:
+                        - link "Fair Housing Guide" [ref=f204e555] [cursor=pointer]:
+                          - /url: "/rental-manager/resources/fair-housing-guide/"
+                      - listitem [ref=f204e556]:
+                        - link "Advocacy" [ref=f204e557] [cursor=pointer]:
+                          - /url: https://advocacy.zillowgroup.com/
+                      - listitem [ref=f204e558]:
+                        - link "Terms of use" [ref=f204e559] [cursor=pointer]:
+                          - /url: "/z/corp/terms/"
+                      - listitem [ref=f204e560]:
+                        - link "Privacy Notice" [ref=f204e561] [cursor=pointer]:
+                          - /url: https://www.zillowgroup.com/zg-privacy-policy/
+                      - listitem [ref=f204e562]:
+                        - link "Ad Choices" [ref=f204e563] [cursor=pointer]:
+                          - /url: https://www.zillowgroup.com/zg-privacy-policy/#third-party
+                      - listitem [ref=f204e564]:
+                        - link "Cookie Preference" [ref=f204e565] [cursor=pointer]:
+                          - /url: javascript:;
+                      - listitem [ref=f204e566]:
+                        - link "Learn" [ref=f204e567] [cursor=pointer]:
+                          - /url: "/learn/"
+                      - listitem [ref=f204e568]:
+                        - link "AI" [ref=f204e569] [cursor=pointer]:
+                          - /url: "/tech/"
+                      - listitem [ref=f204e570]:
+                        - link "Mobile Apps" [ref=f204e571] [cursor=pointer]:
+                          - /url: "/buy/app-download/"
+                    - list [ref=f204e572]:
+                      - listitem [ref=f204e573]:
+                        - link "Trulia" [ref=f204e574] [cursor=pointer]:
+                          - /url: https://www.trulia.com/
+                      - listitem [ref=f204e575]:
+                        - link "StreetEasy" [ref=f204e576] [cursor=pointer]:
+                          - /url: https://streeteasy.com/
+                      - listitem [ref=f204e577]:
+                        - link "HotPads" [ref=f204e578] [cursor=pointer]:
+                          - /url: https://hotpads.com/
+                      - listitem [ref=f204e579]:
+                        - link "Out East" [ref=f204e580] [cursor=pointer]:
+                          - /url: https://outeast.com/
+                    - link "Do not sell or share my personal information" [ref=f204e582] [cursor=pointer]:
+                      - /url: https://privacy.zillowgroup.com/cookie
+                      - text: Do Not Sell or Share My Personal Information
+                      - generic [aria-hidden] [ref=f204e583]: →
+                  - generic [ref=f204e584]:
+                    - paragraph [ref=f204e586]:
+                      - text: Zillow Group is committed to ensuring digital accessibility for individuals with disabilities. We are continuously working to improve the accessibility of our web experience for everyone, and we welcome feedback and accommodation requests. If you wish to report an issue or seek an accommodation, please
+                      - link "let us know" [ref=f204e587] [cursor=pointer]:
+                        - /url: https://www.zillow.help/contact-us
+                      - text: .
+                    - paragraph [ref=f204e589]:
+                      - link "Affiliated Business Arrangement Disclosure" [ref=f204e590] [cursor=pointer]:
+                        - /url: "/affiliated-business-arrangement-disclosure/"
+                      - text: Zillow, Inc. holds real estate brokerage
+                      - link "licenses" [ref=f204e591] [cursor=pointer]:
+                        - /url: "/c/info/real-estate-licenses/"
+                      - text: in multiple states. Zillow (Canada), Inc. holds real estate brokerage
+                      - link "licenses" [ref=f204e592] [cursor=pointer]:
+                        - /url: "/c/info/real-estate-licenses/"
+                      - text: "in multiple provinces.All mortgage lending products and information provided by Zillow Home Loans, LLC, NMLS #10287."
+                      - link "NMLS Consumer Access" [ref=f204e593] [cursor=pointer]:
+                        - /url: https://www.nmlsconsumeraccess.org/
+                      - text: Licensed Mortgage Banker, N.Y.S. Department of Financial Services2600 Michelson Drive, Suite 1201, Irvine, CA 92612 | Equal Housing Lender |
+                      - link "Licensing Information" [ref=f204e594] [cursor=pointer]:
+                        - /url: "/homeloans/licensing/"
+                      - link "§ 442-H New York Standard Operating Procedures" [ref=f204e595] [cursor=pointer]:
+                        - /url: https://www.zillowstatic.com/s3/pfs/static/SOP_NYS_10-4-23.pdf
+                      - link "§ New York Fair Housing Notice" [ref=f204e596] [cursor=pointer]:
+                        - /url: https://www.zillowstatic.com/s3/pfs/static/fairhousingnotice_10-4-23.pdf
+                      - text: "TREC:"
+                      - link "Information about brokerage services" [ref=f204e597] [cursor=pointer]:
+                        - /url: https://delivery.digitallibrary.zillowgroup.com/public/TRECNO.IABS1-1INFORMATIONABOUTBROKERAGESERVICES_pdf_Original.pdf
+                      - text: ","
+                      - link "Consumer protection notice" [ref=f204e598] [cursor=pointer]:
+                        - /url: https://www.trec.texas.gov/forms/consumer-protection-notice
+                      - text: "California DRE #1522444"
+                      - link "Contact Zillow, Inc. Brokerage" [ref=f204e599] [cursor=pointer]:
+                        - /url: "/c/info/contact-us/"
+                    - paragraph [ref=f204e601]: For listings in Canada, the trademarks REALTOR®, REALTORS®, and the REALTOR® logo are controlled by The Canadian Real Estate Association (CREA) and identify real estate professionals who are members of CREA. The trademarks MLS®, Multiple Listing Service® and the associated logos are owned by CREA and identify the quality of services provided by real estate professionals who are members of CREA. Used under license.
+                    - list [ref=f204e602]:
+                      - listitem [ref=f204e603]:
+                        - link "Download on the App Store" [ref=f204e604] [cursor=pointer]:
+                          - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_ios-download
+                          - img "App store logo" [ref=f204e605]
+                      - listitem [ref=f204e606]:
+                        - link "Get it on Google play" [ref=f204e607] [cursor=pointer]:
+                          - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_android-download
+                          - img "Google play logo" [ref=f204e608]
+                    - list [ref=f204e609]:
+                      - listitem [ref=f204e610]:
+                        - link "Zillow.com homepage" [ref=f204e611] [cursor=pointer]:
+                          - /url: /
+                          - img "Zillow logo" [ref=f204e612]
+                      - listitem [ref=f204e613]:
+                        - generic [ref=f204e614]:
+                          - text: "Follow us:"
+                          - link "Visit us on Facebook" [ref=f204e615] [cursor=pointer]:
+                            - /url: http://www.facebook.com/Zillow
+                            - generic [ref=f204e619]: Visit us on facebook
+                          - link "Visit us on Instagram" [ref=f204e620] [cursor=pointer]:
+                            - /url: https://www.instagram.com/zillow
+                            - generic [ref=f204e627]: Visit us on instagram
+                          - link "Visit us on TikTok" [ref=f204e628] [cursor=pointer]:
+                            - /url: https://www.tiktok.com/@zillow
+                            - generic [ref=f204e632]: Visit us on tiktok
+                      - listitem [ref=f204e633]:
+                        - generic [ref=f204e634]: © 2006 to 2026 Zillow
+                        - generic [aria-hidden] [ref=f204e635]: © 2006-2026 Zillow
+                        - link "Equal Housing Opportunity" [ref=f204e637] [cursor=pointer]:
+                          - /url: https://www.hud.gov/program_offices/fair_housing_equal_opp
+                  - img "Footer art" [ref=f204e645]
+        - generic [ref=f204e1626]:
+          - region "filters" [ref=f204e1627]:
+            - generic [ref=f204e1629]:
+              - button "For sale" [pressed] [ref=f204e1631] [cursor=pointer]
+              - button "Price" [ref=f204e1637] [cursor=pointer]
+              - button "Beds & baths" [ref=f204e1642] [cursor=pointer]
+              - button "Property type" [ref=f204e1648] [cursor=pointer]
+              - button "Filters" [ref=f204e1654] [cursor=pointer]
+            - button "Save search" [ref=f204e1663] [cursor=pointer]
+          - region "map" [ref=f204e1666]
+    - generic [ref=f204e651]:
+      - link "Search" [ref=f204e652] [cursor=pointer]:
+        - /url: /homes
+      - link "Updates" [ref=f204e659] [cursor=pointer]:
+        - /url: "/login/updates/"
+      - link "Favorites" [ref=f204e666] [cursor=pointer]:
+        - /url: "/login/favorites/"
+      - link "Plan" [ref=f204e673] [cursor=pointer]:
+        - /url: /plan
+      - link "Inbox" [ref=f204e680] [cursor=pointer]:
+        - /url: "/login/inbox/"
+  - generic:
+    - list
+  - alert [ref=f204e687]
+  - generic:
+    - list
+  - generic:
+    - list

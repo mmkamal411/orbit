@@ -1,0 +1,6 @@
+- tablist [ref=f469e128]:
+  - tab "Buy" [ref=f469e129] [cursor=pointer]
+  - tab "Mortgage" [ref=f469e131] [cursor=pointer]
+  - tab "Sell" [ref=f469e133] [cursor=pointer]
+  - tab "Rent" [ref=f469e135] [cursor=pointer]
+  - tab "My Home Value" [ref=f469e137] [cursor=pointer]

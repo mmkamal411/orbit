@@ -1,0 +1,1871 @@
+- generic [ref=f37e1]:
+  - generic:
+    - generic:
+      - list
+  - generic [ref=f37e5]:
+    - generic [ref=f37e6]:
+      - generic [ref=f37e9]:
+        - link "Skip main navigation" [ref=f37e10] [cursor=pointer]:
+          - /url: "#skip-topnav-target"
+        - banner [ref=f37e12]:
+          - navigation "main" [ref=f37e13]:
+            - link "Zillow Real Estate" [ref=f37e15] [cursor=pointer]:
+              - /url: /
+              - img "Zillow logo" [ref=f37e16]
+            - generic [ref=f37e17]:
+              - list [ref=f37e18]:
+                - listitem [ref=f37e19]:
+                  - link "Buy" [ref=f37e20] [cursor=pointer]:
+                    - /url: "/homes/for_sale/"
+                - listitem [ref=f37e22]:
+                  - link "Rent" [ref=f37e23] [cursor=pointer]:
+                    - /url: "/homes/for_rent/"
+                - listitem [ref=f37e25]:
+                  - link "Sell" [ref=f37e26] [cursor=pointer]:
+                    - /url: "/sell/"
+                - listitem [ref=f37e28]:
+                  - link "Get a mortgage" [ref=f37e29] [cursor=pointer]:
+                    - /url: "/homeloans/"
+                - listitem [ref=f37e31]:
+                  - link "Find an agent" [ref=f37e32] [cursor=pointer]:
+                    - /url: "/professionals/real-estate-agent-reviews/"
+              - list [ref=f37e34]:
+                - listitem [ref=f37e35]:
+                  - link "Manage rentals" [ref=f37e36] [cursor=pointer]:
+                    - /url: /rental-manager/?source=topnav&itc=postbutton_sitenav
+                - listitem [ref=f37e38]:
+                  - link "Advertise" [ref=f37e39] [cursor=pointer]:
+                    - /url: "/partners/advertise/"
+              - list [ref=f37e41]:
+                - listitem [ref=f37e42]:
+                  - link "Get help" [ref=f37e43] [cursor=pointer]:
+                    - /url: https://www.zillow.help/
+              - list [ref=f37e45]:
+                - listitem [ref=f37e46]:
+                  - link [ref=f37e47] [cursor=pointer]:
+                    - /url: /auth/user/login?login_mode=redirect&entry_point=topnav
+                    - button "Sign in" [ref=f37e48]
+      - generic [ref=f37e49]:
+        - region "200 Cliff Overlook, Sandy Springs, GA 30350" [ref=f37e55]:
+          - button "close" [ref=f37e56] [cursor=pointer]
+          - generic [active] [ref=f37e59]:
+            - generic [ref=f37e61]:
+              - navigation [ref=f37e62]:
+                - link "Back to search" [ref=f37e65] [cursor=pointer]:
+                  - /url: "/sandy-springs-ga/"
+                - img "Zillow logo" [ref=f37e69]
+                - generic [ref=f37e83]:
+                  - button [ref=f37e84]:
+                    - button "Save" [ref=f37e85] [cursor=pointer]
+                  - button "Share" [ref=f37e90] [cursor=pointer]
+                  - button "More" [ref=f37e96] [cursor=pointer]
+              - tablist "skip link list" [ref=f37e102]:
+                - tab "Home value" [selected] [ref=f37e103] [cursor=pointer]
+                - tab "Cost calculator" [ref=f37e105] [cursor=pointer]
+                - tab "Home details" [ref=f37e107] [cursor=pointer]
+                - tab "Neighborhood" [ref=f37e109] [cursor=pointer]
+            - generic [ref=f37e115]:
+              - generic [ref=f37e116]: Off market
+              - list "media gallery tiles" [ref=f37e122]:
+                - listitem [ref=f37e123] [cursor=pointer]:
+                  - button "view larger view of the 1 photo of this home" [ref=f37e125]:
+                    - img "1st image of 200 Cliff Overlook" [ref=f37e128]
+            - generic [ref=f37e130]:
+              - generic [ref=f37e133]:
+                - generic [ref=f37e138]:
+                  - generic [ref=f37e141] [cursor=pointer]:
+                    - img "Zillow Home logo" [ref=f37e142]
+                    - strong [ref=f37e148]:
+                      - text: Zestimate
+                      - superscript [ref=f37e149]: ®
+                  - generic [ref=f37e150]:
+                    - generic [ref=f37e151]:
+                      - generic [ref=f37e152]: $1,947,500
+                      - heading "200 Cliff Overlook, Sandy Springs, GA 30350" [level=1] [ref=f37e157]
+                    - list "Bed bath sqft facts" [ref=f37e159]:
+                      - listitem [ref=f37e160]:
+                        - generic [ref=f37e161]:
+                          - generic [ref=f37e162]: "5"
+                          - generic [ref=f37e163]: beds
+                      - listitem [ref=f37e164]:
+                        - button "9 baths" [ref=f37e165] [cursor=pointer]:
+                          - generic [ref=f37e166]:
+                            - generic [ref=f37e167]: "9"
+                            - generic [ref=f37e168]: baths
+                      - listitem [ref=f37e169]:
+                        - generic [ref=f37e170]:
+                          - generic [ref=f37e171]: 9,862
+                          - generic [ref=f37e172]: sqft
+                - generic [ref=f37e177]:
+                  - generic [ref=f37e178]:
+                    - generic [ref=f37e179]: "Est. refi payment:"
+                    - text: $12,650/mo
+                  - link "Refinance your loan" [ref=f37e181] [cursor=pointer]:
+                    - /url: /mortgages/#/landing&loanType=refinance&zipCode=30350&propertyValue=1947500&propertyType=SingleFamilyHome&source=Z_NotForSaleHDP_Main&hdpSource=NFS_HDP
+                - list "At a glance facts" [ref=f37e188]:
+                  - listitem [ref=f37e189]:
+                    - generic [ref=f37e192]: SingleFamily
+                  - listitem [ref=f37e193]:
+                    - generic [ref=f37e196]: Built in 1985
+                  - listitem [ref=f37e197]:
+                    - generic [ref=f37e200]: 1.48 Acres Lot
+                  - listitem [ref=f37e201]:
+                    - generic [ref=f37e206]:
+                      - text: $1,947,500 Zestimate
+                      - superscript [ref=f37e207]: ®
+                  - listitem [ref=f37e208]:
+                    - generic [ref=f37e212]: $197/sqft
+                  - listitem [ref=f37e213]:
+                    - generic [ref=f37e218]:
+                      - text: $6,918 Rent Zestimate
+                      - superscript [ref=f37e219]: ®
+                - generic [ref=f37e222]:
+                  - separator [ref=f37e223]
+                  - heading "Home value" [level=2] [ref=f37e224]
+                  - generic [ref=f37e225]:
+                    - generic [ref=f37e226]:
+                      - generic [ref=f37e230]:
+                        - button [ref=f37e231] [cursor=pointer]:
+                          - paragraph [ref=f37e232]:
+                            - text: Zestimate
+                            - superscript [ref=f37e233]: ®
+                        - paragraph [ref=f37e234]: $1,947,500
+                      - generic [ref=f37e238]:
+                        - button [ref=f37e239] [cursor=pointer]:
+                          - paragraph [ref=f37e240]: Estimated sales range
+                        - paragraph [ref=f37e241]: $1.64M - $2.32M
+                      - generic [ref=f37e245]:
+                        - button [ref=f37e246] [cursor=pointer]:
+                          - paragraph [ref=f37e247]:
+                            - text: Rent Zestimate
+                            - superscript [ref=f37e248]: ®
+                        - paragraph [ref=f37e249]: $6,918/mo
+                    - generic [ref=f37e251]:
+                      - generic [ref=f37e252]:
+                        - text: Help make your
+                        - generic [ref=f37e253]:
+                          - text: Zestimate
+                          - superscript [ref=f37e254]: ®
+                        - text: more accurate
+                      - link "Edit home facts" [ref=f37e255] [cursor=pointer]:
+                        - /url: /claiming/ClaimProperty.htm?cid=1797711609048&zpid=35938135&entry=CorrectFacts&section=HomeFacts&action=EditHomeFacts
+                    - generic [ref=f37e257]:
+                      - generic [ref=f37e258]:
+                        - generic [ref=f37e260]:
+                          - generic [ref=f37e261]:
+                            - text: Zestimate
+                            - superscript [ref=f37e262]: ®
+                            - text: history
+                          - button "Table view" [ref=f37e264] [cursor=pointer]
+                        - strong [ref=f37e267]: +22% in last 10 years
+                      - tablist "Metrics tabs" [ref=f37e270]:
+                        - tab "Home values" [selected] [ref=f37e271] [cursor=pointer]
+                        - tab "Rent Zestimate" [ref=f37e276] [cursor=pointer]
+                        - tab "Tax paid" [ref=f37e281] [cursor=pointer]
+                      - generic [ref=f37e287]:
+                        - paragraph [ref=f37e290]: $1.9M
+                        - img [ref=f37e291]:
+                          - generic [ref=f37e293]:
+                            - generic [ref=f37e294]: "2018"
+                            - generic [ref=f37e296]: "2020"
+                            - generic [ref=f37e298]: "2022"
+                            - generic [ref=f37e300]: "2024"
+                            - generic [ref=f37e302]: "2026"
+                          - generic [ref=f37e304]:
+                            - generic [ref=f37e305]: $1.2M
+                            - generic [ref=f37e307]: $1.4M
+                            - generic [ref=f37e309]: $1.6M
+                            - generic [ref=f37e311]: $1.8M
+                            - generic [ref=f37e313]: $2M
+                            - generic [ref=f37e315]: $2.2M
+                          - img "Sale" [ref=f37e320]
+                    - button "Table view" [ref=f37e329] [cursor=pointer]
+                - generic [ref=f37e337]:
+                  - heading "Market insights for 30350" [level=3] [ref=f37e338]
+                  - generic [ref=f37e339]:
+                    - generic [ref=f37e341]:
+                      - generic [ref=f37e342]:
+                        - generic [ref=f37e343]: Strong buyer market
+                        - img [aria-hidden] [ref=f37e344] [cursor=pointer]
+                      - generic [ref=f37e347]:
+                        - generic [ref=f37e348]: "29"
+                        - generic [ref=f37e349]: /100
+                      - text: Market index
+                      - meter "Market index 29 out of 100" [ref=f37e350]
+                      - generic [ref=f37e357]:
+                        - generic [ref=f37e358]: Buyers market
+                        - generic [ref=f37e359]: Sellers market
+                    - generic [ref=f37e361]:
+                      - generic [ref=f37e362]:
+                        - generic [ref=f37e363]: "-1.3%"
+                        - generic [ref=f37e364]: 1-year price forecast
+                      - generic [ref=f37e365]:
+                        - generic [ref=f37e366]: N/A
+                        - generic [ref=f37e367]: Median days to pending
+                      - generic [ref=f37e368]:
+                        - generic [ref=f37e369]: "33"
+                        - generic [ref=f37e370]: New listings in the last 30 days
+                      - generic [ref=f37e371]:
+                        - generic [ref=f37e372]: "136"
+                        - generic [ref=f37e373]: Active listings for sale
+                  - button "Explore selling options" [ref=f37e376] [cursor=pointer]
+                - generic [ref=f37e386]:
+                  - generic [ref=f37e387]:
+                    - generic [ref=f37e388]: Listing agent matches for 30350
+                    - generic [ref=f37e390]:
+                      - button "Previous" [disabled] [ref=f37e391]:
+                        - generic [ref=f37e392]: Previous items
+                      - button "Next" [ref=f37e395] [cursor=pointer]:
+                        - generic [ref=f37e396]: Next items
+                  - generic [ref=f37e403]:
+                    - text: These agent
+                    - button "matches" [ref=f37e404] [cursor=pointer]
+                    - text: are featured based on their recent sales in this area.
+                  - list [ref=f37e405]:
+                    - listitem [ref=f37e406]:
+                      - button "John Woodtke profile photo John Woodtke 5.0 (303) Atlanta Communities 36 recent sales 22 sales near you" [ref=f37e407] [cursor=pointer]:
+                        - generic [ref=f37e408]:
+                          - img "John Woodtke profile photo" [ref=f37e411]
+                          - generic [ref=f37e412]:
+                            - generic [ref=f37e413]:
+                              - generic [ref=f37e414]: John Woodtke
+                              - generic [ref=f37e416]:
+                                - generic [ref=f37e417]: "5.0"
+                                - generic [ref=f37e420]: (303)
+                            - generic [ref=f37e421]: Atlanta Communities
+                            - generic [ref=f37e422]:
+                              - generic [ref=f37e423]: "36"
+                              - generic [ref=f37e424]: recent sales
+                            - generic [ref=f37e425]:
+                              - generic [ref=f37e426]: "22"
+                              - generic [ref=f37e427]: sales near you
+                    - listitem [ref=f37e428]:
+                      - button "Unlock Realty profile photo Unlock Realty 4.9 (393) Unlock Realty 304 recent sales 19 sales near you" [ref=f37e429] [cursor=pointer]:
+                        - generic [ref=f37e430]:
+                          - img "Unlock Realty profile photo" [ref=f37e433]
+                          - generic [ref=f37e434]:
+                            - generic [ref=f37e435]:
+                              - generic [ref=f37e436]: Unlock Realty
+                              - generic [ref=f37e438]:
+                                - generic [ref=f37e439]: "4.9"
+                                - generic [ref=f37e442]: (393)
+                            - generic [ref=f37e443]: Unlock Realty
+                            - generic [ref=f37e444]:
+                              - generic [ref=f37e445]: "304"
+                              - generic [ref=f37e446]: recent sales
+                            - generic [ref=f37e447]:
+                              - generic [ref=f37e448]: "19"
+                              - generic [ref=f37e449]: sales near you
+                    - listitem [ref=f37e450]:
+                      - button "Thomas Cooke profile photo Thomas Cooke 5.0 (16) Century 21 Results 14 recent sales 10 sales near you" [ref=f37e451] [cursor=pointer]:
+                        - generic [ref=f37e452]:
+                          - img "Thomas Cooke profile photo" [ref=f37e455]
+                          - generic [ref=f37e456]:
+                            - generic [ref=f37e457]:
+                              - generic [ref=f37e458]: Thomas Cooke
+                              - generic [ref=f37e460]:
+                                - generic [ref=f37e461]: "5.0"
+                                - generic [ref=f37e464]: (16)
+                            - generic [ref=f37e465]: Century 21 Results
+                            - generic [ref=f37e466]:
+                              - generic [ref=f37e467]: "14"
+                              - generic [ref=f37e468]: recent sales
+                            - generic [ref=f37e469]:
+                              - generic [ref=f37e470]: "10"
+                              - generic [ref=f37e471]: sales near you
+                - group [ref=f37e476]:
+                  - generic [ref=f37e477]:
+                    - generic [ref=f37e478]:
+                      - generic [ref=f37e479]: Estimated net proceeds
+                      - generic [ref=f37e480]: $959,470
+                    - generic [ref=f37e481]:
+                      - generic [ref=f37e482]:
+                        - generic [ref=f37e483]: Est. selling price of your home
+                        - textbox [ref=f37e485]: $1,947,500
+                      - slider [ref=f37e488]
+                    - generic [ref=f37e489]:
+                      - generic [ref=f37e490]:
+                        - generic [ref=f37e492]:
+                          - generic [ref=f37e493]: Est. remaining mortgage
+                          - button [aria-hidden] [ref=f37e494] [cursor=pointer]
+                        - textbox [ref=f37e498]: $832,796
+                      - slider [ref=f37e501]
+                    - separator [ref=f37e502]
+                    - generic [ref=f37e504] [cursor=pointer]:
+                      - generic [ref=f37e505]:
+                        - generic [ref=f37e506]: Est. prep & repair costs
+                        - button [aria-hidden] [ref=f37e507]
+                      - generic [ref=f37e510]: $6,000
+                    - separator [ref=f37e515]
+                    - generic [ref=f37e517] [cursor=pointer]:
+                      - generic [ref=f37e518]:
+                        - generic [ref=f37e519]: Est. closing costs
+                        - button [aria-hidden] [ref=f37e520]
+                      - generic [ref=f37e523]: $149,234
+                    - separator [ref=f37e528]
+                    - generic [ref=f37e529]:
+                      - generic [ref=f37e530]: Est. total selling costs (8%)
+                      - generic [ref=f37e531]: $155,234
+                  - generic [ref=f37e532]: All calculations are estimates and provided for informational purposes only. Actual amounts may vary.
+                - generic [ref=f37e535]:
+                  - generic [ref=f37e538]:
+                    - button "Skip carousel"
+                    - generic [ref=f37e540]:
+                      - generic [ref=f37e541]:
+                        - generic [ref=f37e542]:
+                          - heading "Comparable homes" [level=2] [ref=f37e543]
+                          - paragraph [ref=f37e544]: These are recently sold homes with similar features to this home, such as bedrooms, bathrooms, location, and square footage.
+                        - generic [ref=f37e545]:
+                          - button "Previous" [disabled] [ref=f37e546]:
+                            - generic [ref=f37e547]: Previous items
+                          - button "Next" [disabled] [ref=f37e550]:
+                            - generic [ref=f37e551]: Next items
+                      - list [ref=f37e554]:
+                        - listitem [ref=f37e555]:
+                          - link [ref=f37e556] [cursor=pointer]:
+                            - /url: "/homedetails/105-Wilderbluff-Ct-Sandy-Springs-GA-30328/35939025_zpid/"
+                            - group "105 Wilderbluff Ct, Sandy Springs, GA 30328" [ref=f37e559]:
+                              - generic [ref=f37e560]:
+                                - generic [ref=f37e561]: $2,550,000
+                                - generic [ref=f37e566]:
+                                  - generic [ref=f37e567]:
+                                    - generic [ref=f37e568]: "5"
+                                    - text: bd
+                                  - separator [ref=f37e570]
+                                  - generic [ref=f37e571]:
+                                    - generic [ref=f37e572]: "7"
+                                    - text: ba
+                                  - separator [ref=f37e574]
+                                  - generic [ref=f37e575]:
+                                    - generic [ref=f37e576]: 9.1k
+                                    - text: sqft
+                                - generic [ref=f37e578]: 105 Wilderbluff Ct, Sandy Springs, GA 30328
+                                - generic [ref=f37e580]: Closed
+                              - generic [ref=f37e584]:
+                                - button "Save" [ref=f37e586]
+                                - img "105 Wilderbluff Ct, Sandy Springs, GA 30328" [ref=f37e593]
+                                - img "GAMLS" [ref=f37e596]
+                              - generic [ref=f37e597]: "MLS ID #10773929, Michelle H Robinson, Ansley RE | Christie's Int'l RE. GAMLS"
+                        - listitem [ref=f37e598]:
+                          - link [ref=f37e599] [cursor=pointer]:
+                            - /url: "/homedetails/1450-Northwold-Dr-Sandy-Springs-GA-30350/35951213_zpid/"
+                            - group "1450 Northwold Dr, Sandy Springs, GA 30350" [ref=f37e602]:
+                              - generic [ref=f37e603]:
+                                - generic [ref=f37e604]: $2,450,000
+                                - generic [ref=f37e609]:
+                                  - generic [ref=f37e610]:
+                                    - generic [ref=f37e611]: "5"
+                                    - text: bd
+                                  - separator [ref=f37e613]
+                                  - generic [ref=f37e614]:
+                                    - generic [ref=f37e615]: "7"
+                                    - text: ba
+                                  - separator [ref=f37e617]
+                                  - generic [ref=f37e618]:
+                                    - generic [ref=f37e619]: 8.8k
+                                    - text: sqft
+                                - generic [ref=f37e621]: 1450 Northwold Dr, Sandy Springs, GA 30350
+                                - generic [ref=f37e623]: Closed
+                              - generic [ref=f37e627]:
+                                - button "Save" [ref=f37e629]
+                                - img "1450 Northwold Dr, Sandy Springs, GA 30350" [ref=f37e636]
+                                - img "GAMLS" [ref=f37e639]
+                              - generic [ref=f37e640]: "MLS ID #10685641, Karen C Cannon, Karen Cannon REALTORS Inc.. GAMLS"
+                        - listitem [ref=f37e641]:
+                          - link [ref=f37e642] [cursor=pointer]:
+                            - /url: "/homedetails/8965-River-Run-Sandy-Springs-GA-30350/35950813_zpid/"
+                            - group "8965 River Run, Sandy Springs, GA 30350" [ref=f37e645]:
+                              - generic [ref=f37e646]:
+                                - generic [ref=f37e647]: $1,835,000
+                                - generic [ref=f37e652]:
+                                  - generic [ref=f37e653]:
+                                    - generic [ref=f37e654]: "5"
+                                    - text: bd
+                                  - separator [ref=f37e656]
+                                  - generic [ref=f37e657]:
+                                    - generic [ref=f37e658]: "7"
+                                    - text: ba
+                                  - separator [ref=f37e660]
+                                  - generic [ref=f37e661]:
+                                    - generic [ref=f37e662]: 6k
+                                    - text: sqft
+                                - generic [ref=f37e664]: 8965 River Run, Sandy Springs, GA 30350
+                                - generic [ref=f37e666]: Closed
+                              - generic [ref=f37e670]:
+                                - button "Save" [ref=f37e672]
+                                - img "8965 River Run, Sandy Springs, GA 30350" [ref=f37e679]
+                                - img "GAMLS" [ref=f37e682]
+                              - generic [ref=f37e683]: "MLS ID #10812217, Karen C Cannon, Karen Cannon REALTORS Inc.. GAMLS"
+                    - button "Skip carousel"
+                  - generic [ref=f37e685]:
+                    - generic [ref=f37e686]: Comparative value
+                    - paragraph [ref=f37e687]: Here's how this home's value estimate compares to similar homes nearby.
+                    - generic [ref=f37e688]:
+                      - generic:
+                        - generic [ref=f37e695]: "1"
+                        - generic [ref=f37e698]: "2"
+                        - generic [ref=f37e701]: "3"
+                    - generic [ref=f37e704]:
+                      - generic [ref=f37e705]: $1.80m
+                      - generic [ref=f37e706]: $2.20m
+                      - generic [ref=f37e707]: $2.60m
+                  - separator [ref=f37e708]
+                - generic [ref=f37e713]:
+                  - heading "Owner options" [level=2] [ref=f37e714]
+                  - generic [ref=f37e715]:
+                    - generic [ref=f37e716]:
+                      - generic [ref=f37e720]:
+                        - generic [ref=f37e721]: List your home for rent
+                        - paragraph [ref=f37e725]: Find your next renter with Zillow Rental Manager. Plus, with online applications, you can quickly screen prospective tenants – for free.
+                        - link "Learn more" [ref=f37e726] [cursor=pointer]:
+                          - /url: /rental-manager/?itc=NFSHDP_Rent
+                      - generic [ref=f37e728]:
+                        - paragraph [ref=f37e729]: $6,918/mo
+                        - paragraph [ref=f37e730]:
+                          - generic [ref=f37e731]:
+                            - text: Rent Zestimate
+                            - superscript [ref=f37e732]: ®
+                    - generic [ref=f37e733]:
+                      - generic [ref=f37e737]:
+                        - generic [ref=f37e738]: Refinance and save
+                        - paragraph [ref=f37e741]: Refinancing to a lower rate could help reduce your monthly payments and save thousands over the life of the loan.
+                        - link "See today's rates" [ref=f37e742] [cursor=pointer]:
+                          - /url: /refinance/?auto=true&zip=30350&value=1947500&loantype=refinance#/location
+                      - generic [ref=f37e744]:
+                        - paragraph [ref=f37e745]: $12,650/mo
+                        - paragraph [ref=f37e746]: Est. payment
+                - generic [ref=f37e751]:
+                  - heading "Explore your selling options" [level=2] [ref=f37e752]
+                  - generic [ref=f37e753]:
+                    - generic [ref=f37e758]:
+                      - paragraph [ref=f37e759]: Work with a Zillow partner agent
+                      - paragraph [ref=f37e760]: Leverage their expertise and Zillow's premium Showcase listings to get your home seen by more buyers.
+                      - link "Get started" [ref=f37e761] [cursor=pointer]:
+                        - /url: "/professionals/real-estate-agent-reviews/"
+                    - generic [ref=f37e768]:
+                      - paragraph [ref=f37e769]: List with your own agent
+                      - paragraph [ref=f37e770]: Get your home in front of millions of buyers by listing it on Zillow.
+                      - link "Learn how to do it" [ref=f37e771] [cursor=pointer]:
+                        - /url: "/sell/seller-resources/"
+                    - generic [ref=f37e778]:
+                      - paragraph [ref=f37e779]: Sell it yourself
+                      - paragraph [ref=f37e780]: Take full control of how buyers see your home on Zillow by listing For Sale by Owner (FSBO).
+                      - link "List your home" [ref=f37e781] [cursor=pointer]:
+                        - /url: /for-sale-by-owner/?zpid=35938135
+                - generic:
+                  - generic:
+                    - contentinfo "MLS information"
+                - generic [ref=f37e786]:
+                  - separator [ref=f37e787]
+                  - heading "Facts & features" [level=2] [ref=f37e788]
+                  - generic [ref=f37e789]:
+                    - generic [ref=f37e790]:
+                      - generic [ref=f37e791]:
+                        - heading "Interior" [level=3] [ref=f37e793]
+                        - generic [ref=f37e794]:
+                          - generic [ref=f37e795]:
+                            - heading "Bedrooms & bathrooms" [level=6] [ref=f37e796]
+                            - list [ref=f37e797]:
+                              - listitem [ref=f37e798]:
+                                - generic [ref=f37e799]: "Bedrooms: 5"
+                              - listitem [ref=f37e800]:
+                                - generic [ref=f37e801]: "Bathrooms: 9"
+                              - listitem [ref=f37e802]:
+                                - generic [ref=f37e803]: "Full bathrooms: 7"
+                              - listitem [ref=f37e804]:
+                                - generic [ref=f37e805]: "1/2 bathrooms: 2"
+                          - generic [ref=f37e806]:
+                            - heading "Heating" [level=6] [ref=f37e807]
+                            - list [ref=f37e808]:
+                              - listitem [ref=f37e809]: Forced air, Gas
+                          - generic [ref=f37e810]:
+                            - heading "Cooling" [level=6] [ref=f37e811]
+                            - list [ref=f37e812]:
+                              - listitem [ref=f37e813]: Central
+                          - generic [ref=f37e814]:
+                            - heading "Appliances" [level=6] [ref=f37e815]
+                            - list [ref=f37e816]:
+                              - listitem [ref=f37e817]:
+                                - generic [ref=f37e818]: "Included: Dishwasher"
+                          - generic [ref=f37e819]:
+                            - heading "Features" [level=6] [ref=f37e820]
+                            - list [ref=f37e821]:
+                              - listitem [ref=f37e822]:
+                                - generic [ref=f37e823]: "Flooring: Hardwood"
+                              - listitem [ref=f37e824]:
+                                - generic [ref=f37e825]: "Has fireplace: Yes"
+                          - generic [ref=f37e826]:
+                            - heading "Interior area" [level=6] [ref=f37e827]
+                            - list [ref=f37e828]:
+                              - listitem [ref=f37e829]:
+                                - generic [ref=f37e830]: "Total interior livable area: 9,862 sqft"
+                      - generic [ref=f37e831]:
+                        - heading "Property" [level=3] [ref=f37e833]
+                        - generic [ref=f37e834]:
+                          - generic [ref=f37e835]:
+                            - heading "Parking" [level=6] [ref=f37e836]
+                            - list [ref=f37e837]:
+                              - listitem [ref=f37e838]:
+                                - generic [ref=f37e839]: "Total spaces: 3"
+                              - listitem [ref=f37e840]:
+                                - generic [ref=f37e841]: "Parking features: Garage - Attached"
+                          - generic [ref=f37e842]:
+                            - heading "Features" [level=6] [ref=f37e843]
+                            - list [ref=f37e844]:
+                              - listitem [ref=f37e845]:
+                                - generic [ref=f37e846]: "Exterior features: Stucco"
+                              - listitem [ref=f37e847]:
+                                - generic [ref=f37e848]: "Has spa: Yes"
+                          - generic [ref=f37e849]:
+                            - heading "Lot" [level=6] [ref=f37e850]
+                            - list [ref=f37e851]:
+                              - listitem [ref=f37e852]:
+                                - generic [ref=f37e853]: "Size: 1.48 Acres"
+                          - generic [ref=f37e854]:
+                            - heading "Details" [level=6] [ref=f37e855]
+                            - list [ref=f37e856]:
+                              - listitem [ref=f37e857]:
+                                - generic [ref=f37e858]: "Parcel number: 17007800020140"
+                      - generic [ref=f37e859]:
+                        - heading "Construction" [level=3] [ref=f37e861]
+                        - generic [ref=f37e862]:
+                          - generic [ref=f37e863]:
+                            - heading "Type & style" [level=6] [ref=f37e864]
+                            - list [ref=f37e865]:
+                              - listitem [ref=f37e866]:
+                                - generic [ref=f37e867]: "Home type: SingleFamily"
+                              - listitem [ref=f37e868]:
+                                - generic [ref=f37e869]: "Architectural style: Conventional"
+                          - generic [ref=f37e870]:
+                            - heading "Materials" [level=6] [ref=f37e871]
+                            - list [ref=f37e872]:
+                              - listitem [ref=f37e873]: masonry
+                              - listitem [ref=f37e874]:
+                                - generic [ref=f37e875]: "Roof: Shake / Shingle"
+                          - generic [ref=f37e876]:
+                            - heading "Condition" [level=6] [ref=f37e877]
+                            - list [ref=f37e878]:
+                              - listitem [ref=f37e879]:
+                                - generic [ref=f37e880]: "Year built: 1985"
+                      - generic [ref=f37e881]:
+                        - heading "Utilities & green energy" [level=3] [ref=f37e883]
+                        - list [ref=f37e886]:
+                          - listitem [ref=f37e887]:
+                            - generic [ref=f37e888]: "Water: Public Water"
+                      - generic [ref=f37e889]:
+                        - heading "Community & HOA" [level=3] [ref=f37e891]
+                        - generic [ref=f37e892]:
+                          - generic [ref=f37e893]:
+                            - heading "HOA" [level=6] [ref=f37e894]
+                            - list [ref=f37e895]:
+                              - listitem [ref=f37e896]:
+                                - generic [ref=f37e897]: "Has HOA: Yes"
+                              - listitem [ref=f37e898]:
+                                - generic [ref=f37e899]: "HOA fee: $50 monthly"
+                          - generic [ref=f37e900]:
+                            - heading "Location" [level=6] [ref=f37e901]
+                            - list [ref=f37e902]:
+                              - listitem [ref=f37e903]:
+                                - generic [ref=f37e904]: "Region: Sandy Springs"
+                      - generic [ref=f37e905]:
+                        - heading "Financial & listing details" [level=3] [ref=f37e907]
+                        - list [ref=f37e910]:
+                          - listitem [ref=f37e911]:
+                            - generic [ref=f37e912]: "Price per square foot: $197/sqft"
+                          - listitem [ref=f37e913]:
+                            - generic [ref=f37e914]: "Tax assessed value: $1,608,800"
+                          - listitem [ref=f37e915]:
+                            - generic [ref=f37e916]: "Annual tax amount: $19,853"
+                    - button "Show more" [ref=f37e920] [cursor=pointer]
+                - generic [ref=f37e926]:
+                  - heading "Services availability" [level=5] [ref=f37e928]
+                  - iframe [ref=f37e932]:
+                    - /baseURI: https://94baa0fce802f57c41517df4e4bbac23.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+                    - generic [ref=f63e1]:
+                      - link "Hyper-fast internet " [ref=f63e3] [cursor=pointer]:
+                        - /url: https://adclick.g.doubleclick.net/pcs/click%253Fxai%253DAKAOjssUb_mKjkjNNIIlI0sbhAIQ8nWccYCm-POuzN_im1n4VjUBWrBl9XjfSz6LVd16fIQS9JR4DS73IyTzRKH7aiIMpwRIrpkP_whBDScp4h3fZ4SsBGf0uPUOpAAE-ioOKtDJ1TwQGVE0lJkL4Q63Jayx4g1JY8TI5xNz9LYc4khO007wJ-7sw2aCwYHbU2vyCcN9ql5yox6AiLYDNckMZVDJ4I8ogP-i8Dm-EKMQqh-x4IFrhwe86DHxLzU0Gs579UUiS9Kpd5pF_HY8vkasBnfwPzBoDH0LMxUjLhPSmNwgI-PTpdU1fyc3ZAEYwtbQbGIlAw_w31LxDwrZCq0s_MUHCf7-z3vVvDQ7Pk4JdENtuTF4vzokfuQINEkk-XXsbylYFwoD25YDSQt5hoiW6uyQGJBB5SLZj_rbfZOY-sx8WcSZKHNC%2526sai%253DAMfl-YSRkPwTfI1EcTIvI5E7rZ8R6dbZU5nxmjukyd6JkwaSORcZhdZGiMgCZArW86LmJDndDCIJkp4r9nvm96x8jUp6nnMXJ_BhKKutDuqu3_pcFlW9EScX2hdWJyuB4CAzZhzpREhcSI65eYWF_HARqhC4rOZD9PdGMZpzLYWXGI999vBm54iUIxyZOAkw2hk08Te3spirZ0NQSZQBe6mVXz5vpxhWqLffWsrZ2VsmYQc0W_vwZb3_hxlA4B7esITcKqeeBYrHmKu6UWnvfIJLZS5-helnXnGSpkhgZlvbT61gv3q9xLM9ZkY4q3wmojBopA1dc9EJilxG56O2zbaWR9fzstvB4c9iWlJKRkSEIKGtZBw1ZIi7mp8XcDf5iVds_nF9vFsxRJl8qKb4ewPB0kQm48lpUQbKt5EmNDTr%2526sig%253DCg0ArKJSzLSS-JmUao-oEAE%2526fbs_aeid%253D%25255Bgw_fbsaeid%25255D%2526urlfix%253D1%2526adurl%253Dhttps://ad.doubleclick.net/ddm/trackclk/N424004.127722ZILLOWINC/B34834059.459136881;dc_trk_aid=653280585;dc_trk_cid=266097277;u=__AP1_np_ia_1135653260PA__;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=;gdpr_consent=;ltd=;dc_tdv=1
+                        - generic [ref=f63e5]:
+                          - generic [ref=f63e7]:
+                            - text: Hyper-fast internet
+                            - generic [ref=f63e8]: 
+                          - text: 
+                      - iframe
+              - generic [ref=f37e943]:
+                - group [ref=f37e946]:
+                  - generic [ref=f37e947]:
+                    - heading "Get a cash offer in 3 minutes" [level=5] [ref=f37e948]
+                    - generic [ref=f37e949]:
+                      - generic [ref=f37e950]: Find out how much your home could sell for in as little as 3 minutes with a no-obligation cash offer.
+                      - generic [ref=f37e951]:
+                        - generic [ref=f37e952]: Estimated market value
+                        - heading "$1,947,500" [level=4] [ref=f37e956]
+                        - button "What is this number?" [ref=f37e959] [cursor=pointer]
+                    - button "Start now" [ref=f37e961] [cursor=pointer]
+                - button "Claim home" [ref=f37e964] [cursor=pointer]
+            - generic [ref=f37e968]:
+              - generic [ref=f37e970]:
+                - iframe [ref=f37e974]:
+                  - /baseURI: https://94baa0fce802f57c41517df4e4bbac23.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+                  - iframe [ref=f51e3]:
+                    - /baseURI: https://aax-events-cell02-cf.us-west.3px.axp.amazon-adsystem.com/e/is/857fd431bfdc8db7f637dfd614014caf/creative?b2aax=V1_CCASEJna5l_gR5W10JR2JN9QoDcYofnY_6g0IAYo_Q4wAThBQgwzcHhfdHhuX2JpZDJKDDNweF90eG5faW1wMQ&w=aybm-QAAAAB5wjWLTzd4PgG7w3lkgVRO8aZ7cg&bi=cfv1_aXZfZGItgf6j7nW7C2jec5m2lHQvz8kvUzaG1KvRM8xRt9-cRiryjU0bV8iBxp6IMWPrrg63JCPBptRIKEM0EJr1FZteH2RPGacbkkqBh4_koH3AkhApXGFZcquVghELdqEMW96PmCota_YpkL7p_1v9TqXHNozwCmHhQ3jFxynkxq4ePoo94SMJ1T3jaJOk8NK02hEfWg2qc0oKrj37p1UQqBVGQynTSnozTtCDu_pnumlQwoinjVQgS1PahkqBBN9uVMqi33Sdf1nayIYeJv2RYmGHcGFPfHwX-L7_VVCbVvGbZBB9DbUDrxOwJr6qHgb2qRfXBV_qAPXamuzdtrNsoOiOC4GsVDfv-wPMT5sEg29JzzVN5ShQkRn3a6k_-6QvQaR4q6NCDV1tJO4RUmmKEHxr8_9z5z-E3LqjBuovQcS9AyPMV74jNZbfCTI03bauuRRZg9O_S2I4zIMtoPQGtebYHUp61OnkCCQ260sOV5dhltsvxg_OaPUUZYjpOdhBGGHoVWDLRqaqOjrVQNByIxgo2AqPmpK7dZL71Aqk_Yv5oBPzN3xfkBWf41UkJE3ZA56rN10vAD2Todyd-1wjhBA2mbKn6HG__DeROSUNMF1JLgvd3YF_GNpIOY6AU1iLhivfxoPw2h62ZsccLFs_GWsypqwRPDg-maPZnxQN-UhTFmzeblvCTCFUOx_h8sIyE6GRbLRs8-wCkEwP56zqeajVjFF4zXJ0Vys7kURynTHR9uH6Sg
+                    - generic [ref=f52e4]:
+                      - generic [aria-hidden] [ref=f52e5]: "Click to navigate to product detail page Sponsored Ad. Product image. Branded image. PROHEAR 037 Bluetooth 6.0 Hearing Protection Headphones with Rechargeable 1100mAh Battery, 30dB SNR Safety Noise Reduction Ear Muffs 120H Playtime for Mowing, Workshops, Snowblowing - Black. Price: $35.99."
+                      - img "Product image" [ref=f52e14]
+                      - generic [ref=f52e15]:
+                        - link "Click to navigate to product detail page" [ref=f52e16] [cursor=pointer]:
+                          - /url: https://www.amazon.com/dp/B08PXXHBDX?aref=qOkvi6OdTK&aaxitk=0730fe03cd0c742f6e8932837df70569&language=en_US&tag=ss-us-20&ref=dacx_dp_591235467245287640_590709849352771062
+                        - link:
+                          - /url: https://www.amazon.com/adprefs/
+                          - generic [ref=f52e17] [cursor=pointer]
+                - iframe [ref=f37e978]:
+                  - /baseURI: https://94baa0fce802f57c41517df4e4bbac23.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+                  - generic [ref=f54e2]:
+                    - iframe [ref=f54e3] [cursor=pointer]:
+                      - /baseURI: https://94baa0fce802f57c41517df4e4bbac23.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+                    - link [ref=f54e4] [cursor=pointer]:
+                      - /url: https://rtb.adentifi.com/Clicks?crId=1000465322;sId=1000028521;lId=1000005322;cId=1000001528;adExchange=Index;action=click;adId=9614bfd8-fbe9-11f1-a50b-42010ab2016d;adThdId=d8472980b16f0c0e93ac6ef33cbbebd4;engineId=7878521967368196338;dIp=NzMuMTM3LjI0My4w;dIpv6=;adThdIdCode=WEB_MD5_V4;dealId=0;geoId=54515;inventoryId=322257;rtdmIndicator=1;timestamp=1797711608;lat=MzMuOTc;long=LTg0LjQ0;dma=NTI0;stateCode=;zip=MzAwNzE;redir=https%3A%2F%2Fwww.copart.com%2Fcontent%2Fus%2Fen%2Fhow-it-works%3Futm_source%3Dother-advertising%26utm_campaign%3Dadth%26utm_medium%3Dexternal%26utm_term%3Ddigital-ads%26utm_content%3Dcloser-look-1
+              - list [ref=f37e980]:
+                - listitem [ref=f37e981]:
+                  - link "Georgia" [ref=f37e982] [cursor=pointer]:
+                    - /url: "/ga/"
+                - listitem [ref=f37e983]:
+                  - generic [aria-hidden] [ref=f37e984]: •
+                  - link "Fulton County" [ref=f37e985] [cursor=pointer]:
+                    - /url: "/fulton-county-ga/"
+                - listitem [ref=f37e986]:
+                  - generic [aria-hidden] [ref=f37e987]: •
+                  - link "Sandy Springs" [ref=f37e988] [cursor=pointer]:
+                    - /url: "/sandy-springs-ga/"
+                - listitem [ref=f37e989]:
+                  - generic [aria-hidden] [ref=f37e990]: •
+                  - link "30350" [ref=f37e991] [cursor=pointer]:
+                    - /url: "/sandy-springs-ga-30350/"
+                - listitem [ref=f37e992]:
+                  - generic [aria-hidden] [ref=f37e993]: •
+                  - link "Huntcliff" [ref=f37e994] [cursor=pointer]:
+                    - /url: "/huntcliff-sandy-springs-ga/"
+                - listitem [ref=f37e995]:
+                  - generic [aria-hidden] [ref=f37e996]: •
+                  - strong [ref=f37e997]: 200 Cliff Overlook
+              - generic [ref=f37e998]:
+                - generic [ref=f37e999]:
+                  - heading "Nearby cities" [level=2] [ref=f37e1000]
+                  - list [ref=f37e1002]:
+                    - listitem [ref=f37e1003]:
+                      - link "Alpharetta Real estate" [ref=f37e1004] [cursor=pointer]:
+                        - /url: "/alpharetta-ga/"
+                    - listitem [ref=f37e1006]:
+                      - link "Atlanta Real estate" [ref=f37e1007] [cursor=pointer]:
+                        - /url: "/atlanta-ga/"
+                    - listitem [ref=f37e1009]:
+                      - link "East Point Real estate" [ref=f37e1010] [cursor=pointer]:
+                        - /url: "/east-point-ga/"
+                    - listitem [ref=f37e1012]:
+                      - link "Fairburn Real estate" [ref=f37e1013] [cursor=pointer]:
+                        - /url: "/fairburn-ga/"
+                    - listitem [ref=f37e1015]:
+                      - link "Johns Creek Real estate" [ref=f37e1016] [cursor=pointer]:
+                        - /url: "/johns-creek-ga/"
+                    - listitem [ref=f37e1018]:
+                      - link "Milton Real estate" [ref=f37e1019] [cursor=pointer]:
+                        - /url: "/milton-ga/"
+                    - listitem [ref=f37e1021]:
+                      - link "Riverdale Real estate" [ref=f37e1022] [cursor=pointer]:
+                        - /url: "/riverdale-ga/"
+                    - listitem [ref=f37e1024]:
+                      - link "Roswell Real estate" [ref=f37e1025] [cursor=pointer]:
+                        - /url: "/roswell-ga/"
+                    - listitem [ref=f37e1027]:
+                      - link "Sandy Springs Real estate" [ref=f37e1028] [cursor=pointer]:
+                        - /url: "/sandy-springs-ga/"
+                    - listitem [ref=f37e1030]:
+                      - link "Union City Real estate" [ref=f37e1031] [cursor=pointer]:
+                        - /url: "/union-city-ga/"
+                  - button "Show more" [ref=f37e1034] [cursor=pointer]
+                - contentinfo [ref=f37e1040]:
+                  - navigation [ref=f37e1042]:
+                    - list [ref=f37e1043]:
+                      - listitem [ref=f37e1044]:
+                        - link "About" [ref=f37e1045] [cursor=pointer]:
+                          - /url: "/z/corp/about/"
+                      - listitem [ref=f37e1046]:
+                        - link "Zestimates" [ref=f37e1047] [cursor=pointer]:
+                          - /url: "/zestimate/"
+                      - listitem [ref=f37e1048]:
+                        - link "News" [ref=f37e1049] [cursor=pointer]:
+                          - /url: "/news/"
+                      - listitem [ref=f37e1050]:
+                        - link "Research" [ref=f37e1051] [cursor=pointer]:
+                          - /url: "/research/"
+                      - listitem [ref=f37e1052]:
+                        - link "Careers" [ref=f37e1053] [cursor=pointer]:
+                          - /url: "/careers/"
+                      - listitem [ref=f37e1054]:
+                        - link "Applicant Privacy Notice" [ref=f37e1055] [cursor=pointer]:
+                          - /url: "/careers/global-applicant-privacy-notice/"
+                      - listitem [ref=f37e1056]:
+                        - link "Help" [ref=f37e1057] [cursor=pointer]:
+                          - /url: https://www.zillow.help/
+                      - listitem [ref=f37e1058]:
+                        - link "Advertise" [ref=f37e1059] [cursor=pointer]:
+                          - /url: "/partners/advertise/"
+                      - listitem [ref=f37e1060]:
+                        - link "Fair Housing Guide" [ref=f37e1061] [cursor=pointer]:
+                          - /url: "/rental-manager/resources/fair-housing-guide/"
+                      - listitem [ref=f37e1062]:
+                        - link "Advocacy" [ref=f37e1063] [cursor=pointer]:
+                          - /url: https://advocacy.zillowgroup.com/
+                      - listitem [ref=f37e1064]:
+                        - link "Terms of use" [ref=f37e1065] [cursor=pointer]:
+                          - /url: "/z/corp/terms/"
+                      - listitem [ref=f37e1066]:
+                        - link "Privacy Notice" [ref=f37e1067] [cursor=pointer]:
+                          - /url: https://www.zillowgroup.com/zg-privacy-policy/
+                      - listitem [ref=f37e1068]:
+                        - link "Ad Choices" [ref=f37e1069] [cursor=pointer]:
+                          - /url: https://www.zillowgroup.com/zg-privacy-policy/#third-party
+                      - listitem [ref=f37e1070]:
+                        - link "Cookie Preference" [ref=f37e1071] [cursor=pointer]:
+                          - /url: javascript:;
+                      - listitem [ref=f37e1072]:
+                        - link "Learn" [ref=f37e1073] [cursor=pointer]:
+                          - /url: "/learn/"
+                      - listitem [ref=f37e1074]:
+                        - link "AI" [ref=f37e1075] [cursor=pointer]:
+                          - /url: "/tech/"
+                      - listitem [ref=f37e1076]:
+                        - link "Mobile Apps" [ref=f37e1077] [cursor=pointer]:
+                          - /url: "/buy/app-download/"
+                    - list [ref=f37e1078]:
+                      - listitem [ref=f37e1079]:
+                        - link "Trulia" [ref=f37e1080] [cursor=pointer]:
+                          - /url: https://www.trulia.com/
+                      - listitem [ref=f37e1081]:
+                        - link "StreetEasy" [ref=f37e1082] [cursor=pointer]:
+                          - /url: https://streeteasy.com/
+                      - listitem [ref=f37e1083]:
+                        - link "HotPads" [ref=f37e1084] [cursor=pointer]:
+                          - /url: https://hotpads.com/
+                      - listitem [ref=f37e1085]:
+                        - link "Out East" [ref=f37e1086] [cursor=pointer]:
+                          - /url: https://outeast.com/
+                    - link "Do not sell or share my personal information" [ref=f37e1088] [cursor=pointer]:
+                      - /url: https://privacy.zillowgroup.com/cookie
+                      - text: Do Not Sell or Share My Personal Information
+                      - generic [aria-hidden] [ref=f37e1089]: →
+                  - generic [ref=f37e1090]:
+                    - paragraph [ref=f37e1092]:
+                      - text: Zillow Group is committed to ensuring digital accessibility for individuals with disabilities. We are continuously working to improve the accessibility of our web experience for everyone, and we welcome feedback and accommodation requests. If you wish to report an issue or seek an accommodation, please
+                      - link "let us know" [ref=f37e1093] [cursor=pointer]:
+                        - /url: https://www.zillow.help/contact-us
+                      - text: .
+                    - paragraph [ref=f37e1095]:
+                      - link "Affiliated Business Arrangement Disclosure" [ref=f37e1096] [cursor=pointer]:
+                        - /url: "/affiliated-business-arrangement-disclosure/"
+                      - text: Zillow, Inc. holds real estate brokerage
+                      - link "licenses" [ref=f37e1097] [cursor=pointer]:
+                        - /url: "/c/info/real-estate-licenses/"
+                      - text: in multiple states. Zillow (Canada), Inc. holds real estate brokerage
+                      - link "licenses" [ref=f37e1098] [cursor=pointer]:
+                        - /url: "/c/info/real-estate-licenses/"
+                      - text: "in multiple provinces.All mortgage lending products and information provided by Zillow Home Loans, LLC, NMLS #10287."
+                      - link "NMLS Consumer Access" [ref=f37e1099] [cursor=pointer]:
+                        - /url: https://www.nmlsconsumeraccess.org/
+                      - text: Licensed Mortgage Banker, N.Y.S. Department of Financial Services2600 Michelson Drive, Suite 1201, Irvine, CA 92612 | Equal Housing Lender |
+                      - link "Licensing Information" [ref=f37e1100] [cursor=pointer]:
+                        - /url: "/homeloans/licensing/"
+                      - link "§ 442-H New York Standard Operating Procedures" [ref=f37e1101] [cursor=pointer]:
+                        - /url: https://www.zillowstatic.com/s3/pfs/static/SOP_NYS_10-4-23.pdf
+                      - link "§ New York Fair Housing Notice" [ref=f37e1102] [cursor=pointer]:
+                        - /url: https://www.zillowstatic.com/s3/pfs/static/fairhousingnotice_10-4-23.pdf
+                      - text: "TREC:"
+                      - link "Information about brokerage services" [ref=f37e1103] [cursor=pointer]:
+                        - /url: https://delivery.digitallibrary.zillowgroup.com/public/TRECNO.IABS1-1INFORMATIONABOUTBROKERAGESERVICES_pdf_Original.pdf
+                      - text: ","
+                      - link "Consumer protection notice" [ref=f37e1104] [cursor=pointer]:
+                        - /url: https://www.trec.texas.gov/forms/consumer-protection-notice
+                      - text: "California DRE #1522444"
+                      - link "Contact Zillow, Inc. Brokerage" [ref=f37e1105] [cursor=pointer]:
+                        - /url: "/c/info/contact-us/"
+                    - paragraph [ref=f37e1107]: For listings in Canada, the trademarks REALTOR®, REALTORS®, and the REALTOR® logo are controlled by The Canadian Real Estate Association (CREA) and identify real estate professionals who are members of CREA. The trademarks MLS®, Multiple Listing Service® and the associated logos are owned by CREA and identify the quality of services provided by real estate professionals who are members of CREA. Used under license.
+                    - list [ref=f37e1108]:
+                      - listitem [ref=f37e1109]:
+                        - link "Download on the App Store" [ref=f37e1110] [cursor=pointer]:
+                          - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_ios-download
+                          - img "App store logo" [ref=f37e1111]
+                      - listitem [ref=f37e1112]:
+                        - link "Get it on Google play" [ref=f37e1113] [cursor=pointer]:
+                          - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_android-download
+                          - img "Google play logo" [ref=f37e1114]
+                    - list [ref=f37e1115]:
+                      - listitem [ref=f37e1116]:
+                        - link "Zillow.com homepage" [ref=f37e1117] [cursor=pointer]:
+                          - /url: /
+                          - img "Zillow logo" [ref=f37e1118]
+                      - listitem [ref=f37e1119]:
+                        - generic [ref=f37e1120]:
+                          - text: "Follow us:"
+                          - link "Visit us on Facebook" [ref=f37e1121] [cursor=pointer]:
+                            - /url: http://www.facebook.com/Zillow
+                            - generic [ref=f37e1125]: Visit us on facebook
+                          - link "Visit us on Instagram" [ref=f37e1126] [cursor=pointer]:
+                            - /url: https://www.instagram.com/zillow
+                            - generic [ref=f37e1133]: Visit us on instagram
+                          - link "Visit us on TikTok" [ref=f37e1134] [cursor=pointer]:
+                            - /url: https://www.tiktok.com/@zillow
+                            - generic [ref=f37e1138]: Visit us on tiktok
+                      - listitem [ref=f37e1139]:
+                        - generic [ref=f37e1140]: © 2006 to 2026 Zillow
+                        - generic [aria-hidden] [ref=f37e1141]: © 2006-2026 Zillow
+                        - link "Equal Housing Opportunity" [ref=f37e1143] [cursor=pointer]:
+                          - /url: https://www.hud.gov/program_offices/fair_housing_equal_opp
+                  - img "Footer art" [ref=f37e1151]
+        - generic [ref=f37e1154]:
+          - region "filters" [ref=f37e1155]:
+            - generic [ref=f37e1161]:
+              - generic [ref=f37e1162] [cursor=pointer]: Search
+              - generic [ref=f37e1163]:
+                - group [ref=f37e1165]:
+                  - combobox "Search" [ref=f37e1166]: Sandy Springs GA
+                  - generic [ref=f37e1167]:
+                    - button "Clear search text" [ref=f37e1168] [cursor=pointer]
+                    - button "Submit Search" [ref=f37e1172] [cursor=pointer]
+                - generic [ref=f37e1176]: No options are currently available.
+            - generic [ref=f37e1179]:
+              - button "For sale" [pressed] [ref=f37e1181] [cursor=pointer]
+              - button "Price" [ref=f37e1187] [cursor=pointer]
+              - button "Beds & baths" [ref=f37e1192] [cursor=pointer]
+              - button "Property type" [ref=f37e1198] [cursor=pointer]
+              - button "Filters" [ref=f37e1204] [cursor=pointer]
+            - button "Save search" [ref=f37e1213] [cursor=pointer]
+          - generic [ref=f37e1215]:
+            - generic [ref=f37e1216]:
+              - main [ref=f37e1217]:
+                - generic [ref=f37e1218]:
+                  - heading "Sandy Springs GA Real Estate & Homes For Sale" [level=2] [ref=f37e1222]
+                  - generic [ref=f37e1223]:
+                    - heading "507 results" [level=2] [ref=f37e1224]
+                    - button "Sort options, Homes for You selected" [ref=f37e1226] [cursor=pointer]:
+                      - generic [ref=f37e1227]: "Sort: Homes for You"
+                - list [ref=f37e1231]:
+                  - listitem [ref=f37e1232]:
+                    - generic [ref=f37e1234]:
+                      - time
+                      - generic "5375 Long Island Dr NW, Sandy Springs, GA 30327" [ref=f37e1235]:
+                        - generic [ref=f37e1236] [cursor=pointer]:
+                          - link "$18,250,000" [ref=f37e1238]:
+                            - /url: "/homedetails/5375-Long-Island-Dr-NW-Sandy-Springs-GA-30327/35903427_zpid/"
+                          - generic [ref=f37e1242]:
+                            - list [ref=f37e1243]:
+                              - listitem [ref=f37e1244]: 6 bds
+                              - listitem [ref=f37e1246]: 12 ba
+                              - listitem [ref=f37e1248]: 18,300 sqft
+                            - text: House for sale
+                          - link "5375 Long Island Dr NW, Sandy Springs, GA 30327" [ref=f37e1249]:
+                            - /url: "/homedetails/5375-Long-Island-Dr-NW-Sandy-Springs-GA-30327/35903427_zpid/"
+                          - generic [ref=f37e1251]: ATLANTA CLASSIC PROPERTIES, LLC.
+                          - button "Show more" [ref=f37e1253]:
+                            - generic [ref=f37e1254]: More
+                        - generic [ref=f37e1257] [cursor=pointer]:
+                          - generic:
+                            - generic "Reclaimed french oak flooring" [ref=f37e1259]
+                            - button "Save" [ref=f37e1261]
+                          - generic [ref=f37e1267]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f37e1268]
+                              - button "Next photo" [ref=f37e1272]
+                            - group "Slide 1 of 167" [ref=f37e1277]:
+                              - link [ref=f37e1278]:
+                                - /url: "/homedetails/5375-Long-Island-Dr-NW-Sandy-Springs-GA-30327/35903427_zpid/"
+                                - img "5375 Long Island Dr NW, Sandy Springs, GA 30327" [ref=f37e1280]
+                  - listitem [ref=f37e1285]:
+                    - generic [ref=f37e1287]:
+                      - time
+                      - generic "6420 Riverside Dr NW, Sandy Springs, GA 30328" [ref=f37e1288]:
+                        - generic [ref=f37e1289] [cursor=pointer]:
+                          - link "$7,500,000" [ref=f37e1291]:
+                            - /url: "/homedetails/6420-Riverside-Dr-NW-Sandy-Springs-GA-30328/35912682_zpid/"
+                          - generic [ref=f37e1295]:
+                            - list [ref=f37e1296]:
+                              - listitem [ref=f37e1297]: 8 bds
+                              - listitem [ref=f37e1299]: 15 ba
+                              - listitem [ref=f37e1301]: 22,717 sqft
+                            - text: Active
+                          - link "6420 Riverside Dr NW, Sandy Springs, GA 30328" [ref=f37e1302]:
+                            - /url: "/homedetails/6420-Riverside-Dr-NW-Sandy-Springs-GA-30328/35912682_zpid/"
+                          - generic [ref=f37e1304]: RELATE REALTY
+                          - button "Show more" [ref=f37e1306]:
+                            - generic [ref=f37e1307]: More
+                        - generic [ref=f37e1310] [cursor=pointer]:
+                          - generic:
+                            - generic "Two separate game rooms" [ref=f37e1312]
+                            - button "Save" [ref=f37e1314]
+                          - generic [ref=f37e1320]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f37e1321]
+                              - button "Next photo" [ref=f37e1325]
+                            - group "Slide 1 of 124" [ref=f37e1330]:
+                              - link [ref=f37e1331]:
+                                - /url: "/homedetails/6420-Riverside-Dr-NW-Sandy-Springs-GA-30328/35912682_zpid/"
+                                - img "6420 Riverside Dr NW, Sandy Springs, GA 30328" [ref=f37e1333]
+                  - listitem [ref=f37e1338]:
+                    - generic [ref=f37e1340]:
+                      - time
+                      - generic "5305 Woodridge Forest Trl, Sandy Springs, GA 30327" [ref=f37e1341]:
+                        - generic [ref=f37e1342] [cursor=pointer]:
+                          - link "$1,750,000" [ref=f37e1344]:
+                            - /url: "/homedetails/5305-Woodridge-Forest-Trl-Sandy-Springs-GA-30327/35913465_zpid/"
+                          - generic [ref=f37e1348]:
+                            - list [ref=f37e1349]:
+                              - listitem [ref=f37e1350]: 5 bds
+                              - listitem [ref=f37e1352]: 6 ba
+                              - listitem [ref=f37e1354]: 8,045 sqft
+                            - text: House for sale
+                          - link "5305 Woodridge Forest Trl, Sandy Springs, GA 30327" [ref=f37e1355]:
+                            - /url: "/homedetails/5305-Woodridge-Forest-Trl-Sandy-Springs-GA-30327/35913465_zpid/"
+                          - generic [ref=f37e1357]: BEACHAM AND COMPANY
+                          - button "Show more" [ref=f37e1359]:
+                            - generic [ref=f37e1360]: More
+                        - generic [ref=f37e1363] [cursor=pointer]:
+                          - generic:
+                            - generic "Three-car garage" [ref=f37e1365]
+                            - button "Save" [ref=f37e1367]
+                          - generic [ref=f37e1373]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f37e1374]
+                              - button "Next photo" [ref=f37e1378]
+                            - group "Slide 1 of 59" [ref=f37e1383]:
+                              - link [ref=f37e1384]:
+                                - /url: "/homedetails/5305-Woodridge-Forest-Trl-Sandy-Springs-GA-30327/35913465_zpid/"
+                                - img "5305 Woodridge Forest Trl, Sandy Springs, GA 30327" [ref=f37e1386]
+                  - listitem [ref=f37e1391]:
+                    - generic [ref=f37e1393]:
+                      - time
+                      - generic "172 N Mill Rd, Sandy Springs, GA 30328" [ref=f37e1394]:
+                        - generic [ref=f37e1395] [cursor=pointer]:
+                          - link "$524,900" [ref=f37e1397]:
+                            - /url: "/homedetails/172-N-Mill-Rd-Sandy-Springs-GA-30328/35904472_zpid/"
+                          - generic [ref=f37e1401]:
+                            - list [ref=f37e1402]:
+                              - listitem [ref=f37e1403]: 4 bds
+                              - listitem [ref=f37e1405]: 3 ba
+                              - listitem [ref=f37e1407]: 2,262 sqft
+                            - text: Active
+                          - link "172 N Mill Rd, Sandy Springs, GA 30328" [ref=f37e1408]:
+                            - /url: "/homedetails/172-N-Mill-Rd-Sandy-Springs-GA-30328/35904472_zpid/"
+                          - generic [ref=f37e1410]: ENTERA REALTY
+                          - button "Show more" [ref=f37e1412]:
+                            - generic [ref=f37e1413]: More
+                        - generic [ref=f37e1416] [cursor=pointer]:
+                          - generic:
+                            - 'generic "Price cut: $15,000 (12/8)" [ref=f37e1418]'
+                            - button "Save" [ref=f37e1420]
+                          - generic [ref=f37e1426]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f37e1427]
+                              - button "Next photo" [ref=f37e1431]
+                            - group "Slide 1 of 19" [ref=f37e1436]:
+                              - link [ref=f37e1437]:
+                                - /url: "/homedetails/172-N-Mill-Rd-Sandy-Springs-GA-30328/35904472_zpid/"
+                                - img "172 N Mill Rd, Sandy Springs, GA 30328" [ref=f37e1439]
+                  - listitem [ref=f37e1444]:
+                    - generic [ref=f37e1446]:
+                      - time
+                      - generic "5320 Riverview Rd NW, Sandy Springs, GA 30327" [ref=f37e1447]:
+                        - generic [ref=f37e1448] [cursor=pointer]:
+                          - link "$5,995,000" [ref=f37e1450]:
+                            - /url: "/homedetails/5320-Riverview-Rd-NW-Sandy-Springs-GA-30327/35919186_zpid/"
+                          - generic [ref=f37e1454]:
+                            - list [ref=f37e1455]:
+                              - listitem [ref=f37e1456]: 7 bds
+                              - listitem [ref=f37e1458]: 13 ba
+                              - listitem [ref=f37e1460]: 16,530 sqft
+                            - text: House for sale
+                          - link "5320 Riverview Rd NW, Sandy Springs, GA 30327" [ref=f37e1461]:
+                            - /url: "/homedetails/5320-Riverview-Rd-NW-Sandy-Springs-GA-30327/35919186_zpid/"
+                          - generic [ref=f37e1463]: ATLANTA FINE HOMES SOTHEBY'S INTERNATIONAL
+                          - button "Show more" [ref=f37e1465]:
+                            - generic [ref=f37e1466]: More
+                        - generic [ref=f37e1469] [cursor=pointer]:
+                          - generic:
+                            - generic "Infinity-edge pool and spa" [ref=f37e1471]
+                            - button "Save" [ref=f37e1473]
+                          - generic [ref=f37e1479]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f37e1480]
+                              - button "Next photo" [ref=f37e1484]
+                            - group "Slide 1 of 83" [ref=f37e1489]:
+                              - link [ref=f37e1490]:
+                                - /url: "/homedetails/5320-Riverview-Rd-NW-Sandy-Springs-GA-30327/35919186_zpid/"
+                                - img "5320 Riverview Rd NW, Sandy Springs, GA 30327" [ref=f37e1492]
+                  - listitem [ref=f37e1497]:
+                    - generic [ref=f37e1499]:
+                      - time
+                      - generic "535 Cutwater Trl, Sandy Springs, GA 30328" [ref=f37e1500]:
+                        - generic [ref=f37e1501] [cursor=pointer]:
+                          - link "$1,050,000" [ref=f37e1503]:
+                            - /url: "/homedetails/535-Cutwater-Trl-Sandy-Springs-GA-30328/35904566_zpid/"
+                          - generic [ref=f37e1507]:
+                            - list [ref=f37e1508]:
+                              - listitem [ref=f37e1509]: 6 bds
+                              - listitem [ref=f37e1511]: 5 ba
+                              - listitem [ref=f37e1513]: 7,879 sqft
+                            - text: House for sale
+                          - link "535 Cutwater Trl, Sandy Springs, GA 30328" [ref=f37e1514]:
+                            - /url: "/homedetails/535-Cutwater-Trl-Sandy-Springs-GA-30328/35904566_zpid/"
+                          - generic [ref=f37e1516]: ARABIA HOPE HOMES
+                          - button "Show more" [ref=f37e1518]:
+                            - generic [ref=f37e1519]: More
+                        - generic [ref=f37e1522] [cursor=pointer]:
+                          - generic:
+                            - generic "On Market Jan 04" [ref=f37e1524]
+                            - button "Save" [ref=f37e1526]
+                          - generic [ref=f37e1532]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f37e1533]
+                              - button "Next photo" [ref=f37e1537]
+                            - group "Slide 1 of 25" [ref=f37e1542]:
+                              - link [ref=f37e1543]:
+                                - /url: "/homedetails/535-Cutwater-Trl-Sandy-Springs-GA-30328/35904566_zpid/"
+                                - img "535 Cutwater Trl, Sandy Springs, GA 30328" [ref=f37e1545]
+                  - listitem [ref=f37e1550]:
+                    - generic [ref=f37e1552]:
+                      - time
+                      - generic "7170 Riverside Dr, Sandy Springs, GA 30328" [ref=f37e1553]:
+                        - generic [ref=f37e1554] [cursor=pointer]:
+                          - link "$699,990" [ref=f37e1556]:
+                            - /url: "/homedetails/7170-Riverside-Dr-Sandy-Springs-GA-30328/35904751_zpid/"
+                          - generic [ref=f37e1560]:
+                            - list [ref=f37e1561]:
+                              - listitem [ref=f37e1562]: 4 bds
+                              - listitem [ref=f37e1564]: 4 ba
+                              - listitem [ref=f37e1566]: 3,966 sqft
+                            - text: Active
+                          - link "7170 Riverside Dr, Sandy Springs, GA 30328" [ref=f37e1567]:
+                            - /url: "/homedetails/7170-Riverside-Dr-Sandy-Springs-GA-30328/35904751_zpid/"
+                          - generic [ref=f37e1569]: CENTURY 21 RESULTS
+                          - button "Show more" [ref=f37e1571]:
+                            - generic [ref=f37e1572]: More
+                        - generic [ref=f37e1575] [cursor=pointer]:
+                          - generic:
+                            - generic "Showcase" [ref=f37e1577]
+                            - button "Save" [ref=f37e1579]
+                          - generic [ref=f37e1585]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f37e1586]
+                              - button "Next photo" [ref=f37e1590]
+                            - group "Slide 1 of 64" [ref=f37e1595]:
+                              - link [ref=f37e1596]:
+                                - /url: "/homedetails/7170-Riverside-Dr-Sandy-Springs-GA-30328/35904751_zpid/"
+                                - img "7170 Riverside Dr, Sandy Springs, GA 30328" [ref=f37e1598]
+                  - listitem [ref=f37e1603]:
+                    - generic [ref=f37e1605]:
+                      - time
+                      - generic "4561 Northside Dr NW, Sandy Springs, GA 30327" [ref=f37e1606]:
+                        - generic [ref=f37e1607] [cursor=pointer]:
+                          - link "$6,595,000" [ref=f37e1609]:
+                            - /url: "/homedetails/4561-Northside-Dr-NW-Sandy-Springs-GA-30327/35911887_zpid/"
+                          - generic [ref=f37e1613]:
+                            - list [ref=f37e1614]:
+                              - listitem [ref=f37e1615]: 7 bds
+                              - listitem [ref=f37e1617]: 10 ba
+                              - listitem [ref=f37e1619]: 19,979 sqft
+                            - text: Active
+                          - link "4561 Northside Dr NW, Sandy Springs, GA 30327" [ref=f37e1620]:
+                            - /url: "/homedetails/4561-Northside-Dr-NW-Sandy-Springs-GA-30327/35911887_zpid/"
+                          - generic [ref=f37e1622]: COMPASS
+                          - button "Show more" [ref=f37e1624]:
+                            - generic [ref=f37e1625]: More
+                        - generic [ref=f37e1628] [cursor=pointer]:
+                          - generic:
+                            - generic "Showcase" [ref=f37e1630]
+                            - button "Save" [ref=f37e1632]
+                          - generic [ref=f37e1638]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f37e1639]
+                              - button "Next photo" [ref=f37e1643]
+                            - group "Slide 1 of 111" [ref=f37e1648]:
+                              - link [ref=f37e1649]:
+                                - /url: "/homedetails/4561-Northside-Dr-NW-Sandy-Springs-GA-30327/35911887_zpid/"
+                                - img "4561 Northside Dr NW, Sandy Springs, GA 30327" [ref=f37e1651]
+                  - listitem [ref=f37e1656]:
+                    - generic [ref=f37e1658]:
+                      - time
+                      - generic "1280 Spalding Dr, Sandy Springs, GA 30350" [ref=f37e1659]:
+                        - generic [ref=f37e1660] [cursor=pointer]:
+                          - link "$779,000" [ref=f37e1662]:
+                            - /url: "/homedetails/1280-Spalding-Dr-Sandy-Springs-GA-30350/35951067_zpid/"
+                          - generic [ref=f37e1666]:
+                            - list [ref=f37e1667]:
+                              - listitem [ref=f37e1668]: 5 bds
+                              - listitem [ref=f37e1670]: 4 ba
+                              - listitem [ref=f37e1672]: 4,676 sqft
+                            - text: House for sale
+                          - link "1280 Spalding Dr, Sandy Springs, GA 30350" [ref=f37e1673]:
+                            - /url: "/homedetails/1280-Spalding-Dr-Sandy-Springs-GA-30350/35951067_zpid/"
+                          - generic [ref=f37e1675]: RENEE KUNKLER REALTY
+                          - button "Show more" [ref=f37e1677]:
+                            - generic [ref=f37e1678]: More
+                        - generic [ref=f37e1681] [cursor=pointer]:
+                          - generic:
+                            - generic "On Market Jan 15" [ref=f37e1683]
+                            - button "Save" [ref=f37e1685]
+                          - generic [ref=f37e1691]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f37e1692]
+                              - button "Next photo" [ref=f37e1696]
+                            - group "Slide 1 of 33" [ref=f37e1701]:
+                              - link [ref=f37e1702]:
+                                - /url: "/homedetails/1280-Spalding-Dr-Sandy-Springs-GA-30350/35951067_zpid/"
+                                - img "1280 Spalding Dr, Sandy Springs, GA 30350" [ref=f37e1704]
+                  - listitem [ref=f37e1709]
+                  - listitem [ref=f37e1711]
+                  - listitem [ref=f37e1713]
+                  - listitem [ref=f37e1715]
+                  - listitem [ref=f37e1717]
+                  - listitem [ref=f37e1719]
+                  - listitem [ref=f37e1721]
+                  - listitem [ref=f37e1723]
+                  - listitem [ref=f37e1725]
+                  - listitem [ref=f37e1727]
+                  - listitem [ref=f37e1729]
+                  - listitem [ref=f37e1731]
+                  - listitem [ref=f37e1733]
+                  - listitem [ref=f37e1735]
+                  - listitem [ref=f37e1737]
+                  - listitem [ref=f37e1739]
+                  - listitem [ref=f37e1741]
+                  - listitem [ref=f37e1743]
+                  - listitem [ref=f37e1745]
+                  - listitem [ref=f37e1747]
+                  - listitem [ref=f37e1749]
+                  - listitem [ref=f37e1751]
+                  - listitem [ref=f37e1753]
+                  - listitem [ref=f37e1755]
+                  - listitem [ref=f37e1757]
+                  - listitem [ref=f37e1759]
+                  - listitem [ref=f37e1761]
+                  - listitem [ref=f37e1763]
+                  - listitem [ref=f37e1765]
+                  - listitem [ref=f37e1767]
+                  - listitem [ref=f37e1769]
+                  - listitem [ref=f37e1771]
+                - navigation "Pagination" [ref=f37e1774]:
+                  - list [ref=f37e1775]:
+                    - listitem [ref=f37e1776]:
+                      - button "Previous page" [disabled] [ref=f37e1777]
+                    - listitem [ref=f37e1781]:
+                      - button "Page 1, current page" [ref=f37e1782] [cursor=pointer]:
+                        - generic [ref=f37e1783]: Page
+                        - text: "1"
+                    - listitem [ref=f37e1784]:
+                      - button "Page 2" [ref=f37e1785] [cursor=pointer]:
+                        - generic [ref=f37e1786]: Page
+                        - text: "2"
+                    - listitem [ref=f37e1787]:
+                      - button "Page 3" [ref=f37e1788] [cursor=pointer]:
+                        - generic [ref=f37e1789]: Page
+                        - text: "3"
+                    - listitem [ref=f37e1790]:
+                      - button "Page 4" [ref=f37e1791] [cursor=pointer]:
+                        - generic [ref=f37e1792]: Page
+                        - text: "4"
+                    - listitem [ref=f37e1793]:
+                      - button "Page 5" [ref=f37e1794] [cursor=pointer]:
+                        - generic [ref=f37e1795]: Page
+                        - text: "5"
+                    - listitem [ref=f37e1796]:
+                      - generic [ref=f37e1797]: …
+                    - listitem [ref=f37e1798]:
+                      - button "Page 13" [ref=f37e1799] [cursor=pointer]:
+                        - generic [ref=f37e1800]: Page
+                        - text: "13"
+                    - listitem [ref=f37e1801]:
+                      - button "Next page" [ref=f37e1802] [cursor=pointer]
+                - generic [ref=f37e1808]:
+                  - button "Save search" [ref=f37e1809] [cursor=pointer]:
+                    - generic [ref=f37e1810]: Save this search
+                  - text: to get email alerts when listings hit the market.
+                - list [ref=f37e1812]:
+                  - listitem [ref=f37e1813]:
+                    - paragraph [ref=f37e1814]:
+                      - generic [ref=f37e1815]:
+                        - text: Listings identified with the FMLS IDX logo come from FMLS and are held by brokerage firms other than the owner of this website. The listing brokerage is identified in any listing details. Information is deemed reliable but is not guaranteed. If you believe any FMLS listing contains material that infringes your copyrighted work please
+                        - link "click here" [ref=f37e1816] [cursor=pointer]:
+                          - /url: https://www.fmls.com/dmca
+                        - text: to review our DMCA policy and learn how to submit a takedown request. © 2026 First Multiple Listing Service, Inc.
+                        - link "Click here for more information" [ref=f37e1817] [cursor=pointer]:
+                          - /url: /mls-disclaimers/#30
+                  - listitem [ref=f37e1818]:
+                    - paragraph [ref=f37e1819]: The data relating to real estate for sale on this web site comes in part from the Broker Reciprocity Program of GAMLS. All real estate listings are marked with the GAMLS Broker Reciprocity thumbnail logo and detailed information about them includes the name of the listing brokers. The broker providing these data believes them to be correct, but advises interested parties to confirm them before relying on them in a purchase decision. Copyright 2026 GAMLS. All rights reserved.
+              - region "Community insights about Sandy Springs" [ref=f37e1823]:
+                - heading "Community insights about Sandy Springs" [level=2] [ref=f37e1824]
+                - paragraph [ref=f37e1826]:
+                  - strong [ref=f37e1827]: We need your input.
+                  - text: Your vote helps build a more accurate picture of what makes Sandy Springs a great place to live.
+                - list [ref=f37e1828]:
+                  - listitem [ref=f37e1829]:
+                    - generic [ref=f37e1834]: Streets have sidewalks
+                    - generic [ref=f37e1835]:
+                      - 'button "Agree: Streets have sidewalks" [ref=f37e1836] [cursor=pointer]'
+                      - 'button "Disagree: Streets have sidewalks" [ref=f37e1840] [cursor=pointer]'
+                  - listitem [ref=f37e1844]:
+                    - generic [ref=f37e1850]: Streets are well-lit
+                    - generic [ref=f37e1851]:
+                      - 'button "Agree: Streets are well-lit" [ref=f37e1852] [cursor=pointer]'
+                      - 'button "Disagree: Streets are well-lit" [ref=f37e1856] [cursor=pointer]'
+                  - listitem [ref=f37e1860]:
+                    - generic [ref=f37e1865]: School buses service the area
+                    - generic [ref=f37e1866]:
+                      - 'button "Agree: School buses service the area" [ref=f37e1867] [cursor=pointer]'
+                      - 'button "Disagree: School buses service the area" [ref=f37e1871] [cursor=pointer]'
+                  - listitem [ref=f37e1875]:
+                    - generic [ref=f37e1879]: Homes and yards are well-kept
+                    - generic [ref=f37e1880]:
+                      - 'button "Agree: Homes and yards are well-kept" [ref=f37e1881] [cursor=pointer]'
+                      - 'button "Disagree: Homes and yards are well-kept" [ref=f37e1885] [cursor=pointer]'
+                  - listitem [ref=f37e1889]:
+                    - generic [ref=f37e1894]: Restaurants and coffee shops are nearby
+                    - generic [ref=f37e1895]:
+                      - 'button "Agree: Restaurants and coffee shops are nearby" [ref=f37e1896] [cursor=pointer]'
+                      - 'button "Disagree: Restaurants and coffee shops are nearby" [ref=f37e1900] [cursor=pointer]'
+                  - listitem [ref=f37e1904]:
+                    - generic [ref=f37e1912]: Kids play outside
+                    - generic [ref=f37e1913]:
+                      - 'button "Agree: Kids play outside" [ref=f37e1914] [cursor=pointer]'
+                      - 'button "Disagree: Kids play outside" [ref=f37e1918] [cursor=pointer]'
+                  - listitem [ref=f37e1922]:
+                    - generic [ref=f37e1927]: It's dog-friendly
+                    - generic [ref=f37e1928]:
+                      - 'button "Agree: It''s dog-friendly" [ref=f37e1929] [cursor=pointer]'
+                      - 'button "Disagree: It''s dog-friendly" [ref=f37e1933] [cursor=pointer]'
+                  - listitem [ref=f37e1937]:
+                    - generic [ref=f37e1943]: Traffic gets heavy at peak hours
+                    - generic [ref=f37e1944]:
+                      - 'button "Agree: Traffic gets heavy at peak hours" [ref=f37e1945] [cursor=pointer]'
+                      - 'button "Disagree: Traffic gets heavy at peak hours" [ref=f37e1949] [cursor=pointer]'
+                  - listitem [ref=f37e1953]:
+                    - generic [ref=f37e1957]: Cell or internet service can be spotty
+                    - generic [ref=f37e1958]:
+                      - 'button "Agree: Cell or internet service can be spotty" [ref=f37e1959] [cursor=pointer]'
+                      - 'button "Disagree: Cell or internet service can be spotty" [ref=f37e1963] [cursor=pointer]'
+                  - listitem [ref=f37e1967]:
+                    - generic [ref=f37e1971]: There's holiday spirit
+                    - generic [ref=f37e1972]:
+                      - 'button "Agree: There''s holiday spirit" [ref=f37e1973] [cursor=pointer]'
+                      - 'button "Disagree: There''s holiday spirit" [ref=f37e1977] [cursor=pointer]'
+                - paragraph [ref=f37e1981]:
+                  - link "Learn more" [ref=f37e1982] [cursor=pointer]:
+                    - /url: "/c/community-feature-scores/"
+                  - text: about how ratings work.
+              - generic [ref=f37e1983]:
+                - list [ref=f37e1985]:
+                  - listitem [ref=f37e1986]:
+                    - generic [ref=f37e1987]: For Sale
+                    - text: ":"
+                  - listitem [ref=f37e1988]:
+                    - link "Georgia" [ref=f37e1990] [cursor=pointer]:
+                      - /url: "/ga/"
+                    - text: •
+                  - listitem [ref=f37e1991]:
+                    - link "Fulton County" [ref=f37e1993] [cursor=pointer]:
+                      - /url: "/fulton-county-ga/"
+                    - text: •
+                  - listitem [ref=f37e1994]:
+                    - generic [ref=f37e1995]: Sandy Springs
+                - generic [ref=f37e1996]:
+                  - heading "Find a Home You'll Love" [level=2] [ref=f37e1997]
+                  - generic [ref=f37e1999]:
+                    - button [ref=f37e2000] [cursor=pointer]:
+                      - heading "Search by Bedroom Size" [level=3] [ref=f37e2005]
+                    - list [ref=f37e2009]:
+                      - listitem [ref=f37e2010]:
+                        - link "1 Bedroom Homes for Sale in Sandy Springs GA" [ref=f37e2012] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/1-bedrooms/"
+                      - listitem [ref=f37e2013]:
+                        - link "2 Bedroom Homes for Sale in Sandy Springs GA" [ref=f37e2015] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/2-bedrooms/"
+                      - listitem [ref=f37e2016]:
+                        - link "3 Bedroom Homes for Sale in Sandy Springs GA" [ref=f37e2018] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/3-bedrooms/"
+                      - listitem [ref=f37e2019]:
+                        - link "4 Bedroom Homes for Sale in Sandy Springs GA" [ref=f37e2021] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/4-bedrooms/"
+                      - listitem [ref=f37e2022]:
+                        - link "5 Bedroom Homes for Sale in Sandy Springs GA" [ref=f37e2024] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/5-bedrooms/"
+                  - generic [ref=f37e2026]:
+                    - button [ref=f37e2027] [cursor=pointer]:
+                      - heading "Homes by Price" [level=3] [ref=f37e2033]
+                    - list [ref=f37e2037]:
+                      - listitem [ref=f37e2038]:
+                        - link "Homes for Sale Under 100K in Sandy Springs GA" [ref=f37e2040] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/under-100000/"
+                      - listitem [ref=f37e2041]:
+                        - link "Homes for Sale Under 150K in Sandy Springs GA" [ref=f37e2043] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/under-150000/"
+                      - listitem [ref=f37e2044]:
+                        - link "Homes for Sale Under 200K in Sandy Springs GA" [ref=f37e2046] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/under-200000/"
+                      - listitem [ref=f37e2047]:
+                        - link "Homes for Sale Under 250K in Sandy Springs GA" [ref=f37e2049] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/under-250000/"
+                      - listitem [ref=f37e2050]:
+                        - link "Homes for Sale Under 300K in Sandy Springs GA" [ref=f37e2052] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/under-300000/"
+                      - listitem [ref=f37e2053]:
+                        - link "Homes for Sale Under 400K in Sandy Springs GA" [ref=f37e2055] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/under-400000/"
+                  - generic [ref=f37e2057]:
+                    - button [ref=f37e2058] [cursor=pointer]:
+                      - heading "Choose Homes by Amenity" [level=3] [ref=f37e2064]
+                    - list [ref=f37e2068]:
+                      - listitem [ref=f37e2069]:
+                        - link "Sandy Springs Luxury Homes for Sale" [ref=f37e2071] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/luxury-homes/"
+                      - listitem [ref=f37e2072]:
+                        - link "Sandy Springs Waterfront Homes for Sale" [ref=f37e2074] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/waterfront/"
+                  - generic [ref=f37e2076]:
+                    - button [ref=f37e2077] [cursor=pointer]:
+                      - heading "Select Property Type" [level=3] [ref=f37e2087]
+                    - list [ref=f37e2091]:
+                      - listitem [ref=f37e2092]:
+                        - link "Sandy Springs Single Family Homes for Sale" [ref=f37e2094] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/houses/"
+                      - listitem [ref=f37e2095]:
+                        - link "Sandy Springs Condos for Sale" [ref=f37e2097] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/condos/"
+                      - listitem [ref=f37e2098]:
+                        - link "Sandy Springs Short Sales Homes for Sale" [ref=f37e2100] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/short-sale/"
+                      - listitem [ref=f37e2101]:
+                        - link "Sandy Springs Townhomes for Sale" [ref=f37e2103] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/townhomes/"
+                      - listitem [ref=f37e2104]:
+                        - link "Sandy Springs Duplexes & Triplexes for Sale" [ref=f37e2106] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/duplex/"
+                      - listitem [ref=f37e2107]:
+                        - link "Sandy Springs Land for Sale" [ref=f37e2109] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/land/"
+                  - generic [ref=f37e2111]:
+                    - button [ref=f37e2112] [cursor=pointer]:
+                      - heading "Popular Searches in Sandy Springs GA" [level=3] [ref=f37e2118]
+                    - list [ref=f37e2122]:
+                      - listitem [ref=f37e2123]:
+                        - link "Newest Sandy Springs Real Estate Listings" [ref=f37e2125] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/newest/"
+                      - listitem [ref=f37e2126]:
+                        - link "Homes for Sale in Sandy Springs GA with 3D Home Virtual Tours" [ref=f37e2128] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/3d-home-virtual-tours/"
+                      - listitem [ref=f37e2129]:
+                        - link "No HOA Homes for Sale in Sandy Springs GA" [ref=f37e2131] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/no-hoa-fees/"
+                      - listitem [ref=f37e2132]:
+                        - link "Homes for Sale in Sandy Springs GA with Air Conditioning" [ref=f37e2134] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/with-air-conditioning/"
+                      - listitem [ref=f37e2135]:
+                        - link "Homes for Sale in Sandy Springs GA with Basement" [ref=f37e2137] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/with-basement/"
+                      - listitem [ref=f37e2138]:
+                        - link "Homes for Sale in Sandy Springs GA with Garage" [ref=f37e2140] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/with-garage/"
+                      - listitem [ref=f37e2141]:
+                        - link "Homes for Sale in Sandy Springs GA with Pool" [ref=f37e2143] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/with-pool/"
+                      - listitem [ref=f37e2144]:
+                        - link "Single Story Homes for Sale in Sandy Springs GA" [ref=f37e2146] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/single-story/"
+                      - listitem [ref=f37e2147]:
+                        - link "Sandy Springs Housing Market" [ref=f37e2149] [cursor=pointer]:
+                          - /url: "/home-values/13709/sandy-springs-ga/"
+                      - listitem [ref=f37e2150]:
+                        - link "Fulton County GA Zip Codes" [ref=f37e2152] [cursor=pointer]:
+                          - /url: "/browse/homes/ga/fulton-county/"
+                - generic [ref=f37e2153]:
+                  - heading "Explore Nearby & Average Home Values" [level=2] [ref=f37e2154]
+                  - generic [ref=f37e2156]:
+                    - button [ref=f37e2157] [cursor=pointer]:
+                      - heading "Nearby Sandy Springs City Homes" [level=3] [ref=f37e2164]
+                    - list [ref=f37e2168]:
+                      - listitem [ref=f37e2169]:
+                        - link "Atlanta Homes for Sale" [ref=f37e2171] [cursor=pointer]:
+                          - /url: "/atlanta-ga/"
+                        - generic [ref=f37e2172]: $373,428
+                      - listitem [ref=f37e2173]:
+                        - link "Marietta Homes for Sale" [ref=f37e2175] [cursor=pointer]:
+                          - /url: "/marietta-ga/"
+                        - generic [ref=f37e2176]: $462,528
+                      - listitem [ref=f37e2177]:
+                        - link "Roswell Homes for Sale" [ref=f37e2179] [cursor=pointer]:
+                          - /url: "/roswell-ga/"
+                        - generic [ref=f37e2180]: $642,159
+                      - listitem [ref=f37e2181]:
+                        - link "Alpharetta Homes for Sale" [ref=f37e2183] [cursor=pointer]:
+                          - /url: "/alpharetta-ga/"
+                        - generic [ref=f37e2184]: $702,299
+                      - listitem [ref=f37e2185]:
+                        - link "Smyrna Homes for Sale" [ref=f37e2187] [cursor=pointer]:
+                          - /url: "/smyrna-ga/"
+                        - generic [ref=f37e2188]: $433,603
+                      - listitem [ref=f37e2189]:
+                        - link "Johns Creek Homes for Sale" [ref=f37e2191] [cursor=pointer]:
+                          - /url: "/johns-creek-ga/"
+                        - generic [ref=f37e2192]: $680,475
+                      - listitem [ref=f37e2193]:
+                        - link "Norcross Homes for Sale" [ref=f37e2195] [cursor=pointer]:
+                          - /url: "/norcross-ga/"
+                        - generic [ref=f37e2196]: $316,792
+                      - listitem [ref=f37e2197]:
+                        - link "Brookhaven Homes for Sale" [ref=f37e2199] [cursor=pointer]:
+                          - /url: "/brookhaven-ga/"
+                        - generic [ref=f37e2200]: $740,545
+                      - listitem [ref=f37e2201]:
+                        - link "Dunwoody Homes for Sale" [ref=f37e2203] [cursor=pointer]:
+                          - /url: "/dunwoody-ga/"
+                        - generic [ref=f37e2204]: $661,681
+                      - listitem [ref=f37e2205]:
+                        - link "Peachtree Corners Homes for Sale" [ref=f37e2207] [cursor=pointer]:
+                          - /url: "/peachtree-corners-ga/"
+                        - generic [ref=f37e2208]: $525,538
+                      - listitem [ref=f37e2209]:
+                        - link "Tucker Homes for Sale" [ref=f37e2211] [cursor=pointer]:
+                          - /url: "/tucker-ga/"
+                        - generic [ref=f37e2212]: $377,237
+                      - listitem [ref=f37e2213]:
+                        - link "Mableton Homes for Sale" [ref=f37e2215] [cursor=pointer]:
+                          - /url: "/mableton-ga/"
+                        - generic [ref=f37e2216]: $343,711
+                      - listitem [ref=f37e2217]:
+                        - link "Chamblee Homes for Sale" [ref=f37e2219] [cursor=pointer]:
+                          - /url: "/chamblee-ga/"
+                        - generic [ref=f37e2220]: $468,256
+                      - listitem [ref=f37e2221]:
+                        - link "Clarkston Homes for Sale" [ref=f37e2223] [cursor=pointer]:
+                          - /url: "/clarkston-ga/"
+                        - generic [ref=f37e2224]: $256,314
+                      - listitem [ref=f37e2225]:
+                        - link "Vinings Homes for Sale" [ref=f37e2227] [cursor=pointer]:
+                          - /url: "/vinings-ga/"
+                        - generic [ref=f37e2228]: $475,929
+                      - listitem [ref=f37e2229]:
+                        - link "Doraville Homes for Sale" [ref=f37e2231] [cursor=pointer]:
+                          - /url: "/doraville-ga/"
+                        - generic [ref=f37e2232]: $357,882
+                      - listitem [ref=f37e2233]:
+                        - link "Avondale Estates Homes for Sale" [ref=f37e2235] [cursor=pointer]:
+                          - /url: "/avondale-estates-ga/"
+                        - generic [ref=f37e2236]: $517,329
+                      - listitem [ref=f37e2237]:
+                        - link "Berkeley Lake Homes for Sale" [ref=f37e2239] [cursor=pointer]:
+                          - /url: "/berkeley-lake-ga/"
+                        - generic [ref=f37e2240]: $742,192
+                      - listitem [ref=f37e2241]:
+                        - link "Scottdale Homes for Sale" [ref=f37e2243] [cursor=pointer]:
+                          - /url: "/scottdale-ga/"
+                        - generic [ref=f37e2244]: $319,591
+                  - generic [ref=f37e2246]:
+                    - button [ref=f37e2247] [cursor=pointer]:
+                      - heading "Sandy Springs Neighborhood Homes" [level=3] [ref=f37e2252]
+                    - list [ref=f37e2256]:
+                      - listitem [ref=f37e2257]:
+                        - link "High Point Homes for Sale" [ref=f37e2259] [cursor=pointer]:
+                          - /url: "/high-point-sandy-springs-ga/"
+                        - generic [ref=f37e2260]: $840,307
+                      - listitem [ref=f37e2261]:
+                        - link "North Springs Homes for Sale" [ref=f37e2263] [cursor=pointer]:
+                          - /url: "/north-springs-sandy-springs-ga/"
+                        - generic [ref=f37e2264]: $465,318
+                      - listitem [ref=f37e2265]:
+                        - link "Peachtree Dunwoody North Homes for Sale" [ref=f37e2267] [cursor=pointer]:
+                          - /url: "/peachtree-dunwoody-north-sandy-springs-ga/"
+                        - generic [ref=f37e2268]: $782,891
+                      - listitem [ref=f37e2269]:
+                        - link "Glenridge Forest-Hammond Hills Homes for Sale" [ref=f37e2271] [cursor=pointer]:
+                          - /url: "/glenridge-forest-hammond-hills-sandy-springs-ga/"
+                        - generic [ref=f37e2272]: $654,713
+                      - listitem [ref=f37e2273]:
+                        - link "Downtown Homes for Sale" [ref=f37e2275] [cursor=pointer]:
+                          - /url: "/downtown-sandy-springs-ga/"
+                        - generic [ref=f37e2276]: $533,464
+                      - listitem [ref=f37e2277]:
+                        - link "Mount Vernon Woods Homes for Sale" [ref=f37e2279] [cursor=pointer]:
+                          - /url: "/mount-vernon-woods-sandy-springs-ga/"
+                        - generic [ref=f37e2280]: $430,784
+                      - listitem [ref=f37e2281]:
+                        - link "Whispering Pines Homes for Sale" [ref=f37e2283] [cursor=pointer]:
+                          - /url: "/whispering-pines-sandy-springs-ga/"
+                        - generic [ref=f37e2284]: $558,751
+                      - listitem [ref=f37e2285]:
+                        - link "Aberdeen Forest Homes for Sale" [ref=f37e2287] [cursor=pointer]:
+                          - /url: "/aberdeen-forest-sandy-springs-ga/"
+                        - generic [ref=f37e2288]: $576,271
+                      - listitem [ref=f37e2289]:
+                        - link "Glenridge Homes for Sale" [ref=f37e2291] [cursor=pointer]:
+                          - /url: "/glenridge-sandy-springs-ga/"
+                        - generic [ref=f37e2292]: $326,955
+                      - listitem [ref=f37e2293]:
+                        - link "The Columns Homes for Sale" [ref=f37e2295] [cursor=pointer]:
+                          - /url: "/the-columns-marietta-ga/"
+                        - generic [ref=f37e2296]: $1,554,356
+                      - listitem [ref=f37e2297]:
+                        - link "Byrnwyck Homes for Sale" [ref=f37e2299] [cursor=pointer]:
+                          - /url: "/byrnwyck-brookhaven-ga/"
+                        - generic [ref=f37e2300]: $1,073,394
+                      - listitem [ref=f37e2301]:
+                        - link "Riverhill Homes for Sale" [ref=f37e2303] [cursor=pointer]:
+                          - /url: "/riverhill-marietta-ga/"
+                        - generic [ref=f37e2304]: $840,940
+                      - listitem [ref=f37e2305]:
+                        - link "Oak Forest Hills Homes for Sale" [ref=f37e2307] [cursor=pointer]:
+                          - /url: "/oak-forest-hills-brookhaven-ga/"
+                        - generic [ref=f37e2308]: $765,243
+                      - listitem [ref=f37e2309]:
+                        - link "Brooklawn Homes for Sale" [ref=f37e2311] [cursor=pointer]:
+                          - /url: "/brooklawn-brookhaven-ga/"
+                        - generic [ref=f37e2312]: $868,352
+                      - listitem [ref=f37e2313]:
+                        - link "Riverside Homes for Sale" [ref=f37e2315] [cursor=pointer]:
+                          - /url: "/riverside-sandy-springs-ga/"
+                        - generic [ref=f37e2316]: "-"
+                  - generic [ref=f37e2318]:
+                    - button [ref=f37e2319] [cursor=pointer]:
+                      - heading "Sandy Springs Homes by Zip Code" [level=3] [ref=f37e2325]
+                    - list [ref=f37e2329]:
+                      - listitem [ref=f37e2330]:
+                        - link "30062 Homes for Sale" [ref=f37e2332] [cursor=pointer]:
+                          - /url: "/marietta-ga-30062/"
+                        - generic [ref=f37e2333]: $543,333
+                      - listitem [ref=f37e2334]:
+                        - link "30067 Homes for Sale" [ref=f37e2336] [cursor=pointer]:
+                          - /url: "/marietta-ga-30067/"
+                        - generic [ref=f37e2337]: $395,508
+                      - listitem [ref=f37e2338]:
+                        - link "30319 Homes for Sale" [ref=f37e2340] [cursor=pointer]:
+                          - /url: "/atlanta-ga-30319/"
+                        - generic [ref=f37e2341]: $763,831
+                      - listitem [ref=f37e2342]:
+                        - link "30076 Homes for Sale" [ref=f37e2344] [cursor=pointer]:
+                          - /url: "/roswell-ga-30076/"
+                        - generic [ref=f37e2345]: $572,501
+                      - listitem [ref=f37e2346]:
+                        - link "30328 Homes for Sale" [ref=f37e2348] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga-30328/"
+                        - generic [ref=f37e2349]: $612,171
+                      - listitem [ref=f37e2350]:
+                        - link "30338 Homes for Sale" [ref=f37e2352] [cursor=pointer]:
+                          - /url: "/dunwoody-ga-30338/"
+                        - generic [ref=f37e2353]: $699,245
+                      - listitem [ref=f37e2354]:
+                        - link "30350 Homes for Sale" [ref=f37e2356] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga-30350/"
+                        - generic [ref=f37e2357]: $516,635
+                      - listitem [ref=f37e2358]:
+                        - link "30339 Homes for Sale" [ref=f37e2360] [cursor=pointer]:
+                          - /url: "/atlanta-ga-30339/"
+                        - generic [ref=f37e2361]: $459,812
+                      - listitem [ref=f37e2362]:
+                        - link "30341 Homes for Sale" [ref=f37e2364] [cursor=pointer]:
+                          - /url: "/atlanta-ga-30341/"
+                        - generic [ref=f37e2365]: $499,403
+                      - listitem [ref=f37e2366]:
+                        - link "30068 Homes for Sale" [ref=f37e2368] [cursor=pointer]:
+                          - /url: "/marietta-ga-30068/"
+                        - generic [ref=f37e2369]: $663,081
+                      - listitem [ref=f37e2370]:
+                        - link "30342 Homes for Sale" [ref=f37e2372] [cursor=pointer]:
+                          - /url: "/atlanta-ga-30342/"
+                        - generic [ref=f37e2373]: $841,748
+                      - listitem [ref=f37e2374]:
+                        - link "30340 Homes for Sale" [ref=f37e2376] [cursor=pointer]:
+                          - /url: "/atlanta-ga-30340/"
+                        - generic [ref=f37e2377]: $369,146
+                      - listitem [ref=f37e2378]:
+                        - link "30305 Homes for Sale" [ref=f37e2380] [cursor=pointer]:
+                          - /url: "/atlanta-ga-30305/"
+                        - generic [ref=f37e2381]: $690,083
+                      - listitem [ref=f37e2382]:
+                        - link "30345 Homes for Sale" [ref=f37e2384] [cursor=pointer]:
+                          - /url: "/atlanta-ga-30345/"
+                        - generic [ref=f37e2385]: $622,334
+                      - listitem [ref=f37e2386]:
+                        - link "30327 Homes for Sale" [ref=f37e2388] [cursor=pointer]:
+                          - /url: "/atlanta-ga-30327/"
+                        - generic [ref=f37e2389]: $1,538,051
+                      - listitem [ref=f37e2390]:
+                        - link "30360 Homes for Sale" [ref=f37e2392] [cursor=pointer]:
+                          - /url: "/dunwoody-ga-30360/"
+                        - generic [ref=f37e2393]: $491,043
+                      - listitem [ref=f37e2394]:
+                        - link "30326 Homes for Sale" [ref=f37e2396] [cursor=pointer]:
+                          - /url: "/atlanta-ga-30326/"
+                        - generic [ref=f37e2397]: $396,449
+                      - listitem [ref=f37e2398]:
+                        - link "30346 Homes for Sale" [ref=f37e2400] [cursor=pointer]:
+                          - /url: "/dunwoody-ga-30346/"
+                        - generic [ref=f37e2401]: $447,406
+                - generic [ref=f37e2403]:
+                  - button [ref=f37e2404] [cursor=pointer]:
+                    - heading "Estimate Your Home Sale Proceeds" [level=3] [ref=f37e2410]
+                  - list [ref=f37e2414]:
+                    - listitem [ref=f37e2415]:
+                      - link "Home Sale Calculator" [ref=f37e2417] [cursor=pointer]:
+                        - /url: "/home-sale-calculator/"
+                - generic [ref=f37e2419]:
+                  - button [ref=f37e2420] [cursor=pointer]:
+                    - heading "More to Explore in Sandy Springs GA" [level=3] [ref=f37e2426]
+                  - list [ref=f37e2430]:
+                    - listitem [ref=f37e2431]:
+                      - link "Homes for Sale Under $500K in Sandy Springs GA" [ref=f37e2433] [cursor=pointer]:
+                        - /url: "/sandy-springs-ga/under-500000/"
+                    - listitem [ref=f37e2434]:
+                      - link "Homes for Sale Under $600K in Sandy Springs GA" [ref=f37e2436] [cursor=pointer]:
+                        - /url: "/sandy-springs-ga/under-600000/"
+                    - listitem [ref=f37e2437]:
+                      - link "Homes for Sale Under $700K in Sandy Springs GA" [ref=f37e2439] [cursor=pointer]:
+                        - /url: "/sandy-springs-ga/under-700000/"
+                    - listitem [ref=f37e2440]:
+                      - link "Homes for Sale Under $800K in Sandy Springs GA" [ref=f37e2442] [cursor=pointer]:
+                        - /url: "/sandy-springs-ga/under-800000/"
+                    - listitem [ref=f37e2443]:
+                      - link "Homes for Sale Under $900K in Sandy Springs GA" [ref=f37e2445] [cursor=pointer]:
+                        - /url: "/sandy-springs-ga/under-900000/"
+                    - listitem [ref=f37e2446]:
+                      - link "Price Reduced Homes for Sale in Sandy Springs GA" [ref=f37e2448] [cursor=pointer]:
+                        - /url: "/sandy-springs-ga/price-reduced/"
+                    - listitem [ref=f37e2449]:
+                      - link "Sandy Springs GA Cheap Homes For Sale" [ref=f37e2451] [cursor=pointer]:
+                        - /url: "/sandy-springs-ga/cheap/"
+                - generic [ref=f37e2453]:
+                  - button [ref=f37e2454] [cursor=pointer]:
+                    - heading "Have You Considered Renting?" [level=3] [ref=f37e2460]
+                  - list [ref=f37e2464]:
+                    - listitem [ref=f37e2465]:
+                      - link "Sandy Springs Apartments for Rent" [ref=f37e2467] [cursor=pointer]:
+                        - /url: "/sandy-springs-ga/apartments/"
+                    - listitem [ref=f37e2468]:
+                      - link "Sandy Springs Luxury Apartments for Rent" [ref=f37e2470] [cursor=pointer]:
+                        - /url: "/sandy-springs-ga/luxury-apartments/"
+                    - listitem [ref=f37e2471]:
+                      - link "Sandy Springs Townhomes for Rent" [ref=f37e2473] [cursor=pointer]:
+                        - /url: "/sandy-springs-ga/rent-townhomes/"
+              - generic [ref=f37e2475]:
+                - paragraph [ref=f37e2476]:
+                  - strong [ref=f37e2477]: "Disclaimer:"
+                  - text: School attendance zone boundaries are supplied by Pitney Bowes and are subject to change. Check with the applicable school district prior to making a decision based on these boundaries.
+                - paragraph [ref=f37e2478]:
+                  - strong [ref=f37e2479]: "About the ratings:"
+                  - text: GreatSchools ratings are based on a comparison of test results for all schools in the state. It is designed to be a starting point to help parents make baseline comparisons, not the only factor in selecting the right school for your family.
+                  - link "Learn more" [ref=f37e2480] [cursor=pointer]:
+                    - /url: https://www.greatschools.org/gk/ratings/
+              - contentinfo [ref=f37e2483]:
+                - navigation [ref=f37e2485]:
+                  - list [ref=f37e2486]:
+                    - listitem [ref=f37e2487]:
+                      - link "About" [ref=f37e2488] [cursor=pointer]:
+                        - /url: "/z/corp/about/"
+                    - listitem [ref=f37e2489]:
+                      - link "Zestimates" [ref=f37e2490] [cursor=pointer]:
+                        - /url: "/zestimate/"
+                    - listitem [ref=f37e2491]:
+                      - link "News" [ref=f37e2492] [cursor=pointer]:
+                        - /url: "/news/"
+                    - listitem [ref=f37e2493]:
+                      - link "Research" [ref=f37e2494] [cursor=pointer]:
+                        - /url: "/research/"
+                    - listitem [ref=f37e2495]:
+                      - link "Careers" [ref=f37e2496] [cursor=pointer]:
+                        - /url: "/careers/"
+                    - listitem [ref=f37e2497]:
+                      - link "Applicant Privacy Notice" [ref=f37e2498] [cursor=pointer]:
+                        - /url: "/careers/global-applicant-privacy-notice/"
+                    - listitem [ref=f37e2499]:
+                      - link "Help" [ref=f37e2500] [cursor=pointer]:
+                        - /url: https://www.zillow.help/
+                    - listitem [ref=f37e2501]:
+                      - link "Advertise" [ref=f37e2502] [cursor=pointer]:
+                        - /url: "/partners/advertise/"
+                    - listitem [ref=f37e2503]:
+                      - link "Fair Housing Guide" [ref=f37e2504] [cursor=pointer]:
+                        - /url: "/rentals-network/fair-housing-guide/"
+                    - listitem [ref=f37e2505]:
+                      - link "Advocacy" [ref=f37e2506] [cursor=pointer]:
+                        - /url: "/news/advocacy/"
+                    - listitem [ref=f37e2507]:
+                      - link "Terms of use" [ref=f37e2508] [cursor=pointer]:
+                        - /url: "/corporate/terms-of-use/"
+                    - listitem [ref=f37e2509]:
+                      - link "Privacy Notice" [ref=f37e2510] [cursor=pointer]:
+                        - /url: "/corporate/zg-privacy-notice/"
+                    - listitem [ref=f37e2511]:
+                      - link "Ad Choices" [ref=f37e2512] [cursor=pointer]:
+                        - /url: https://www.zillowgroup.com/zg-privacy-policy/#third-party
+                    - listitem [ref=f37e2513]:
+                      - link "Cookie Preference" [ref=f37e2514] [cursor=pointer]:
+                        - /url: javascript:;
+                    - listitem [ref=f37e2515]:
+                      - link "Learn" [ref=f37e2516] [cursor=pointer]:
+                        - /url: "/learn/"
+                    - listitem [ref=f37e2517]:
+                      - link "AI" [ref=f37e2518] [cursor=pointer]:
+                        - /url: "/tech/"
+                    - listitem [ref=f37e2519]:
+                      - link "Mobile Apps" [ref=f37e2520] [cursor=pointer]:
+                        - /url: "/buy/app-download/"
+                  - list [ref=f37e2521]:
+                    - listitem [ref=f37e2522]:
+                      - link "Trulia" [ref=f37e2523] [cursor=pointer]:
+                        - /url: https://www.trulia.com/
+                    - listitem [ref=f37e2524]:
+                      - link "StreetEasy" [ref=f37e2525] [cursor=pointer]:
+                        - /url: https://streeteasy.com/
+                    - listitem [ref=f37e2526]:
+                      - link "HotPads" [ref=f37e2527] [cursor=pointer]:
+                        - /url: https://hotpads.com/
+                    - listitem [ref=f37e2528]:
+                      - link "Out East" [ref=f37e2529] [cursor=pointer]:
+                        - /url: https://outeast.com/
+                  - link "Do not sell or share my personal information" [ref=f37e2531] [cursor=pointer]:
+                    - /url: https://privacy.zillowgroup.com/cookie
+                    - text: Do Not Sell or Share My Personal Information
+                    - generic [aria-hidden] [ref=f37e2532]: →
+                - generic [ref=f37e2533]:
+                  - paragraph [ref=f37e2535]:
+                    - text: Zillow Group is committed to ensuring digital accessibility for individuals with disabilities. We are continuously working to improve the accessibility of our web experience for everyone, and we welcome feedback and accommodation requests. If you wish to report an issue or seek an accommodation, please
+                    - link "let us know" [ref=f37e2536] [cursor=pointer]:
+                      - /url: https://www.zillow.help/contact-us
+                    - text: .
+                  - paragraph [ref=f37e2538]:
+                    - link "Affiliated Business Arrangement Disclosure" [ref=f37e2539] [cursor=pointer]:
+                      - /url: "/affiliated-business-arrangement-disclosure/"
+                    - text: Zillow, Inc. holds real estate brokerage
+                    - link "licenses" [ref=f37e2540] [cursor=pointer]:
+                      - /url: "/c/info/real-estate-licenses/"
+                    - text: in multiple states. Zillow (Canada), Inc. holds real estate brokerage
+                    - link "licenses" [ref=f37e2541] [cursor=pointer]:
+                      - /url: "/c/info/real-estate-licenses/"
+                    - text: "in multiple provinces.All mortgage lending products and information provided by Zillow Home Loans, LLC, NMLS #10287."
+                    - link "NMLS Consumer Access" [ref=f37e2542] [cursor=pointer]:
+                      - /url: https://www.nmlsconsumeraccess.org/
+                    - text: Licensed Mortgage Banker, N.Y.S. Department of Financial Services2600 Michelson Drive, Suite 1201, Irvine, CA 92612 | Equal Housing Lender |
+                    - link "Licensing Information" [ref=f37e2543] [cursor=pointer]:
+                      - /url: "/homeloans/licensing/"
+                    - link "§ 442-H New York Standard Operating Procedures" [ref=f37e2544] [cursor=pointer]:
+                      - /url: https://www.zillowstatic.com/s3/pfs/static/SOP_NYS_10-4-23.pdf
+                    - link "§ New York Fair Housing Notice" [ref=f37e2545] [cursor=pointer]:
+                      - /url: https://www.zillowstatic.com/s3/pfs/static/fairhousingnotice_10-4-23.pdf
+                    - text: "TREC:"
+                    - link "Information about brokerage services" [ref=f37e2546] [cursor=pointer]:
+                      - /url: https://delivery.digitallibrary.zillowgroup.com/public/TRECNO.IABS1-1INFORMATIONABOUTBROKERAGESERVICES_pdf_Original.pdf
+                    - text: ","
+                    - link "Consumer protection notice" [ref=f37e2547] [cursor=pointer]:
+                      - /url: https://www.trec.texas.gov/forms/consumer-protection-notice
+                    - text: "California DRE #1522444"
+                    - link "Contact Zillow, Inc. Brokerage" [ref=f37e2548] [cursor=pointer]:
+                      - /url: "/c/info/contact-us/"
+                  - paragraph [ref=f37e2550]: For listings in Canada, the trademarks REALTOR®, REALTORS®, and the REALTOR® logo are controlled by The Canadian Real Estate Association (CREA) and identify real estate professionals who are members of CREA. The trademarks MLS®, Multiple Listing Service® and the associated logos are owned by CREA and identify the quality of services provided by real estate professionals who are members of CREA. Used under license.
+                  - list [ref=f37e2551]:
+                    - listitem [ref=f37e2552]:
+                      - link "Download on the App Store" [ref=f37e2553] [cursor=pointer]:
+                        - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_ios-download
+                        - img "App store logo" [ref=f37e2554]
+                    - listitem [ref=f37e2555]:
+                      - link "Get it on Google play" [ref=f37e2556] [cursor=pointer]:
+                        - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_android-download
+                        - img "Google play logo" [ref=f37e2557]
+                  - list [ref=f37e2558]:
+                    - listitem [ref=f37e2559]:
+                      - link "Zillow.com homepage" [ref=f37e2560] [cursor=pointer]:
+                        - /url: /
+                        - img "Zillow logo" [ref=f37e2561]
+                    - listitem [ref=f37e2562]:
+                      - generic [ref=f37e2563]:
+                        - text: "Follow us:"
+                        - link "Visit us on Facebook" [ref=f37e2564] [cursor=pointer]:
+                          - /url: https://www.facebook.com/Zillow
+                          - generic [ref=f37e2568]: Visit us on facebook
+                        - link "Visit us on Instagram" [ref=f37e2569] [cursor=pointer]:
+                          - /url: https://www.instagram.com/zillow/
+                          - generic [ref=f37e2576]: Visit us on instagram
+                        - link "Visit us on TikTok" [ref=f37e2577] [cursor=pointer]:
+                          - /url: https://www.tiktok.com/@zillow
+                          - generic [ref=f37e2581]: Visit us on tiktok
+                    - listitem [ref=f37e2582]:
+                      - generic [ref=f37e2583]: © 2006 to 2026 Zillow
+                      - generic [aria-hidden] [ref=f37e2584]: © 2006-2026 Zillow
+                      - link "Equal Housing Opportunity" [ref=f37e2586] [cursor=pointer]:
+                        - /url: https://www.hud.gov/program_offices/fair_housing_equal_opp
+                - img "Footer art" [ref=f37e2594]
+            - region "map" [ref=f37e2595]
+    - generic [ref=f37e2619]:
+      - link "Search" [ref=f37e2620] [cursor=pointer]:
+        - /url: /homes
+      - link "Updates" [ref=f37e2627] [cursor=pointer]:
+        - /url: "/login/updates/"
+      - link "Favorites" [ref=f37e2634] [cursor=pointer]:
+        - /url: "/login/favorites/"
+      - link "Plan" [ref=f37e2641] [cursor=pointer]:
+        - /url: /plan
+      - link "Inbox" [ref=f37e2648] [cursor=pointer]:
+        - /url: "/login/inbox/"
+  - generic:
+    - list
+  - alert [ref=f37e2655]
+  - generic:
+    - list
+  - generic:
+    - list

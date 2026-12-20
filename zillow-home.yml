@@ -1,0 +1,940 @@
+- generic [ref=f43e1]:
+  - generic [ref=f43e5]:
+    - generic [ref=f43e6]:
+      - generic [ref=f43e9]:
+        - link [ref=f43e10] [cursor=pointer]:
+          - /url: "#skip-topnav-target"
+          - generic [ref=f43e11]: Skip main navigation
+        - banner [ref=f43e12]:
+          - navigation [ref=f43e13]:
+            - link [ref=f43e15] [cursor=pointer]:
+              - /url: /
+            - generic [ref=f43e17]:
+              - list [ref=f43e18]:
+                - listitem [ref=f43e19]:
+                  - link [ref=f43e20] [cursor=pointer]:
+                    - /url: "/homes/for_sale/"
+                    - generic [ref=f43e21]: Buy
+                - listitem [ref=f43e22]:
+                  - link [ref=f43e23] [cursor=pointer]:
+                    - /url: "/homes/for_rent/"
+                    - generic [ref=f43e24]: Rent
+                - listitem [ref=f43e25]:
+                  - link [ref=f43e26] [cursor=pointer]:
+                    - /url: "/sell/"
+                    - generic [ref=f43e27]: Sell
+                - listitem [ref=f43e28]:
+                  - link [ref=f43e29] [cursor=pointer]:
+                    - /url: "/homeloans/"
+                    - generic [ref=f43e30]: Get a mortgage
+                - listitem [ref=f43e31]:
+                  - link [ref=f43e32] [cursor=pointer]:
+                    - /url: "/professionals/real-estate-agent-reviews/"
+                    - generic [ref=f43e33]: Find an agent
+              - list [ref=f43e34]:
+                - listitem [ref=f43e35]:
+                  - link [ref=f43e36] [cursor=pointer]:
+                    - /url: /rental-manager/?source=topnav&itc=postbutton_sitenav
+                    - generic [ref=f43e37]: Manage rentals
+                - listitem [ref=f43e38]:
+                  - link [ref=f43e39] [cursor=pointer]:
+                    - /url: "/partners/advertise/"
+                    - generic [ref=f43e40]: Advertise
+              - list [ref=f43e41]:
+                - listitem [ref=f43e42]:
+                  - link [ref=f43e43] [cursor=pointer]:
+                    - /url: https://www.zillow.help/
+                    - generic [ref=f43e44]: Get help
+              - list [ref=f43e45]:
+                - listitem [ref=f43e46]:
+                  - link [ref=f43e47] [cursor=pointer]:
+                    - /url: /auth/user/login?login_mode=redirect&entry_point=topnav
+                    - button [ref=f43e48]: Sign in
+      - region [ref=f43e55]:
+        - button [ref=f43e56] [cursor=pointer]
+        - generic [ref=f43e59]:
+          - generic [ref=f43e61]:
+            - navigation [ref=f43e62]:
+              - link [ref=f43e65] [cursor=pointer]:
+                - /url: "/marietta-ga/"
+                - generic [ref=f43e68]: Back to search
+              - generic [ref=f43e83]:
+                - button [ref=f43e84]:
+                  - button [ref=f43e85] [cursor=pointer]:
+                    - generic [ref=f43e88]: Save
+                - button [ref=f43e90] [cursor=pointer]:
+                  - generic [ref=f43e94]: Share
+                - button [ref=f43e96] [cursor=pointer]:
+                  - generic [ref=f43e99]: More
+            - tablist [ref=f43e102]:
+              - tab [selected] [ref=f43e103] [cursor=pointer]:
+                - generic [ref=f43e104]: Home value
+              - tab [ref=f43e105] [cursor=pointer]:
+                - generic [ref=f43e106]: Cost calculator
+              - tab [ref=f43e107] [cursor=pointer]:
+                - generic [ref=f43e108]: Home details
+              - tab [ref=f43e109] [cursor=pointer]:
+                - generic [ref=f43e110]: Neighborhood
+          - generic [ref=f43e115]:
+            - generic [ref=f43e116]: Off market
+            - generic [ref=f43e122]: Street View
+            - list [ref=f43e128]:
+              - listitem [ref=f43e129] [cursor=pointer]:
+                - button [ref=f43e131]
+          - generic [ref=f43e136]:
+            - generic [ref=f43e139]:
+              - generic [ref=f43e144]:
+                - strong [ref=f43e154] [cursor=pointer]:
+                  - text: Zestimate
+                  - superscript [ref=f43e155]: ®
+                - generic [ref=f43e156]:
+                  - generic [ref=f43e157]:
+                    - generic [ref=f43e158]: $947,300
+                    - heading [level=1] [ref=f43e163]: 962 Glenverness Dr, Marietta, GA 30068
+                  - list [ref=f43e165]:
+                    - listitem [ref=f43e166]:
+                      - generic [ref=f43e167]:
+                        - generic [ref=f43e168]: "4"
+                        - generic [ref=f43e169]: beds
+                    - listitem [ref=f43e170]:
+                      - button [ref=f43e171] [cursor=pointer]:
+                        - generic [ref=f43e172]:
+                          - generic [ref=f43e173]: "4"
+                          - generic [ref=f43e174]: baths
+                    - listitem [ref=f43e175]:
+                      - generic [ref=f43e176]:
+                        - generic [ref=f43e177]: 4,774
+                        - generic [ref=f43e178]: sqft
+              - generic [ref=f43e183]:
+                - generic [ref=f43e184]:
+                  - generic [ref=f43e185]: "Est. refi payment:"
+                  - text: $5,921/mo
+                - link [ref=f43e187] [cursor=pointer]:
+                  - /url: /mortgages/#/landing&loanType=refinance&zipCode=30068&propertyValue=947300&propertyType=SingleFamilyHome&source=Z_NotForSaleHDP_Main&hdpSource=NFS_HDP
+                  - generic [ref=f43e190]: Refinance your loan
+              - list [ref=f43e194]:
+                - listitem [ref=f43e195]:
+                  - generic [ref=f43e198]: SingleFamily
+                - listitem [ref=f43e199]:
+                  - generic [ref=f43e202]: Built in 1994
+                - listitem [ref=f43e203]:
+                  - generic [ref=f43e206]: 0.45 Acres Lot
+                - listitem [ref=f43e207]:
+                  - generic [ref=f43e212]:
+                    - text: $947,300 Zestimate
+                    - superscript [ref=f43e213]: ®
+                - listitem [ref=f43e214]:
+                  - generic [ref=f43e218]: $198/sqft
+                - listitem [ref=f43e219]:
+                  - generic [ref=f43e224]:
+                    - text: $5,469 Rent Zestimate
+                    - superscript [ref=f43e225]: ®
+              - generic [ref=f43e228]:
+                - separator [ref=f43e229]
+                - heading [level=2] [ref=f43e230]: Home value
+                - generic [ref=f43e231]:
+                  - generic [ref=f43e232]:
+                    - generic [ref=f43e236]:
+                      - button [ref=f43e237] [cursor=pointer]:
+                        - paragraph [ref=f43e238]:
+                          - text: Zestimate
+                          - superscript [ref=f43e239]: ®
+                      - paragraph [ref=f43e240]: $947,300
+                    - generic [ref=f43e244]:
+                      - button [ref=f43e245] [cursor=pointer]:
+                        - paragraph [ref=f43e246]: Estimated sales range
+                      - paragraph [ref=f43e247]: $881,000 - $1.01M
+                    - generic [ref=f43e251]:
+                      - button [ref=f43e252] [cursor=pointer]:
+                        - paragraph [ref=f43e253]:
+                          - text: Rent Zestimate
+                          - superscript [ref=f43e254]: ®
+                      - paragraph [ref=f43e255]: $5,469/mo
+                  - generic [ref=f43e257]:
+                    - generic [ref=f43e258]:
+                      - text: Help make your
+                      - generic [ref=f43e259]:
+                        - text: Zestimate
+                        - superscript [ref=f43e260]: ®
+                      - text: more accurate
+                    - link [ref=f43e261] [cursor=pointer]:
+                      - /url: /claiming/ClaimProperty.htm?cid=1797709726873&zpid=14227640&entry=CorrectFacts&section=HomeFacts&action=EditHomeFacts
+                      - generic [ref=f43e262]: Edit home facts
+                  - generic [ref=f43e263]:
+                    - generic [ref=f43e264]:
+                      - generic [ref=f43e266]:
+                        - generic [ref=f43e267]:
+                          - text: Zestimate
+                          - superscript [ref=f43e268]: ®
+                          - text: history
+                        - button [ref=f43e270] [cursor=pointer]:
+                          - generic [ref=f43e271]: Table view
+                      - strong [ref=f43e273]: +50% in last 10 years
+                    - tablist [ref=f43e276]:
+                      - tab [selected] [ref=f43e277] [cursor=pointer]:
+                        - generic [ref=f43e281]: Home values
+                      - tab [ref=f43e282] [cursor=pointer]:
+                        - generic [ref=f43e286]: Rent Zestimate
+                      - tab [ref=f43e287] [cursor=pointer]:
+                        - generic [ref=f43e291]: Tax paid
+                    - generic [ref=f43e293]:
+                      - paragraph [ref=f43e296]: $943.8K
+                      - img [ref=f43e297]:
+                        - generic [ref=f43e299]:
+                          - generic [ref=f43e300]: "2018"
+                          - generic [ref=f43e302]: "2020"
+                          - generic [ref=f43e304]: "2022"
+                          - generic [ref=f43e306]: "2024"
+                          - generic [ref=f43e308]: "2026"
+                        - generic [ref=f43e310]:
+                          - generic [ref=f43e311]: $600K
+                          - generic [ref=f43e313]: $700K
+                          - generic [ref=f43e315]: $800K
+                          - generic [ref=f43e317]: $900K
+                          - generic [ref=f43e319]: $1M
+                          - generic [ref=f43e321]: $1.1M
+                  - button [ref=f43e335] [cursor=pointer]:
+                    - generic [ref=f43e336]: Table view
+              - generic [ref=f43e343]:
+                - heading [level=3] [ref=f43e344]: Market insights for 30068
+                - generic [ref=f43e345]:
+                  - generic [ref=f43e347]:
+                    - generic [ref=f43e348]:
+                      - generic [ref=f43e349]: Strong buyer market
+                      - img [aria-hidden] [ref=f43e350] [cursor=pointer]
+                    - generic [ref=f43e353]:
+                      - generic [ref=f43e354]: "34"
+                      - generic [ref=f43e355]: /100
+                    - text: Market index
+                    - meter [ref=f43e356]
+                    - generic [ref=f43e363]:
+                      - generic [ref=f43e364]: Buyers market
+                      - generic [ref=f43e365]: Sellers market
+                  - generic [ref=f43e367]:
+                    - generic [ref=f43e368]:
+                      - generic [ref=f43e369]: "-1.2%"
+                      - generic [ref=f43e370]: 1-year price forecast
+                    - generic [ref=f43e371]:
+                      - generic [ref=f43e372]: N/A
+                      - generic [ref=f43e373]: Median days to pending
+                    - generic [ref=f43e374]:
+                      - generic [ref=f43e375]: "34"
+                      - generic [ref=f43e376]: New listings in the last 30 days
+                    - generic [ref=f43e377]:
+                      - generic [ref=f43e378]: "134"
+                      - generic [ref=f43e379]: Active listings for sale
+                - button [ref=f43e382] [cursor=pointer]:
+                  - generic [ref=f43e383]: Explore selling options
+              - generic [ref=f43e392]:
+                - generic [ref=f43e393]:
+                  - generic [ref=f43e394]: Listing agent matches for 30068
+                  - generic [ref=f43e396]:
+                    - button [disabled] [ref=f43e397]:
+                      - generic [ref=f43e398]: Previous items
+                    - button [ref=f43e401] [cursor=pointer]:
+                      - generic [ref=f43e402]: Next items
+                - generic [ref=f43e409]:
+                  - text: These agent
+                  - button [ref=f43e410] [cursor=pointer]: matches
+                  - text: are featured based on their recent sales in this area.
+                - list [ref=f43e411]:
+                  - listitem [ref=f43e412]:
+                    - button [ref=f43e413] [cursor=pointer]:
+                      - generic [ref=f43e418]:
+                        - generic [ref=f43e419]:
+                          - generic [ref=f43e420]: John Woodtke
+                          - generic [ref=f43e422]:
+                            - generic [ref=f43e423]: "5.0"
+                            - generic [ref=f43e426]: (303)
+                        - generic [ref=f43e427]: Atlanta Communities
+                        - generic [ref=f43e428]:
+                          - generic [ref=f43e429]: "36"
+                          - generic [ref=f43e430]: recent sales
+                        - generic [ref=f43e431]:
+                          - generic [ref=f43e432]: "6"
+                          - generic [ref=f43e433]: sales near you
+                  - listitem [ref=f43e434]:
+                    - button [ref=f43e435] [cursor=pointer]:
+                      - generic [ref=f43e440]:
+                        - generic [ref=f43e441]:
+                          - generic [ref=f43e442]: Sally Cohen
+                          - generic [ref=f43e444]:
+                            - generic [ref=f43e445]: "5.0"
+                            - generic [ref=f43e448]: (51)
+                        - generic [ref=f43e449]: Hester & Associates LLC
+                        - generic [ref=f43e450]:
+                          - generic [ref=f43e451]: "4"
+                          - generic [ref=f43e452]: recent sales
+                        - generic [ref=f43e453]:
+                          - generic [ref=f43e454]: "3"
+                          - generic [ref=f43e455]: sales near you
+                  - listitem [ref=f43e456]:
+                    - button [ref=f43e457] [cursor=pointer]:
+                      - generic [ref=f43e462]:
+                        - generic [ref=f43e463]:
+                          - generic [ref=f43e464]: Lisa Lewis
+                          - generic [ref=f43e466]:
+                            - generic [ref=f43e467]: "4.8"
+                            - generic [ref=f43e470]: (25)
+                        - generic [ref=f43e471]: C21 Results
+                        - generic [ref=f43e472]:
+                          - generic [ref=f43e473]: "7"
+                          - generic [ref=f43e474]: recent sales
+                        - generic [ref=f43e475]:
+                          - generic [ref=f43e476]: "3"
+                          - generic [ref=f43e477]: sales near you
+              - group [ref=f43e482]:
+                - generic [ref=f43e483]:
+                  - generic [ref=f43e484]:
+                    - generic [ref=f43e485]: Estimated net proceeds
+                    - generic [ref=f43e486]: $651,083
+                  - generic [ref=f43e487]:
+                    - generic [ref=f43e488]:
+                      - generic [ref=f43e489]: Est. selling price of your home
+                      - textbox [ref=f43e491]: $947,300
+                    - slider [ref=f43e494]
+                  - generic [ref=f43e495]:
+                    - generic [ref=f43e496]:
+                      - generic [ref=f43e498]:
+                        - generic [ref=f43e499]: Est. remaining mortgage
+                        - button [aria-hidden] [ref=f43e500] [cursor=pointer]
+                      - textbox [ref=f43e504]: $217,499
+                    - slider [ref=f43e507]
+                  - separator [ref=f43e508]
+                  - generic [ref=f43e510] [cursor=pointer]:
+                    - generic [ref=f43e511]:
+                      - generic [ref=f43e512]: Est. prep & repair costs
+                      - button [aria-hidden] [ref=f43e513]
+                    - generic [ref=f43e516]: $6,000
+                  - separator [ref=f43e521]
+                  - generic [ref=f43e523] [cursor=pointer]:
+                    - generic [ref=f43e524]:
+                      - generic [ref=f43e525]: Est. closing costs
+                      - button [aria-hidden] [ref=f43e526]
+                    - generic [ref=f43e529]: $72,718
+                  - separator [ref=f43e534]
+                  - generic [ref=f43e535]:
+                    - generic [ref=f43e536]: Est. total selling costs (8%)
+                    - generic [ref=f43e537]: $78,718
+                - generic [ref=f43e538]: All calculations are estimates and provided for informational purposes only. Actual amounts may vary.
+              - generic [ref=f43e541]:
+                - generic [ref=f43e550]:
+                  - generic [ref=f43e551]:
+                    - generic [ref=f43e552]:
+                      - heading [level=2] [ref=f43e553]: Comparable homes
+                      - paragraph [ref=f43e554]: These are recently sold homes with similar features to this home, such as bedrooms, bathrooms, location, and square footage.
+                    - generic [ref=f43e555]:
+                      - button [disabled] [ref=f43e556]:
+                        - generic [ref=f43e557]: Previous items
+                      - button [ref=f43e560] [cursor=pointer]:
+                        - generic [ref=f43e561]: Next items
+                  - list [ref=f43e564]:
+                    - listitem [ref=f43e565]:
+                      - link [ref=f43e566] [cursor=pointer]:
+                        - /url: "/homedetails/1236-Riversound-Ct-Marietta-GA-30068/14227771_zpid/"
+                        - group [ref=f43e569]:
+                          - generic [ref=f43e570]:
+                            - generic [ref=f43e571]: $870,000
+                            - generic [ref=f43e576]:
+                              - generic [ref=f43e577]:
+                                - generic [ref=f43e578]: "4"
+                                - text: bd
+                              - separator [ref=f43e580]
+                              - generic [ref=f43e581]:
+                                - generic [ref=f43e582]: "4"
+                                - text: ba
+                              - separator [ref=f43e584]
+                              - generic [ref=f43e585]:
+                                - generic [ref=f43e586]: 4.2k
+                                - text: sqft
+                            - generic [ref=f43e588]: 1236 Riversound Ct, Marietta, GA 30068
+                            - generic [ref=f43e590]: Closed
+                          - button [ref=f43e596]:
+                            - generic [ref=f43e597]: Save
+                          - generic [ref=f43e607]: "MLS ID #10824656, Alison Belknap, Compass. GAMLS"
+                    - listitem [ref=f43e608]:
+                      - link [ref=f43e609] [cursor=pointer]:
+                        - /url: "/homedetails/801-Bedford-Oaks-Dr-Marietta-GA-30068/14226395_zpid/"
+                        - group [ref=f43e612]:
+                          - generic [ref=f43e613]:
+                            - generic [ref=f43e614]: $845,000
+                            - generic [ref=f43e619]:
+                              - generic [ref=f43e620]:
+                                - generic [ref=f43e621]: "4"
+                                - text: bd
+                              - separator [ref=f43e623]
+                              - generic [ref=f43e624]:
+                                - generic [ref=f43e625]: "4"
+                                - text: ba
+                              - separator [ref=f43e627]
+                              - generic [ref=f43e628]:
+                                - generic [ref=f43e629]: 4.1k
+                                - text: sqft
+                            - generic [ref=f43e631]: 801 Bedford Oaks Dr, Marietta, GA 30068
+                            - generic [ref=f43e633]: Sold
+                          - button [ref=f43e639]:
+                            - generic [ref=f43e640]: Save
+                          - generic [ref=f43e650]: "MLS ID #7790098, Kerri Levitt, Atlanta Fine Homes Sotheby's International. FMLS GA"
+                    - listitem [ref=f43e651]:
+                      - link [ref=f43e652] [cursor=pointer]:
+                        - /url: "/homedetails/907-Forest-Pond-Dr-Marietta-GA-30068/14227490_zpid/"
+                        - group [ref=f43e655]:
+                          - generic [ref=f43e656]:
+                            - generic [ref=f43e657]: $855,000
+                            - generic [ref=f43e662]:
+                              - generic [ref=f43e663]:
+                                - generic [ref=f43e664]: "5"
+                                - text: bd
+                              - separator [ref=f43e666]
+                              - generic [ref=f43e667]:
+                                - generic [ref=f43e668]: "4"
+                                - text: ba
+                              - separator [ref=f43e670]
+                              - generic [ref=f43e671]:
+                                - generic [ref=f43e672]: 4.2k
+                                - text: sqft
+                            - generic [ref=f43e674]: 907 Forest Pond Dr, Marietta, GA 30068
+                            - generic [ref=f43e676]: Closed
+                          - button [ref=f43e682]:
+                            - generic [ref=f43e683]: Save
+                          - generic [ref=f43e693]: "MLS ID #10856851, Shelley Cheever, Keller Williams Realty Atlanta North. GAMLS"
+                    - listitem [ref=f43e694]:
+                      - link [ref=f43e695] [cursor=pointer]:
+                        - /url: "/homedetails/5128-Sandlewood-Ct-Marietta-GA-30068/14226520_zpid/"
+                        - group [ref=f43e698]:
+                          - generic [ref=f43e699]:
+                            - generic [ref=f43e700]: $958,500
+                            - generic [ref=f43e705]:
+                              - generic [ref=f43e706]:
+                                - generic [ref=f43e707]: "4"
+                                - text: bd
+                              - separator [ref=f43e709]
+                              - generic [ref=f43e710]:
+                                - generic [ref=f43e711]: "3"
+                                - text: ba
+                              - separator [ref=f43e713]
+                              - generic [ref=f43e714]:
+                                - generic [ref=f43e715]: 3.5k
+                                - text: sqft
+                            - generic [ref=f43e717]: 5128 Sandlewood Ct, Marietta, GA 30068
+                            - generic [ref=f43e719]: Sold
+                          - button [ref=f43e725]:
+                            - generic [ref=f43e726]: Save
+                    - listitem [ref=f43e733]:
+                      - link [ref=f43e734] [cursor=pointer]:
+                        - /url: "/homedetails/1346-Waterford-Green-Dr-Marietta-GA-30068/14228222_zpid/"
+                        - group [ref=f43e737]:
+                          - generic [ref=f43e738]:
+                            - generic [ref=f43e739]: $1,020,000
+                            - generic [ref=f43e744]:
+                              - generic [ref=f43e745]:
+                                - generic [ref=f43e746]: "5"
+                                - text: bd
+                              - separator [ref=f43e748]
+                              - generic [ref=f43e749]:
+                                - generic [ref=f43e750]: "5"
+                                - text: ba
+                              - separator [ref=f43e752]
+                              - generic [ref=f43e753]:
+                                - generic [ref=f43e754]: 5.2k
+                                - text: sqft
+                            - generic [ref=f43e756]: 1346 Waterford Green Dr, Marietta, GA 30068
+                            - generic [ref=f43e758]: Sold
+                          - button [ref=f43e764]:
+                            - generic [ref=f43e765]: Save
+                - generic [ref=f43e773]:
+                  - generic [ref=f43e774]: Comparative value
+                  - paragraph [ref=f43e775]: Here's how this home's value estimate compares to similar homes nearby.
+                  - generic [ref=f43e776]:
+                    - generic [ref=f43e783]: "1"
+                    - generic [ref=f43e786]: "2"
+                    - generic [ref=f43e789]: "3"
+                    - generic [ref=f43e792]: "4"
+                    - generic [ref=f43e795]: "5"
+                  - generic [ref=f43e798]:
+                    - generic [ref=f43e799]: $800k
+                    - generic [ref=f43e800]: $925k
+                    - generic [ref=f43e801]: $1.05m
+                - separator [ref=f43e802]
+              - generic [ref=f43e807]:
+                - heading [level=2] [ref=f43e808]: Owner options
+                - generic [ref=f43e809]:
+                  - generic [ref=f43e810]:
+                    - generic [ref=f43e814]:
+                      - generic [ref=f43e815]: List your home for rent
+                      - paragraph [ref=f43e819]: Find your next renter with Zillow Rental Manager. Plus, with online applications, you can quickly screen prospective tenants – for free.
+                      - link [ref=f43e820] [cursor=pointer]:
+                        - /url: /rental-manager/?itc=NFSHDP_Rent
+                        - generic [ref=f43e821]: Learn more
+                    - generic [ref=f43e822]:
+                      - paragraph [ref=f43e823]: $5,469/mo
+                      - paragraph [ref=f43e824]:
+                        - generic [ref=f43e825]:
+                          - text: Rent Zestimate
+                          - superscript [ref=f43e826]: ®
+                  - generic [ref=f43e827]:
+                    - generic [ref=f43e831]:
+                      - generic [ref=f43e832]: Refinance and save
+                      - paragraph [ref=f43e835]: Refinancing to a lower rate could help reduce your monthly payments and save thousands over the life of the loan.
+                      - link [ref=f43e836] [cursor=pointer]:
+                        - /url: /refinance/?auto=true&zip=30068&value=947300&loantype=refinance#/location
+                        - generic [ref=f43e837]: See today's rates
+                    - generic [ref=f43e838]:
+                      - paragraph [ref=f43e839]: $5,921/mo
+                      - paragraph [ref=f43e840]: Est. payment
+                  - generic [ref=f43e845]:
+                    - generic [ref=f43e846]: Review your homeowners insurance
+                    - paragraph [ref=f43e849]: Zillow Insurance Services makes it easy to explore new coverage to see if you can save.
+                    - link [ref=f43e850] [cursor=pointer]:
+                      - /url: "#"
+                      - generic [ref=f43e851]: Get a quote
+              - generic [ref=f43e856]:
+                - heading [level=2] [ref=f43e857]: Explore your selling options
+                - generic [ref=f43e858]:
+                  - generic [ref=f43e863]:
+                    - paragraph [ref=f43e864]: Work with a Zillow partner agent
+                    - paragraph [ref=f43e865]: Leverage their expertise and Zillow's premium Showcase listings to get your home seen by more buyers.
+                    - link [ref=f43e866] [cursor=pointer]:
+                      - /url: "/professionals/real-estate-agent-reviews/"
+                      - generic [ref=f43e867]: Get started
+                  - generic [ref=f43e873]:
+                    - paragraph [ref=f43e874]: List with your own agent
+                    - paragraph [ref=f43e875]: Get your home in front of millions of buyers by listing it on Zillow.
+                    - link [ref=f43e876] [cursor=pointer]:
+                      - /url: "/sell/seller-resources/"
+                      - generic [ref=f43e877]: Learn how to do it
+                  - generic [ref=f43e883]:
+                    - paragraph [ref=f43e884]: Sell it yourself
+                    - paragraph [ref=f43e885]: Take full control of how buyers see your home on Zillow by listing For Sale by Owner (FSBO).
+                    - link [ref=f43e886] [cursor=pointer]:
+                      - /url: /for-sale-by-owner/?zpid=14227640
+                      - generic [ref=f43e887]: List your home
+              - generic [ref=f43e891]:
+                - separator [ref=f43e892]
+                - heading [level=2] [ref=f43e893]: Facts & features
+                - generic [ref=f43e894]:
+                  - generic [ref=f43e895]:
+                    - generic [ref=f43e896]:
+                      - heading [level=3] [ref=f43e898]: Interior
+                      - generic [ref=f43e899]:
+                        - generic [ref=f43e900]:
+                          - heading [level=6] [ref=f43e901]: Bedrooms & bathrooms
+                          - list [ref=f43e902]:
+                            - listitem [ref=f43e903]:
+                              - generic [ref=f43e904]: "Bedrooms: 4"
+                            - listitem [ref=f43e905]:
+                              - generic [ref=f43e906]: "Bathrooms: 4"
+                            - listitem [ref=f43e907]:
+                              - generic [ref=f43e908]: "Full bathrooms: 4"
+                        - generic [ref=f43e909]:
+                          - heading [level=6] [ref=f43e910]: Heating
+                          - list [ref=f43e911]:
+                            - listitem [ref=f43e912]: Other, Gas
+                        - generic [ref=f43e913]:
+                          - heading [level=6] [ref=f43e914]: Cooling
+                          - list [ref=f43e915]:
+                            - listitem [ref=f43e916]: Central
+                        - generic [ref=f43e917]:
+                          - heading [level=6] [ref=f43e918]: Appliances
+                          - list [ref=f43e919]:
+                            - listitem [ref=f43e920]:
+                              - generic [ref=f43e921]: "Included: Dishwasher, Microwave, Refrigerator"
+                        - generic [ref=f43e922]:
+                          - heading [level=6] [ref=f43e923]: Features
+                          - list [ref=f43e924]:
+                            - listitem [ref=f43e925]:
+                              - generic [ref=f43e926]: "Flooring: Hardwood"
+                            - listitem [ref=f43e927]:
+                              - generic [ref=f43e928]: "Has fireplace: Yes"
+                        - generic [ref=f43e929]:
+                          - heading [level=6] [ref=f43e930]: Interior area
+                          - list [ref=f43e931]:
+                            - listitem [ref=f43e932]:
+                              - generic [ref=f43e933]: "Total interior livable area: 4,774 sqft"
+                    - generic [ref=f43e934]:
+                      - heading [level=3] [ref=f43e936]: Property
+                      - generic [ref=f43e937]:
+                        - generic [ref=f43e938]:
+                          - heading [level=6] [ref=f43e939]: Parking
+                          - list [ref=f43e940]:
+                            - listitem [ref=f43e941]:
+                              - generic [ref=f43e942]: "Parking features: Garage - Attached"
+                        - generic [ref=f43e943]:
+                          - heading [level=6] [ref=f43e944]: Features
+                          - list [ref=f43e945]:
+                            - listitem [ref=f43e946]:
+                              - generic [ref=f43e947]: "Patio & porch: Deck"
+                            - listitem [ref=f43e948]:
+                              - generic [ref=f43e949]: "Exterior features: Other"
+                            - listitem [ref=f43e950]:
+                              - generic [ref=f43e951]: "On waterfront: Yes"
+                        - generic [ref=f43e952]:
+                          - heading [level=6] [ref=f43e953]: Lot
+                          - list [ref=f43e954]:
+                            - listitem [ref=f43e955]:
+                              - generic [ref=f43e956]: "Size: 0.45 Acres"
+                        - generic [ref=f43e957]:
+                          - heading [level=6] [ref=f43e958]: Details
+                          - list [ref=f43e959]:
+                            - listitem [ref=f43e960]:
+                              - generic [ref=f43e961]: "Parcel number: 01022400250"
+                    - generic [ref=f43e962]:
+                      - heading [level=3] [ref=f43e964]: Construction
+                      - generic [ref=f43e965]:
+                        - generic [ref=f43e966]:
+                          - heading [level=6] [ref=f43e967]: Type & style
+                          - list [ref=f43e968]:
+                            - listitem [ref=f43e969]:
+                              - generic [ref=f43e970]: "Home type: SingleFamily"
+                        - generic [ref=f43e971]:
+                          - heading [level=6] [ref=f43e972]: Materials
+                          - list [ref=f43e973]:
+                            - listitem [ref=f43e974]: brick
+                            - listitem [ref=f43e975]:
+                              - generic [ref=f43e976]: "Roof: Composition"
+                        - generic [ref=f43e977]:
+                          - heading [level=6] [ref=f43e978]: Condition
+                          - list [ref=f43e979]:
+                            - listitem [ref=f43e980]:
+                              - generic [ref=f43e981]: "Year built: 1994"
+                    - generic [ref=f43e982]:
+                      - heading [level=3] [ref=f43e984]: Utilities & green energy
+                      - list [ref=f43e987]:
+                        - listitem [ref=f43e988]:
+                          - generic [ref=f43e989]: "Water: Public Water"
+                    - generic [ref=f43e990]:
+                      - heading [level=3] [ref=f43e992]: Community & HOA
+                      - generic [ref=f43e993]:
+                        - generic [ref=f43e994]:
+                          - heading [level=6] [ref=f43e995]: HOA
+                          - list [ref=f43e996]:
+                            - listitem [ref=f43e997]:
+                              - generic [ref=f43e998]: "Has HOA: Yes"
+                            - listitem [ref=f43e999]:
+                              - generic [ref=f43e1000]: "HOA fee: $21 monthly"
+                        - generic [ref=f43e1001]:
+                          - heading [level=6] [ref=f43e1002]: Location
+                          - list [ref=f43e1003]:
+                            - listitem [ref=f43e1004]:
+                              - generic [ref=f43e1005]: "Region: Marietta"
+                    - generic [ref=f43e1006]:
+                      - heading [level=3] [ref=f43e1008]: Financial & listing details
+                      - list [ref=f43e1011]:
+                        - listitem [ref=f43e1012]:
+                          - generic [ref=f43e1013]: "Price per square foot: $198/sqft"
+                        - listitem [ref=f43e1014]:
+                          - generic [ref=f43e1015]: "Tax assessed value: $715,030"
+                        - listitem [ref=f43e1016]:
+                          - generic [ref=f43e1017]: "Annual tax amount: $8,623"
+                  - button [ref=f43e1021] [cursor=pointer]:
+                    - generic [ref=f43e1024]: Show more
+              - generic [ref=f43e1027]:
+                - heading [level=5] [ref=f43e1029]: Services availability
+                - iframe [ref=f43e1033]:
+                  - /baseURI: https://55152e2a3ccff7ccf3470b89a051830a.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+                  - generic [ref=f60e1]:
+                    - link "Hyper-fast internet " [ref=f60e3] [cursor=pointer]:
+                      - /url: https://adclick.g.doubleclick.net/pcs/click%253Fxai%253DAKAOjsucQwRvntOIXD1IrytqGI3RE0ir5Pqe3SKR8xNdqBeQOSKWIYLA7aGzOKL655sseOHodKUH1DYjq2-8huKuEn3xpIUtnQUmyQXVQlr7xfpb6ON6eBZMy6O8tdG7yN1CJqwd_45L0pozamc6TaEihZDga78g7WJdONEQTafodDFSrhMpHvQDHPmd5T1twcVPe1JMoHdgnMeout1fqWV6ET6FNAblEggpSwklGKYr_348HcIlokuDGkLFxOgoiRAfc0cfcGBqkXhU3yOb_nIViIbTb0hBEbib1npp6n4PjzaWPZi07-A-CaJ51OUBwpaBxgGleKOkE9vdEQVFdSth_V4QNJjPhLJWHSg0r44ou57NMcn3IBc0GIbb4Dn0yw_TnM38sfdzCcfjLWTwOGr4NwTbJr3vDssq6WvAW9jLe-fk7cS1Kwgj%2526sai%253DAMfl-YR6r66uPAbeyaX-uEUE9ZDNSfje6VSVOiywaGq9J5xl4zv3UZI2KrQGqxa6NzexTRmpFvFU5xpCpzNb1TQcn9xJIOnyacZYoMDZqwdfnEmKUfCEhSbHayabF5eyTQnoOfieJRF2A7wfhZUxJgin__RIAIW__B7_OC77tRsuBg0ImtRymcZwFhoPCeRGTekQgIsDco_mVDTg0PVck_UzmhIR-K5Rx8HdtLd_iU37Ga3iNEpVaN38f6_bU4owF11kRqt3WlZtYqoEmVYrhBm4mYYVO5KihBFGp5SqjnDRfl67wbnPUXS25gSr_MH-iKizUnNWU2-YbtcS_EYFWqDn7eu3TTJHhVXIgTbSvSXiHcCjJyhOAOEn3l5MlDku7czuo8djolNr_O0C2oPAP7s3fTCy290X8xitK9L7lpuU%2526sig%253DCg0ArKJSzGl96BkUn6ndEAE%2526fbs_aeid%253D%25255Bgw_fbsaeid%25255D%2526urlfix%253D1%2526adurl%253Dhttps://ad.doubleclick.net/ddm/trackclk/N424004.127722ZILLOWINC/B34834059.459136881;dc_trk_aid=653280585;dc_trk_cid=266097277;u=__AP1_np_ia_1941805436PA__;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=;gdpr_consent=;ltd=;dc_tdv=1
+                      - generic [ref=f60e5]:
+                        - generic [ref=f60e7]:
+                          - text: Hyper-fast internet
+                          - generic [ref=f60e8]: 
+                        - text: 
+                    - iframe
+            - generic [ref=f43e1044]:
+              - group [ref=f43e1047]:
+                - generic [ref=f43e1048]:
+                  - heading [level=5] [ref=f43e1049]: Get a cash offer in 3 minutes
+                  - generic [ref=f43e1050]:
+                    - generic [ref=f43e1051]: Find out how much your home could sell for in as little as 3 minutes with a no-obligation cash offer.
+                    - generic [ref=f43e1052]:
+                      - generic [ref=f43e1053]: Estimated market value
+                      - heading [level=4] [ref=f43e1057]:
+                        - generic [ref=f43e1058]: $947,300
+                      - button [ref=f43e1060] [cursor=pointer]: What is this number?
+                  - button [ref=f43e1062] [cursor=pointer]:
+                    - generic [ref=f43e1063]: Start now
+              - button [ref=f43e1065] [cursor=pointer]:
+                - generic [ref=f43e1066]: Claim home
+          - generic [ref=f43e1069]:
+            - generic [ref=f43e1071]:
+              - iframe [ref=f43e1283]:
+                - /baseURI: https://55152e2a3ccff7ccf3470b89a051830a.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+                - generic [ref=f68e1]:
+                  - generic [ref=f68e5]:
+                    - generic [ref=f68e11]:
+                      - link [ref=f68e12] [cursor=pointer]:
+                        - /url: https://exch.quantserve.com/r?gpp=DBABzw~1YNN~BVVqAAAAAAJQ.QA&gpp_sid=7&a=p-1RYxePXT9bCS2&labels=_qc.clk,_click.adserver.rtb,_click.rand.1122652267&rtbip=192.184.70.196&rtb_id=CZFwMgse9L8WEQA4Mgse9L8WGDzNmKJhT8IH0ujVU_g&redirecturl3=https://servedby.flashtalking.com/click/8/225291;7892495;6535883;211;0/?gpp_sid=7&gdpr=0&ft_impID=84F43786-ED18-4847-8EE4-F723AF9899DD&ft_custom=uDBy5bdmdOSsYnbgsClx5rBhaOzkNCb44jMhtOM0cezkNn3h3nxw5N41ahgu7A==&g=6927D02FC9DFFB&random=512883.39886466996&ft_width=300&ft_height=250&url=https://www.adobe.com/acrobat/free-trial-download.html?sdid=3SH19YWX&mv=display&mv2=display
+                      - iframe [ref=f68e13]
+                    - link [ref=f68e7] [cursor=pointer]:
+                      - /url: "https://pixel.quantcount.com/r?a=p-9fYuixa7g_Hm2;rand=1122652267;labels=_click.creative.iab,_qc.iab.clk.p-1RYxePXT9bCS2.${LINE_ITEM_ID}.11124257;redirecturl2=http://www.quantcast.com/adchoices"
+                  - iframe
+                  - iframe
+              - iframe [ref=f43e1287]:
+                - /baseURI: https://55152e2a3ccff7ccf3470b89a051830a.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+                - generic [ref=f69e1]:
+                  - generic [ref=f69e5]:
+                    - generic [ref=f69e11]:
+                      - link [ref=f69e12] [cursor=pointer]:
+                        - /url: https://adclick.g.doubleclick.net/aclk?sa=L&ai=CLjFhn98ma7HiCLb30_wPu4jPEIjvqPRc3r23lq8BwI23ARABIJCCiBdgycbEh-CjtBDIAQngAgCoAwHIAwKqBPQCT9BvfxK55DlKrSG7lJPU0iNfEucWPMLcKBAtR9UL2Y_A1iDlVaXLTtXCBDpWl8qfjYbG6TSD4wMtT2795B8NfC0PicqFHBXr5j_Dbal1Itg_tcvRiXBS1G51PsRTuITGIUk2pKeWbI8Xeq5OXaTStyooKTNXxvR2qTLsymzzUUDW8n4TDtG4xqaHM1DcWxRFu4jBAYc2xihfztdHlNzDFVDQp6J7xAgBqBLJZ9dTBTQvmFi5J45N2XMkTXnQMemg9QNvrupJq0_CfqRR6h7YEHCe3HVOha9dQUCFYM2HzD8R256OSfSpO_Yy-iHbzykaz-Hj0uBQy0wIB07A66oNyBcPH5domhHdVL0F1DFEC29Y40Rpb-DJAiYN8rtRNP3tjCfCwbeM2NGJQQvbdm8lbKnI_BkmCcmKSkfrl68-Np_opnWxNHMyGTw84HdN2vJr-H5q8N1TbXLbV2gJmBtBn5xPiz3pfRRvsRNRn_qAOTdq_3m-4AQBgAaj75mZm439l88BoAYhqAeT2LECqAeU2LECqAeV2LECqAep67ECqAemvhuoB5bYG6gHqpuxAqgH_56xAqgH35-xAqgHrb6xAqgHv9OxAtgHANIIMAiAYRABMgiKgoCAgICACDoPgECAwICAgICogAKog5AYSL39wTpYuN7EzZ7gmANgAPoLAggBgAwBqg0CVVPiDRMIl7zFzZ7gmAMVtvuUCR07xBMC6g0TCKSuxs2e4JgDFbb7lAkdO8QTAogO____________AdAVAYAXAbIXEBgMKgo4MTI4MDI3ODk4UAGqGBcJMN0kBgaDGEESCjgxMjgwMjc4OTgYAQ&num=1&sig=AOD64_38Nvo_LM8T2K_JdmCy_UbRydUDuw&adurl=https://exch.quantserve.com/r?gpp=DBABzw~1YNN~BVVqAAAAAAJQ.QA&gpp_sid=7&a=p-1RYxePXT9bCS2&labels=_qc.clk,_click.adserver.rtb,_click.rand.219830315&rtbip=192.184.73.126&rtb_id=CbRIJOgd9L8WEQAYJOgd9L8WGDyoC7oRAwPNLdbyGNQ&redirecturl3=https://servedby.flashtalking.com/click/8/225291;7892495;6553276;211;0/?gpp_sid=7&gdpr=0&ft_impID=E6A29479-6814-2710-D630-EFFF1D5761B3&ft_custom=f9hjL07hbRkaxhMKXM1mcVzaWg912bZ0iYY=&g=6927D02FC9DFFB&random=542773.9545458311&ft_width=300&ft_height=250&url=https://www.adobe.com/acrobat/free-trial-download.html?sdid=3SH19YWX&mv=display&mv2=display
+                      - iframe [ref=f69e13]:
+                        - /baseURI: https://cdn.flashtalking.com/116264/6553276/index.html
+                        - generic:
+                          - link:
+                            - /url: javascript:void(0);
+                            - generic [ref=f83e1] [cursor=pointer]
+                    - link [ref=f69e7] [cursor=pointer]:
+                      - /url: "https://pixel.quantcount.com/r?a=p-9fYuixa7g_Hm2;rand=219830315;labels=_click.creative.iab,_qc.iab.clk.p-1RYxePXT9bCS2.${LINE_ITEM_ID}.11124257;redirecturl2=http://www.quantcast.com/adchoices"
+                  - iframe
+                  - iframe
+            - list [ref=f43e1073]:
+              - listitem [ref=f43e1074]:
+                - link [ref=f43e1075] [cursor=pointer]:
+                  - /url: "/ga/"
+                  - text: Georgia
+              - listitem [ref=f43e1076]:
+                - generic [aria-hidden] [ref=f43e1077]: •
+                - link [ref=f43e1078] [cursor=pointer]:
+                  - /url: "/cobb-county-ga/"
+                  - text: Cobb County
+              - listitem [ref=f43e1079]:
+                - generic [aria-hidden] [ref=f43e1080]: •
+                - link [ref=f43e1081] [cursor=pointer]:
+                  - /url: "/marietta-ga/"
+                  - text: Marietta
+              - listitem [ref=f43e1082]:
+                - generic [aria-hidden] [ref=f43e1083]: •
+                - link [ref=f43e1084] [cursor=pointer]:
+                  - /url: "/marietta-ga-30068/"
+                  - text: "30068"
+              - listitem [ref=f43e1085]:
+                - generic [aria-hidden] [ref=f43e1086]: •
+                - strong [ref=f43e1087]: 962 Glenverness Dr
+            - generic [ref=f43e1088]:
+              - generic [ref=f43e1089]:
+                - heading [level=2] [ref=f43e1090]: Nearby cities
+                - list [ref=f43e1092]:
+                  - listitem [ref=f43e1093]:
+                    - link [ref=f43e1094] [cursor=pointer]:
+                      - /url: "/acworth-ga/"
+                      - generic [ref=f43e1095]: Acworth Real estate
+                  - listitem [ref=f43e1096]:
+                    - link [ref=f43e1097] [cursor=pointer]:
+                      - /url: "/austell-ga/"
+                      - generic [ref=f43e1098]: Austell Real estate
+                  - listitem [ref=f43e1099]:
+                    - link [ref=f43e1100] [cursor=pointer]:
+                      - /url: "/kennesaw-ga/"
+                      - generic [ref=f43e1101]: Kennesaw Real estate
+                  - listitem [ref=f43e1102]:
+                    - link [ref=f43e1103] [cursor=pointer]:
+                      - /url: "/mableton-ga/"
+                      - generic [ref=f43e1104]: Mableton Real estate
+                  - listitem [ref=f43e1105]:
+                    - link [ref=f43e1106] [cursor=pointer]:
+                      - /url: "/marietta-ga/"
+                      - generic [ref=f43e1107]: Marietta Real estate
+                  - listitem [ref=f43e1108]:
+                    - link [ref=f43e1109] [cursor=pointer]:
+                      - /url: "/powder-springs-ga/"
+                      - generic [ref=f43e1110]: Powder Springs Real estate
+                  - listitem [ref=f43e1111]:
+                    - link [ref=f43e1112] [cursor=pointer]:
+                      - /url: "/smyrna-ga/"
+                      - generic [ref=f43e1113]: Smyrna Real estate
+                  - listitem [ref=f43e1114]:
+                    - link [ref=f43e1115] [cursor=pointer]:
+                      - /url: "/vinings-ga/"
+                      - generic [ref=f43e1116]: Vinings Real estate
+                - button [ref=f43e1118] [cursor=pointer]:
+                  - generic [ref=f43e1121]: Show more
+              - contentinfo [ref=f43e1124]:
+                - navigation [ref=f43e1126]:
+                  - list [ref=f43e1127]:
+                    - listitem [ref=f43e1128]:
+                      - link [ref=f43e1129] [cursor=pointer]:
+                        - /url: "/z/corp/about/"
+                        - text: About
+                    - listitem [ref=f43e1130]:
+                      - link [ref=f43e1131] [cursor=pointer]:
+                        - /url: "/zestimate/"
+                        - text: Zestimates
+                    - listitem [ref=f43e1132]:
+                      - link [ref=f43e1133] [cursor=pointer]:
+                        - /url: "/news/"
+                        - text: News
+                    - listitem [ref=f43e1134]:
+                      - link [ref=f43e1135] [cursor=pointer]:
+                        - /url: "/research/"
+                        - text: Research
+                    - listitem [ref=f43e1136]:
+                      - link [ref=f43e1137] [cursor=pointer]:
+                        - /url: "/careers/"
+                        - text: Careers
+                    - listitem [ref=f43e1138]:
+                      - link [ref=f43e1139] [cursor=pointer]:
+                        - /url: "/careers/global-applicant-privacy-notice/"
+                        - text: Applicant Privacy Notice
+                    - listitem [ref=f43e1140]:
+                      - link [ref=f43e1141] [cursor=pointer]:
+                        - /url: https://www.zillow.help/
+                        - text: Help
+                    - listitem [ref=f43e1142]:
+                      - link [ref=f43e1143] [cursor=pointer]:
+                        - /url: "/partners/advertise/"
+                        - text: Advertise
+                    - listitem [ref=f43e1144]:
+                      - link [ref=f43e1145] [cursor=pointer]:
+                        - /url: "/rental-manager/resources/fair-housing-guide/"
+                        - text: Fair Housing Guide
+                    - listitem [ref=f43e1146]:
+                      - link [ref=f43e1147] [cursor=pointer]:
+                        - /url: https://advocacy.zillowgroup.com/
+                        - text: Advocacy
+                    - listitem [ref=f43e1148]:
+                      - link [ref=f43e1149] [cursor=pointer]:
+                        - /url: "/z/corp/terms/"
+                        - text: Terms of use
+                    - listitem [ref=f43e1150]:
+                      - link [ref=f43e1151] [cursor=pointer]:
+                        - /url: https://www.zillowgroup.com/zg-privacy-policy/
+                        - text: Privacy Notice
+                    - listitem [ref=f43e1152]:
+                      - link [ref=f43e1153] [cursor=pointer]:
+                        - /url: https://www.zillowgroup.com/zg-privacy-policy/#third-party
+                        - text: Ad Choices
+                    - listitem [ref=f43e1154]:
+                      - link [ref=f43e1155] [cursor=pointer]:
+                        - /url: javascript:;
+                        - text: Cookie Preference
+                    - listitem [ref=f43e1156]:
+                      - link [ref=f43e1157] [cursor=pointer]:
+                        - /url: "/learn/"
+                        - text: Learn
+                    - listitem [ref=f43e1158]:
+                      - link [ref=f43e1159] [cursor=pointer]:
+                        - /url: "/tech/"
+                        - text: AI
+                    - listitem [ref=f43e1160]:
+                      - link [ref=f43e1161] [cursor=pointer]:
+                        - /url: "/buy/app-download/"
+                        - text: Mobile Apps
+                  - list [ref=f43e1162]:
+                    - listitem [ref=f43e1163]:
+                      - link [ref=f43e1164] [cursor=pointer]:
+                        - /url: https://www.trulia.com/
+                        - text: Trulia
+                    - listitem [ref=f43e1165]:
+                      - link [ref=f43e1166] [cursor=pointer]:
+                        - /url: https://streeteasy.com/
+                        - text: StreetEasy
+                    - listitem [ref=f43e1167]:
+                      - link [ref=f43e1168] [cursor=pointer]:
+                        - /url: https://hotpads.com/
+                        - text: HotPads
+                    - listitem [ref=f43e1169]:
+                      - link [ref=f43e1170] [cursor=pointer]:
+                        - /url: https://outeast.com/
+                        - text: Out East
+                  - link [ref=f43e1172] [cursor=pointer]:
+                    - /url: https://privacy.zillowgroup.com/cookie
+                    - text: Do Not Sell or Share My Personal Information
+                    - generic [aria-hidden] [ref=f43e1173]: →
+                - generic [ref=f43e1174]:
+                  - paragraph [ref=f43e1176]:
+                    - text: Zillow Group is committed to ensuring digital accessibility for individuals with disabilities. We are continuously working to improve the accessibility of our web experience for everyone, and we welcome feedback and accommodation requests. If you wish to report an issue or seek an accommodation, please
+                    - link [ref=f43e1177] [cursor=pointer]:
+                      - /url: https://www.zillow.help/contact-us
+                      - text: let us know
+                    - text: .
+                  - paragraph [ref=f43e1179]:
+                    - link [ref=f43e1180] [cursor=pointer]:
+                      - /url: "/affiliated-business-arrangement-disclosure/"
+                      - text: Affiliated Business Arrangement Disclosure
+                    - text: Zillow, Inc. holds real estate brokerage
+                    - link [ref=f43e1181] [cursor=pointer]:
+                      - /url: "/c/info/real-estate-licenses/"
+                      - text: licenses
+                    - text: in multiple states. Zillow (Canada), Inc. holds real estate brokerage
+                    - link [ref=f43e1182] [cursor=pointer]:
+                      - /url: "/c/info/real-estate-licenses/"
+                      - text: licenses
+                    - text: "in multiple provinces. All mortgage lending products and information provided by Zillow Home Loans, LLC, NMLS #10287."
+                    - link [ref=f43e1183] [cursor=pointer]:
+                      - /url: https://www.nmlsconsumeraccess.org/
+                      - text: NMLS Consumer Access
+                    - text: Licensed Mortgage Banker, N.Y.S. Department of Financial Services 2600 Michelson Drive, Suite 1201, Irvine, CA 92612 | Equal Housing Lender |
+                    - link [ref=f43e1184] [cursor=pointer]:
+                      - /url: "/homeloans/licensing/"
+                      - text: Licensing Information
+                    - link [ref=f43e1185] [cursor=pointer]:
+                      - /url: https://www.zillowstatic.com/s3/pfs/static/SOP_NYS_10-4-23.pdf
+                      - text: § 442-H New York Standard Operating Procedures
+                    - link [ref=f43e1186] [cursor=pointer]:
+                      - /url: https://www.zillowstatic.com/s3/pfs/static/fairhousingnotice_10-4-23.pdf
+                      - text: § New York Fair Housing Notice
+                    - text: "TREC:"
+                    - link [ref=f43e1187] [cursor=pointer]:
+                      - /url: https://delivery.digitallibrary.zillowgroup.com/public/TRECNO.IABS1-1INFORMATIONABOUTBROKERAGESERVICES_pdf_Original.pdf
+                      - text: Information about brokerage services
+                    - text: ","
+                    - link [ref=f43e1188] [cursor=pointer]:
+                      - /url: https://www.trec.texas.gov/forms/consumer-protection-notice
+                      - text: Consumer protection notice
+                    - text: "California DRE #1522444"
+                    - link [ref=f43e1189] [cursor=pointer]:
+                      - /url: "/c/info/contact-us/"
+                      - text: Contact Zillow, Inc. Brokerage
+                  - paragraph [ref=f43e1191]: For listings in Canada, the trademarks REALTOR®, REALTORS®, and the REALTOR® logo are controlled by The Canadian Real Estate Association (CREA) and identify real estate professionals who are members of CREA. The trademarks MLS®, Multiple Listing Service® and the associated logos are owned by CREA and identify the quality of services provided by real estate professionals who are members of CREA. Used under license.
+                  - list [ref=f43e1192]:
+                    - listitem [ref=f43e1193]:
+                      - link [ref=f43e1194] [cursor=pointer]:
+                        - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_ios-download
+                    - listitem [ref=f43e1196]:
+                      - link [ref=f43e1197] [cursor=pointer]:
+                        - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_android-download
+                  - list [ref=f43e1199]:
+                    - listitem [ref=f43e1200]:
+                      - link [ref=f43e1201] [cursor=pointer]:
+                        - /url: /
+                    - listitem [ref=f43e1203]:
+                      - generic [ref=f43e1204]:
+                        - text: "Follow us:"
+                        - link [ref=f43e1205] [cursor=pointer]:
+                          - /url: http://www.facebook.com/Zillow
+                          - generic [ref=f43e1209]: Visit us on facebook
+                        - link [ref=f43e1210] [cursor=pointer]:
+                          - /url: https://www.instagram.com/zillow
+                          - generic [ref=f43e1217]: Visit us on instagram
+                        - link [ref=f43e1218] [cursor=pointer]:
+                          - /url: https://www.tiktok.com/@zillow
+                          - generic [ref=f43e1222]: Visit us on tiktok
+                    - listitem [ref=f43e1223]:
+                      - generic [ref=f43e1224]: © 2006 to 2026 Zillow
+                      - generic [aria-hidden] [ref=f43e1225]: © 2006-2026 Zillow
+                      - link [ref=f43e1227] [cursor=pointer]:
+                        - /url: https://www.hud.gov/program_offices/fair_housing_equal_opp
+                        - generic [ref=f43e1234]: Equal Housing Opportunity
+    - generic [ref=f43e1241]:
+      - link [ref=f43e1242] [cursor=pointer]:
+        - /url: /homes
+        - generic [ref=f43e1243]: Search
+      - link [ref=f43e1249] [cursor=pointer]:
+        - /url: "/login/updates/"
+        - generic [ref=f43e1250]: Updates
+      - link [ref=f43e1256] [cursor=pointer]:
+        - /url: "/login/favorites/"
+        - generic [ref=f43e1257]: Favorites
+      - link [ref=f43e1263] [cursor=pointer]:
+        - /url: /plan
+        - generic [ref=f43e1264]: Plan
+      - link [ref=f43e1270] [cursor=pointer]:
+        - /url: "/login/inbox/"
+        - generic [ref=f43e1271]: Inbox
+  - alert [ref=f43e1277]
+  - iframe [active] [ref=f43e1278]:
+    - /baseURI: https://www.zillow.com/homedetails/962-Glenverness-Dr-Marietta-GA-30068/14227640_zpid/
+    - generic [ref=f47e2]:
+      - generic [ref=f47e3]: Before we continue...
+      - generic [ref=f47e4]: Press & Hold to confirm you area human (and not a bot).
+      - generic [ref=f47e6]: Reference ID fd858fa0-fbe4-11f1-bccc-13faf917ad1f

@@ -1,0 +1,1921 @@
+- generic [ref=f144e1]:
+  - generic:
+    - generic:
+      - list
+  - generic [ref=f144e5]:
+    - generic [ref=f144e6]:
+      - generic [ref=f144e795]:
+        - link "Skip main navigation" [ref=f144e796] [cursor=pointer]:
+          - /url: "#skip-topnav-target"
+        - banner [ref=f144e798]:
+          - navigation "main" [ref=f144e799]:
+            - link "Zillow Real Estate" [ref=f144e801] [cursor=pointer]:
+              - /url: /
+              - img "Zillow logo" [ref=f144e802]
+            - generic [ref=f144e803]:
+              - list [ref=f144e804]:
+                - listitem [ref=f144e805]:
+                  - link "Buy" [ref=f144e806] [cursor=pointer]:
+                    - /url: "/homes/for_sale/"
+                - listitem [ref=f144e808]:
+                  - link "Rent" [ref=f144e809] [cursor=pointer]:
+                    - /url: "/homes/for_rent/"
+                - listitem [ref=f144e811]:
+                  - link "Sell" [ref=f144e812] [cursor=pointer]:
+                    - /url: "/sell/"
+                - listitem [ref=f144e814]:
+                  - link "Get a mortgage" [ref=f144e815] [cursor=pointer]:
+                    - /url: "/homeloans/"
+                - listitem [ref=f144e817]:
+                  - link "Find an agent" [ref=f144e818] [cursor=pointer]:
+                    - /url: "/professionals/real-estate-agent-reviews/"
+              - list [ref=f144e820]:
+                - listitem [ref=f144e821]:
+                  - link "Manage rentals" [ref=f144e822] [cursor=pointer]:
+                    - /url: /rental-manager/?source=topnav&itc=postbutton_sitenav
+                - listitem [ref=f144e824]:
+                  - link "Advertise" [ref=f144e825] [cursor=pointer]:
+                    - /url: "/partners/advertise/"
+              - list [ref=f144e827]:
+                - listitem [ref=f144e828]:
+                  - link "Get help" [ref=f144e829] [cursor=pointer]:
+                    - /url: https://www.zillow.help/
+              - list [ref=f144e831]:
+                - listitem [ref=f144e832]:
+                  - link [ref=f144e833] [cursor=pointer]:
+                    - /url: /auth/user/login?login_mode=redirect&entry_point=topnav
+                    - button "Sign in" [ref=f144e834]
+      - generic [ref=f144e9]:
+        - region "962 Glenverness Dr, Marietta, GA 30068" [ref=f144e15]:
+          - button "close" [ref=f144e16] [cursor=pointer]
+          - generic [active] [ref=f144e19]:
+            - generic [ref=f144e21]:
+              - navigation [ref=f144e22]:
+                - link "Back to search" [ref=f144e25] [cursor=pointer]:
+                  - /url: "/marietta-ga/"
+                - img "Zillow logo" [ref=f144e29]
+                - generic [ref=f144e43]:
+                  - button [ref=f144e44]:
+                    - button "Save" [ref=f144e45] [cursor=pointer]
+                  - button "Share" [ref=f144e1505] [cursor=pointer]
+                  - button "More" [ref=f144e56] [cursor=pointer]
+              - tablist "skip link list" [ref=f144e298]:
+                - tab "Home value" [selected] [ref=f144e299] [cursor=pointer]
+                - tab "Cost calculator" [ref=f144e301] [cursor=pointer]
+                - tab "Home details" [ref=f144e303] [cursor=pointer]
+                - tab "Neighborhood" [ref=f144e305] [cursor=pointer]
+            - generic [ref=f144e308]:
+              - generic [ref=f144e309]: Off market
+              - generic [ref=f144e315]: Street View
+              - list "media gallery tiles" [ref=f144e321]:
+                - listitem [ref=f144e322] [cursor=pointer]:
+                  - button "view larger view of the 1 photo of this home" [ref=f144e324]:
+                    - img "1st image of 962 Glenverness Dr" [ref=f144e327]
+            - generic [ref=f144e86]:
+              - generic [ref=f144e89]:
+                - generic [ref=f144e331]:
+                  - generic [ref=f144e334] [cursor=pointer]:
+                    - img "Zillow Home logo" [ref=f144e335]
+                    - strong [ref=f144e341]:
+                      - text: Zestimate
+                      - superscript [ref=f144e342]: ®
+                  - generic [ref=f144e343]:
+                    - generic [ref=f144e344]:
+                      - generic [ref=f144e345]: $947,300
+                      - heading "962 Glenverness Dr, Marietta, GA 30068" [level=1] [ref=f144e350]
+                    - list "Bed bath sqft facts" [ref=f144e352]:
+                      - listitem [ref=f144e353]:
+                        - generic [ref=f144e354]:
+                          - generic [ref=f144e355]: "4"
+                          - generic [ref=f144e356]: beds
+                      - listitem [ref=f144e357]:
+                        - button "4 baths" [ref=f144e358] [cursor=pointer]:
+                          - generic [ref=f144e359]:
+                            - generic [ref=f144e360]: "4"
+                            - generic [ref=f144e361]: baths
+                      - listitem [ref=f144e362]:
+                        - generic [ref=f144e363]:
+                          - generic [ref=f144e364]: 4,774
+                          - generic [ref=f144e365]: sqft
+                - generic [ref=f144e368]:
+                  - generic [ref=f144e369]:
+                    - generic [ref=f144e370]: "Est. refi payment:"
+                    - text: $5,921/mo
+                  - link "Refinance your loan" [ref=f144e372] [cursor=pointer]:
+                    - /url: /mortgages/#/landing&loanType=refinance&zipCode=30068&propertyValue=947300&propertyType=SingleFamilyHome&source=Z_NotForSaleHDP_Main&hdpSource=NFS_HDP
+                - list "At a glance facts" [ref=f144e377]:
+                  - listitem [ref=f144e378]:
+                    - generic [ref=f144e381]: SingleFamily
+                  - listitem [ref=f144e382]:
+                    - generic [ref=f144e385]: Built in 1994
+                  - listitem [ref=f144e386]:
+                    - generic [ref=f144e389]: 0.45 Acres Lot
+                  - listitem [ref=f144e390]:
+                    - generic [ref=f144e395]:
+                      - text: $947,300 Zestimate
+                      - superscript [ref=f144e396]: ®
+                  - listitem [ref=f144e397]:
+                    - generic [ref=f144e401]: $198/sqft
+                  - listitem [ref=f144e402]:
+                    - generic [ref=f144e407]:
+                      - text: $5,469 Rent Zestimate
+                      - superscript [ref=f144e408]: ®
+                - generic [ref=f144e409]:
+                  - separator [ref=f144e410]
+                  - heading "Home value" [level=2] [ref=f144e411]
+                  - generic [ref=f144e412]:
+                    - generic [ref=f144e413]:
+                      - generic [ref=f144e417]:
+                        - button [ref=f144e418] [cursor=pointer]:
+                          - paragraph [ref=f144e419]:
+                            - text: Zestimate
+                            - superscript [ref=f144e420]: ®
+                        - paragraph [ref=f144e421]: $947,300
+                      - generic [ref=f144e425]:
+                        - button [ref=f144e426] [cursor=pointer]:
+                          - paragraph [ref=f144e427]: Estimated sales range
+                        - paragraph [ref=f144e428]: $881,000 - $1.01M
+                      - generic [ref=f144e432]:
+                        - button [ref=f144e433] [cursor=pointer]:
+                          - paragraph [ref=f144e434]:
+                            - text: Rent Zestimate
+                            - superscript [ref=f144e435]: ®
+                        - paragraph [ref=f144e436]: $5,469/mo
+                    - generic [ref=f144e438]:
+                      - generic [ref=f144e439]:
+                        - text: Help make your
+                        - generic [ref=f144e440]:
+                          - text: Zestimate
+                          - superscript [ref=f144e441]: ®
+                        - text: more accurate
+                      - link "Edit home facts" [ref=f144e442] [cursor=pointer]:
+                        - /url: /claiming/ClaimProperty.htm?cid=1797709757667&zpid=14227640&entry=CorrectFacts&section=HomeFacts&action=EditHomeFacts
+                    - generic [ref=f144e444]:
+                      - generic [ref=f144e445]:
+                        - generic [ref=f144e447]:
+                          - generic [ref=f144e448]:
+                            - text: Zestimate
+                            - superscript [ref=f144e449]: ®
+                            - text: history
+                          - button "Table view" [ref=f144e1325] [cursor=pointer]
+                        - strong [ref=f144e895]: +50% in last 10 years
+                      - tablist "Metrics tabs" [ref=f144e453]:
+                        - tab "Home values" [selected] [ref=f144e454] [cursor=pointer]
+                        - tab "Rent Zestimate" [ref=f144e459] [cursor=pointer]
+                        - tab "Tax paid" [ref=f144e464] [cursor=pointer]
+                      - generic [ref=f144e896]:
+                        - paragraph [ref=f144e1329]: $943.8K
+                        - img [ref=f144e897]:
+                          - generic [ref=f144e899]:
+                            - generic [ref=f144e900]: "2018"
+                            - generic [ref=f144e902]: "2020"
+                            - generic [ref=f144e904]: "2022"
+                            - generic [ref=f144e906]: "2024"
+                            - generic [ref=f144e908]: "2026"
+                          - generic [ref=f144e910]:
+                            - generic [ref=f144e911]: $600K
+                            - generic [ref=f144e913]: $700K
+                            - generic [ref=f144e915]: $800K
+                            - generic [ref=f144e917]: $900K
+                            - generic [ref=f144e919]: $1M
+                            - generic [ref=f144e921]: $1.1M
+                          - img "Sale" [ref=f144e926]
+                    - button "Table view" [ref=f144e1333] [cursor=pointer]
+                - generic [ref=f144e1340]:
+                  - heading "Market insights for 30068" [level=3] [ref=f144e1341]
+                  - generic [ref=f144e1510]:
+                    - generic [ref=f144e1512]:
+                      - generic [ref=f144e1513]:
+                        - generic [ref=f144e1514]: Strong buyer market
+                        - img [aria-hidden] [ref=f144e1515] [cursor=pointer]
+                      - generic [ref=f144e1518]:
+                        - generic [ref=f144e1519]: "34"
+                        - generic [ref=f144e1520]: /100
+                      - text: Market index
+                      - meter "Market index 34 out of 100" [ref=f144e1521]
+                      - generic [ref=f144e1528]:
+                        - generic [ref=f144e1529]: Buyers market
+                        - generic [ref=f144e1530]: Sellers market
+                    - generic [ref=f144e1532]:
+                      - generic [ref=f144e1533]:
+                        - generic [ref=f144e1534]: "-1.2%"
+                        - generic [ref=f144e1535]: 1-year price forecast
+                      - generic [ref=f144e1536]:
+                        - generic [ref=f144e1537]: N/A
+                        - generic [ref=f144e1538]: Median days to pending
+                      - generic [ref=f144e1539]:
+                        - generic [ref=f144e1540]: "34"
+                        - generic [ref=f144e1541]: New listings in the last 30 days
+                      - generic [ref=f144e1542]:
+                        - generic [ref=f144e1543]: "134"
+                        - generic [ref=f144e1544]: Active listings for sale
+                  - button "Explore selling options" [ref=f144e1547] [cursor=pointer]
+                - generic [ref=f144e1356]:
+                  - generic [ref=f144e1357]:
+                    - generic [ref=f144e1358]: Listing agent matches for 30068
+                    - generic [ref=f144e1360]:
+                      - button "Previous" [disabled] [ref=f144e1361]:
+                        - generic [ref=f144e1362]: Previous items
+                      - button "Next" [ref=f144e1365] [cursor=pointer]:
+                        - generic [ref=f144e1366]: Next items
+                  - generic [ref=f144e1373]:
+                    - text: These agent
+                    - button "matches" [ref=f144e1374] [cursor=pointer]
+                    - text: are featured based on their recent sales in this area.
+                  - list [ref=f144e1375]:
+                    - listitem [ref=f144e1376]:
+                      - button "John Woodtke profile photo John Woodtke 5.0 (303) Atlanta Communities 36 recent sales 6 sales near you" [ref=f144e1377] [cursor=pointer]:
+                        - generic [ref=f144e1378]:
+                          - img "John Woodtke profile photo" [ref=f144e1381]
+                          - generic [ref=f144e1382]:
+                            - generic [ref=f144e1383]:
+                              - generic [ref=f144e1384]: John Woodtke
+                              - generic [ref=f144e1386]:
+                                - generic [ref=f144e1387]: "5.0"
+                                - generic [ref=f144e1390]: (303)
+                            - generic [ref=f144e1391]: Atlanta Communities
+                            - generic [ref=f144e1392]:
+                              - generic [ref=f144e1393]: "36"
+                              - generic [ref=f144e1394]: recent sales
+                            - generic [ref=f144e1395]:
+                              - generic [ref=f144e1396]: "6"
+                              - generic [ref=f144e1397]: sales near you
+                    - listitem [ref=f144e1398]:
+                      - button "Sally Cohen profile photo Sally Cohen 5.0 (51) Hester & Associates LLC 4 recent sales 3 sales near you" [ref=f144e1399] [cursor=pointer]:
+                        - generic [ref=f144e1400]:
+                          - img "Sally Cohen profile photo" [ref=f144e1403]
+                          - generic [ref=f144e1404]:
+                            - generic [ref=f144e1405]:
+                              - generic [ref=f144e1406]: Sally Cohen
+                              - generic [ref=f144e1408]:
+                                - generic [ref=f144e1409]: "5.0"
+                                - generic [ref=f144e1412]: (51)
+                            - generic [ref=f144e1413]: Hester & Associates LLC
+                            - generic [ref=f144e1414]:
+                              - generic [ref=f144e1415]: "4"
+                              - generic [ref=f144e1416]: recent sales
+                            - generic [ref=f144e1417]:
+                              - generic [ref=f144e1418]: "3"
+                              - generic [ref=f144e1419]: sales near you
+                    - listitem [ref=f144e1420]:
+                      - button "Lisa Lewis profile photo Lisa Lewis 4.8 (25) C21 Results 7 recent sales 3 sales near you" [ref=f144e1421] [cursor=pointer]:
+                        - generic [ref=f144e1422]:
+                          - img "Lisa Lewis profile photo" [ref=f144e1425]
+                          - generic [ref=f144e1426]:
+                            - generic [ref=f144e1427]:
+                              - generic [ref=f144e1428]: Lisa Lewis
+                              - generic [ref=f144e1430]:
+                                - generic [ref=f144e1431]: "4.8"
+                                - generic [ref=f144e1434]: (25)
+                            - generic [ref=f144e1435]: C21 Results
+                            - generic [ref=f144e1436]:
+                              - generic [ref=f144e1437]: "7"
+                              - generic [ref=f144e1438]: recent sales
+                            - generic [ref=f144e1439]:
+                              - generic [ref=f144e1440]: "3"
+                              - generic [ref=f144e1441]: sales near you
+                - group [ref=f144e1442]:
+                  - generic [ref=f144e1443]:
+                    - generic [ref=f144e1444]:
+                      - generic [ref=f144e1445]: Estimated net proceeds
+                      - generic [ref=f144e1446]: $451,906
+                    - generic [ref=f144e1447]:
+                      - generic [ref=f144e1448]:
+                        - generic [ref=f144e1449]: Est. selling price of your home
+                        - textbox [ref=f144e1451]: $947,300
+                      - slider [ref=f144e1454]
+                    - generic [ref=f144e1455]:
+                      - generic [ref=f144e1456]:
+                        - generic [ref=f144e1458]:
+                          - generic [ref=f144e1459]: Est. remaining mortgage
+                          - button [aria-hidden] [ref=f144e1460] [cursor=pointer]
+                        - textbox [ref=f144e1464]: $416,675
+                      - slider [ref=f144e1467]
+                    - separator [ref=f144e1468]
+                    - generic [ref=f144e1470] [cursor=pointer]:
+                      - generic [ref=f144e1471]:
+                        - generic [ref=f144e1472]: Est. prep & repair costs
+                        - button [aria-hidden] [ref=f144e1473]
+                      - generic [ref=f144e1476]: $6,000
+                    - separator [ref=f144e1481]
+                    - generic [ref=f144e1483] [cursor=pointer]:
+                      - generic [ref=f144e1484]:
+                        - generic [ref=f144e1485]: Est. closing costs
+                        - button [aria-hidden] [ref=f144e1486]
+                      - generic [ref=f144e1489]: $72,718
+                    - separator [ref=f144e1494]
+                    - generic [ref=f144e1495]:
+                      - generic [ref=f144e1496]: Est. total selling costs (8%)
+                      - generic [ref=f144e1497]: $78,718
+                  - generic [ref=f144e1498]: All calculations are estimates and provided for informational purposes only. Actual amounts may vary.
+                - generic [ref=f144e480]:
+                  - generic [ref=f144e1550]:
+                    - button "Skip carousel"
+                    - generic [ref=f144e942]:
+                      - generic [ref=f144e943]:
+                        - generic [ref=f144e944]:
+                          - heading "Comparable homes" [level=2] [ref=f144e945]
+                          - paragraph [ref=f144e946]: These are recently sold homes with similar features to this home, such as bedrooms, bathrooms, location, and square footage.
+                        - generic [ref=f144e947]:
+                          - button "Previous" [disabled] [ref=f144e948]:
+                            - generic [ref=f144e949]: Previous items
+                          - button "Next" [ref=f144e952] [cursor=pointer]:
+                            - generic [ref=f144e953]: Next items
+                      - list [ref=f144e956]:
+                        - listitem [ref=f144e957]:
+                          - link [ref=f144e958] [cursor=pointer]:
+                            - /url: "/homedetails/1236-Riversound-Ct-Marietta-GA-30068/14227771_zpid/"
+                            - group "1236 Riversound Ct, Marietta, GA 30068" [ref=f144e961]:
+                              - generic [ref=f144e962]:
+                                - generic [ref=f144e963]: $870,000
+                                - generic [ref=f144e968]:
+                                  - generic [ref=f144e969]:
+                                    - generic [ref=f144e970]: "4"
+                                    - text: bd
+                                  - separator [ref=f144e972]
+                                  - generic [ref=f144e973]:
+                                    - generic [ref=f144e974]: "4"
+                                    - text: ba
+                                  - separator [ref=f144e976]
+                                  - generic [ref=f144e977]:
+                                    - generic [ref=f144e978]: 4.2k
+                                    - text: sqft
+                                - generic [ref=f144e980]: 1236 Riversound Ct, Marietta, GA 30068
+                                - generic [ref=f144e982]: Closed
+                              - generic [ref=f144e986]:
+                                - button "Save" [ref=f144e988]
+                                - img "1236 Riversound Ct, Marietta, GA 30068" [ref=f144e995]
+                                - img "GAMLS" [ref=f144e998]
+                              - generic [ref=f144e999]: "MLS ID #10824656, Alison Belknap, Compass. GAMLS"
+                        - listitem [ref=f144e1000]:
+                          - link [ref=f144e1001] [cursor=pointer]:
+                            - /url: "/homedetails/801-Bedford-Oaks-Dr-Marietta-GA-30068/14226395_zpid/"
+                            - group "801 Bedford Oaks Dr, Marietta, GA 30068" [ref=f144e1004]:
+                              - generic [ref=f144e1005]:
+                                - generic [ref=f144e1006]: $845,000
+                                - generic [ref=f144e1011]:
+                                  - generic [ref=f144e1012]:
+                                    - generic [ref=f144e1013]: "4"
+                                    - text: bd
+                                  - separator [ref=f144e1015]
+                                  - generic [ref=f144e1016]:
+                                    - generic [ref=f144e1017]: "4"
+                                    - text: ba
+                                  - separator [ref=f144e1019]
+                                  - generic [ref=f144e1020]:
+                                    - generic [ref=f144e1021]: 4.1k
+                                    - text: sqft
+                                - generic [ref=f144e1023]: 801 Bedford Oaks Dr, Marietta, GA 30068
+                                - generic [ref=f144e1025]: Sold
+                              - generic [ref=f144e1029]:
+                                - button "Save" [ref=f144e1031]
+                                - img "801 Bedford Oaks Dr, Marietta, GA 30068" [ref=f144e1038]
+                                - img "FMLS GA" [ref=f144e1041]
+                              - generic [ref=f144e1042]: "MLS ID #7790098, Kerri Levitt, Atlanta Fine Homes Sotheby's International. FMLS GA"
+                        - listitem [ref=f144e1043]:
+                          - link [ref=f144e1044] [cursor=pointer]:
+                            - /url: "/homedetails/907-Forest-Pond-Dr-Marietta-GA-30068/14227490_zpid/"
+                            - group "907 Forest Pond Dr, Marietta, GA 30068" [ref=f144e1047]:
+                              - generic [ref=f144e1048]:
+                                - generic [ref=f144e1049]: $855,000
+                                - generic [ref=f144e1054]:
+                                  - generic [ref=f144e1055]:
+                                    - generic [ref=f144e1056]: "5"
+                                    - text: bd
+                                  - separator [ref=f144e1058]
+                                  - generic [ref=f144e1059]:
+                                    - generic [ref=f144e1060]: "4"
+                                    - text: ba
+                                  - separator [ref=f144e1062]
+                                  - generic [ref=f144e1063]:
+                                    - generic [ref=f144e1064]: 4.2k
+                                    - text: sqft
+                                - generic [ref=f144e1066]: 907 Forest Pond Dr, Marietta, GA 30068
+                                - generic [ref=f144e1068]: Closed
+                              - generic [ref=f144e1072]:
+                                - button "Save" [ref=f144e1074]
+                                - img "907 Forest Pond Dr, Marietta, GA 30068" [ref=f144e1081]
+                                - img "GAMLS" [ref=f144e1084]
+                              - generic [ref=f144e1085]: "MLS ID #10856851, Shelley Cheever, Keller Williams Realty Atlanta North. GAMLS"
+                        - listitem [ref=f144e1086]:
+                          - link [ref=f144e1087] [cursor=pointer]:
+                            - /url: "/homedetails/5128-Sandlewood-Ct-Marietta-GA-30068/14226520_zpid/"
+                            - group "5128 Sandlewood Ct, Marietta, GA 30068" [ref=f144e1090]:
+                              - generic [ref=f144e1091]:
+                                - generic [ref=f144e1092]: $958,500
+                                - generic [ref=f144e1097]:
+                                  - generic [ref=f144e1098]:
+                                    - generic [ref=f144e1099]: "4"
+                                    - text: bd
+                                  - separator [ref=f144e1101]
+                                  - generic [ref=f144e1102]:
+                                    - generic [ref=f144e1103]: "3"
+                                    - text: ba
+                                  - separator [ref=f144e1105]
+                                  - generic [ref=f144e1106]:
+                                    - generic [ref=f144e1107]: 3.5k
+                                    - text: sqft
+                                - generic [ref=f144e1109]: 5128 Sandlewood Ct, Marietta, GA 30068
+                                - generic [ref=f144e1111]: Sold
+                              - generic [ref=f144e1115]:
+                                - button "Save" [ref=f144e1117]
+                                - img "5128 Sandlewood Ct, Marietta, GA 30068" [ref=f144e1124]
+                        - listitem [ref=f144e1125]:
+                          - link [ref=f144e1126] [cursor=pointer]:
+                            - /url: "/homedetails/1346-Waterford-Green-Dr-Marietta-GA-30068/14228222_zpid/"
+                            - group "1346 Waterford Green Dr, Marietta, GA 30068" [ref=f144e1129]:
+                              - generic [ref=f144e1130]:
+                                - generic [ref=f144e1131]: $1,020,000
+                                - generic [ref=f144e1136]:
+                                  - generic [ref=f144e1137]:
+                                    - generic [ref=f144e1138]: "5"
+                                    - text: bd
+                                  - separator [ref=f144e1140]
+                                  - generic [ref=f144e1141]:
+                                    - generic [ref=f144e1142]: "5"
+                                    - text: ba
+                                  - separator [ref=f144e1144]
+                                  - generic [ref=f144e1145]:
+                                    - generic [ref=f144e1146]: 5.2k
+                                    - text: sqft
+                                - generic [ref=f144e1148]: 1346 Waterford Green Dr, Marietta, GA 30068
+                                - generic [ref=f144e1150]: Sold
+                              - generic [ref=f144e1154]:
+                                - button "Save" [ref=f144e1156]
+                                - img "1346 Waterford Green Dr, Marietta, GA 30068" [ref=f144e1163]
+                    - button "Skip carousel"
+                  - generic [ref=f144e1164]:
+                    - generic [ref=f144e1165]: Comparative value
+                    - paragraph [ref=f144e1166]: Here's how this home's value estimate compares to similar homes nearby.
+                    - generic [ref=f144e1167]:
+                      - generic:
+                        - generic [ref=f144e1174]: "1"
+                        - generic [ref=f144e1177]: "2"
+                        - generic [ref=f144e1180]: "3"
+                        - generic [ref=f144e1183]: "4"
+                        - generic [ref=f144e1186]: "5"
+                    - generic [ref=f144e1189]:
+                      - generic [ref=f144e1190]: $800k
+                      - generic [ref=f144e1191]: $925k
+                      - generic [ref=f144e1192]: $1.05m
+                  - separator [ref=f144e485]
+                - generic [ref=f144e489]:
+                  - heading "Owner options" [level=2] [ref=f144e490]
+                  - generic [ref=f144e491]:
+                    - generic [ref=f144e492]:
+                      - generic [ref=f144e496]:
+                        - generic [ref=f144e497]: List your home for rent
+                        - paragraph [ref=f144e501]: Find your next renter with Zillow Rental Manager. Plus, with online applications, you can quickly screen prospective tenants – for free.
+                        - link "Learn more" [ref=f144e502] [cursor=pointer]:
+                          - /url: /rental-manager/?itc=NFSHDP_Rent
+                      - generic [ref=f144e504]:
+                        - paragraph [ref=f144e505]: $5,469/mo
+                        - paragraph [ref=f144e506]:
+                          - generic [ref=f144e507]:
+                            - text: Rent Zestimate
+                            - superscript [ref=f144e508]: ®
+                    - generic [ref=f144e509]:
+                      - generic [ref=f144e513]:
+                        - generic [ref=f144e514]: Refinance and save
+                        - paragraph [ref=f144e517]: Refinancing to a lower rate could help reduce your monthly payments and save thousands over the life of the loan.
+                        - link "See today's rates" [ref=f144e518] [cursor=pointer]:
+                          - /url: /refinance/?auto=true&zip=30068&value=947300&loantype=refinance#/location
+                      - generic [ref=f144e520]:
+                        - paragraph [ref=f144e521]: $5,921/mo
+                        - paragraph [ref=f144e522]: Est. payment
+                    - generic [ref=f144e1197]:
+                      - generic [ref=f144e1198]: Review your homeowners insurance
+                      - paragraph [ref=f144e1201]: Zillow Insurance Services makes it easy to explore new coverage to see if you can save.
+                      - link "Get a quote" [ref=f144e1202] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f144e526]:
+                  - heading "Explore your selling options" [level=2] [ref=f144e527]
+                  - generic [ref=f144e528]:
+                    - generic [ref=f144e533]:
+                      - paragraph [ref=f144e534]: Work with a Zillow partner agent
+                      - paragraph [ref=f144e535]: Leverage their expertise and Zillow's premium Showcase listings to get your home seen by more buyers.
+                      - link "Get started" [ref=f144e536] [cursor=pointer]:
+                        - /url: "/professionals/real-estate-agent-reviews/"
+                    - generic [ref=f144e543]:
+                      - paragraph [ref=f144e544]: List with your own agent
+                      - paragraph [ref=f144e545]: Get your home in front of millions of buyers by listing it on Zillow.
+                      - link "Learn how to do it" [ref=f144e546] [cursor=pointer]:
+                        - /url: "/sell/seller-resources/"
+                    - generic [ref=f144e553]:
+                      - paragraph [ref=f144e554]: Sell it yourself
+                      - paragraph [ref=f144e555]: Take full control of how buyers see your home on Zillow by listing For Sale by Owner (FSBO).
+                      - link "List your home" [ref=f144e556] [cursor=pointer]:
+                        - /url: /for-sale-by-owner/?zpid=14227640
+                - generic:
+                  - generic:
+                    - contentinfo "MLS information"
+                - generic [ref=f144e559]:
+                  - separator [ref=f144e560]
+                  - heading "Facts & features" [level=2] [ref=f144e561]
+                  - generic [ref=f144e562]:
+                    - generic [ref=f144e563]:
+                      - generic [ref=f144e564]:
+                        - heading "Interior" [level=3] [ref=f144e566]
+                        - generic [ref=f144e567]:
+                          - generic [ref=f144e568]:
+                            - heading "Bedrooms & bathrooms" [level=6] [ref=f144e569]
+                            - list [ref=f144e570]:
+                              - listitem [ref=f144e571]:
+                                - generic [ref=f144e572]: "Bedrooms: 4"
+                              - listitem [ref=f144e1204]:
+                                - generic [ref=f144e1205]: "Bathrooms: 4"
+                              - listitem [ref=f144e1206]:
+                                - generic [ref=f144e1207]: "Full bathrooms: 4"
+                          - generic [ref=f144e1208]:
+                            - heading "Heating" [level=6] [ref=f144e1209]
+                            - list [ref=f144e1210]:
+                              - listitem [ref=f144e1211]: Other, Gas
+                          - generic [ref=f144e1212]:
+                            - heading "Cooling" [level=6] [ref=f144e1213]
+                            - list [ref=f144e1214]:
+                              - listitem [ref=f144e1215]: Central
+                          - generic [ref=f144e1216]:
+                            - heading "Appliances" [level=6] [ref=f144e1217]
+                            - list [ref=f144e1218]:
+                              - listitem [ref=f144e1219]:
+                                - generic [ref=f144e1220]: "Included: Dishwasher, Microwave, Refrigerator"
+                          - generic [ref=f144e1221]:
+                            - heading "Features" [level=6] [ref=f144e1222]
+                            - list [ref=f144e1223]:
+                              - listitem [ref=f144e1224]:
+                                - generic [ref=f144e1225]: "Flooring: Hardwood"
+                              - listitem [ref=f144e1226]:
+                                - generic [ref=f144e1227]: "Has fireplace: Yes"
+                          - generic [ref=f144e1228]:
+                            - heading "Interior area" [level=6] [ref=f144e1229]
+                            - list [ref=f144e1230]:
+                              - listitem [ref=f144e1231]:
+                                - generic [ref=f144e1232]: "Total interior livable area: 4,774 sqft"
+                      - generic [ref=f144e575]:
+                        - heading "Property" [level=3] [ref=f144e577]
+                        - generic [ref=f144e578]:
+                          - generic [ref=f144e579]:
+                            - heading "Parking" [level=6] [ref=f144e580]
+                            - list [ref=f144e581]:
+                              - listitem [ref=f144e582]:
+                                - generic [ref=f144e583]: "Parking features: Garage - Attached"
+                          - generic [ref=f144e1233]:
+                            - heading "Features" [level=6] [ref=f144e1234]
+                            - list [ref=f144e1235]:
+                              - listitem [ref=f144e1236]:
+                                - generic [ref=f144e1237]: "Patio & porch: Deck"
+                              - listitem [ref=f144e1238]:
+                                - generic [ref=f144e1239]: "Exterior features: Other"
+                              - listitem [ref=f144e1240]:
+                                - generic [ref=f144e1241]: "On waterfront: Yes"
+                          - generic [ref=f144e584]:
+                            - heading "Lot" [level=6] [ref=f144e585]
+                            - list [ref=f144e586]:
+                              - listitem [ref=f144e587]:
+                                - generic [ref=f144e588]: "Size: 0.45 Acres"
+                          - generic [ref=f144e1242]:
+                            - heading "Details" [level=6] [ref=f144e1243]
+                            - list [ref=f144e1244]:
+                              - listitem [ref=f144e1245]:
+                                - generic [ref=f144e1246]: "Parcel number: 01022400250"
+                      - generic [ref=f144e589]:
+                        - heading "Construction" [level=3] [ref=f144e591]
+                        - generic [ref=f144e592]:
+                          - generic [ref=f144e593]:
+                            - heading "Type & style" [level=6] [ref=f144e594]
+                            - list [ref=f144e595]:
+                              - listitem [ref=f144e596]:
+                                - generic [ref=f144e597]: "Home type: SingleFamily"
+                          - generic [ref=f144e1247]:
+                            - heading "Materials" [level=6] [ref=f144e1248]
+                            - list [ref=f144e1249]:
+                              - listitem [ref=f144e1250]: brick
+                              - listitem [ref=f144e1251]:
+                                - generic [ref=f144e1252]: "Roof: Composition"
+                          - generic [ref=f144e598]:
+                            - heading "Condition" [level=6] [ref=f144e599]
+                            - list [ref=f144e600]:
+                              - listitem [ref=f144e601]:
+                                - generic [ref=f144e602]: "Year built: 1994"
+                      - generic [ref=f144e1253]:
+                        - heading "Utilities & green energy" [level=3] [ref=f144e1255]
+                        - list [ref=f144e1258]:
+                          - listitem [ref=f144e1259]:
+                            - generic [ref=f144e1260]: "Water: Public Water"
+                      - generic [ref=f144e1261]:
+                        - heading "Community & HOA" [level=3] [ref=f144e1263]
+                        - generic [ref=f144e1264]:
+                          - generic [ref=f144e1265]:
+                            - heading "HOA" [level=6] [ref=f144e1266]
+                            - list [ref=f144e1267]:
+                              - listitem [ref=f144e1268]:
+                                - generic [ref=f144e1269]: "Has HOA: Yes"
+                              - listitem [ref=f144e1270]:
+                                - generic [ref=f144e1271]: "HOA fee: $21 monthly"
+                          - generic [ref=f144e1272]:
+                            - heading "Location" [level=6] [ref=f144e1273]
+                            - list [ref=f144e1274]:
+                              - listitem [ref=f144e1275]:
+                                - generic [ref=f144e1276]: "Region: Marietta"
+                      - generic [ref=f144e603]:
+                        - heading "Financial & listing details" [level=3] [ref=f144e605]
+                        - list [ref=f144e608]:
+                          - listitem [ref=f144e609]:
+                            - generic [ref=f144e610]: "Price per square foot: $198/sqft"
+                          - listitem [ref=f144e1277]:
+                            - generic [ref=f144e1278]: "Tax assessed value: $715,030"
+                          - listitem [ref=f144e1279]:
+                            - generic [ref=f144e1280]: "Annual tax amount: $8,623"
+                    - button "Show more" [ref=f144e1553] [cursor=pointer]
+                - generic [ref=f144e1289]:
+                  - heading "Services availability" [level=5] [ref=f144e1291]
+                  - iframe [ref=f144e1557]:
+                    - /baseURI: https://3a50dccbcffddaff3a2eff86537d520a.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+                    - generic [ref=f158e1]:
+                      - link "Hyper-fast internet " [ref=f158e3] [cursor=pointer]:
+                        - /url: https://adclick.g.doubleclick.net/pcs/click%253Fxai%253DAKAOjst5y0FeE1l2ZJjdIgfNdpDhFXh0__zSSWJHVSpsQ1yMW9y-fxIgj7VP_gZ4cwWKZ5Id7FXsKylXcRduicEayT_hAhg4DucvMQP4MjcGWKXqLrFpJCfTsIW87qMtNLojuFu_7BZCgVrDnZcCbbjbdAzSlJUMr8a_mAb1_pLHL3TUBXYqQRHNB8IHXvx3SWeaCB8VI3N90__g4Rxps5y-oadd12hmbTRh_exNkP-R9hi40HfsMJq3rJg0VotAWIQf58BgCaL_cl__shKWa9Gi5X3utsIfxfcnBoSQ1PkBpAHHioKDxCNynh3ykcYKyqoF6Ce5LzZxKkY2RBKkVGeFJ7DKFgr3snWAUlUF05D6zhfHsn6E9vqqMQukZ5U2f7_UpkKxOAoK_4BmW7tsck78vAaL-LBs0Hs4g-owlW8U0u4mNeXU5gQN%2526sai%253DAMfl-YQ_JUWgBngIja4Yp-2xddWYsQt5tfWg0iJlZBuKgAtj9SYUiz2fV8p654dZPLmLCYXhgrpsrhTnpmJXB6T6YjsDcg2SmWOPMo8ZD3XPojvv4RVBpH3MYxtioVMqyiZ1e6qquPbUyO4y22IK0qmV0EuoZc3xXTrbFmah-emjfqbnK2maCRRtOzS7hQ5kYBgSrb2upCYh3VRx4gsVj31DD4j4BqH8puD7tvGAsv2MjwzMHJBtmDMMXqXU3s6gq49etx0B3hD5x9VZRfVZH5nYVIOi1NzmxYqTPcvoJue9cNR8jIbyinrTGhNLQnS-leyoT9AcmGjpzB19CbaFY6QyIRzqVeRP8Zu5Trw6H1_DuImvTKrDkto2nqMETnizCky9WeMMeF9vc83S5ONP6L_RL-XRXKyh4kjJNm0wG8w7%2526sig%253DCg0ArKJSzHtEGIXJIQlQEAE%2526fbs_aeid%253D%25255Bgw_fbsaeid%25255D%2526urlfix%253D1%2526adurl%253Dhttps://ad.doubleclick.net/ddm/trackclk/N424004.127722ZILLOWINC/B34834059.459136881;dc_trk_aid=653280585;dc_trk_cid=266097277;u=__AP1_np_ia_927836527PA__;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=;gdpr_consent=;ltd=;dc_tdv=1
+                        - generic [ref=f158e5]:
+                          - generic [ref=f158e7]:
+                            - text: Hyper-fast internet
+                            - generic [ref=f158e8]: 
+                          - text: 
+                      - iframe
+              - generic [ref=f144e258]:
+                - group [ref=f144e261]:
+                  - generic [ref=f144e262]:
+                    - heading "Get a cash offer in 3 minutes" [level=5] [ref=f144e263]
+                    - generic [ref=f144e264]:
+                      - generic [ref=f144e265]: Find out how much your home could sell for in as little as 3 minutes with a no-obligation cash offer.
+                      - generic [ref=f144e266]:
+                        - generic [ref=f144e267]: Estimated market value
+                        - heading "$947,300" [level=4] [ref=f144e271]
+                        - button "What is this number?" [ref=f144e274] [cursor=pointer]
+                    - button "Start now" [ref=f144e276] [cursor=pointer]
+                - button "Claim home" [ref=f144e279] [cursor=pointer]
+            - generic [ref=f144e619]:
+              - generic [ref=f144e1294]:
+                - iframe [ref=f144e1561]:
+                  - /baseURI: https://3a50dccbcffddaff3a2eff86537d520a.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+                  - generic [ref=f160e1]:
+                    - generic [ref=f160e5]:
+                      - generic [ref=f160e8]:
+                        - link [ref=f160e9] [cursor=pointer]:
+                          - /url: https://adclick.g.doubleclick.net/aclk?sa=L&ai=C3bhNvd8ma8rMGPWRp9oPq-7ZyQuI76j0XN69t5avAcCNtwEQASCQgogXYMnGxIfgo7QQyAEJ4AIAqAMByAMCqgTwAk_QHUf5bv1jQ6Vx5fKkyFQaunlXqcZDAAIio_ihWwcXy7M0FTAnuvtUSRybAA8fFuCCAvYbV4CLkXW088mlZxPZqH0Vmgvv2eMHeEFCRlMaoFts4cxIseq7qXv3qfBBCCm8bFvNdHTaRhYyNlMSXXwzbg-4pfcVbZgt8Oql-NFIDteYR4264JaL967-R7b5o7WmxDQvkQIOmwTiST2gZB1L-FUGTgTPf6WvLnGL55EVhdk7cVooTtfbcOnbJm7GrDskAbTjUd4lgT6bFZANd8cE0h_JCAZfrcdMQ42B2nULpqdPCE9y2LfP_0kGS2W_Mh0AeEXo5iQ_ptFbpNMnI1hhvWFxGakplFNh4NVpKPa8Z2vKmU3Eqp0pf3ZXxI3exwo6CccPcS3Ulg2zVPZJuIQXe9Ye1eBxeZQNDQi9VqSc8SWL0ynPh6fJK-OOi__Ms9nteDEPWn1xuTU2l5t4mytTNBWapC0uYluzeFChf5_B4AQBgAaZ8aStpq3wlIYBoAYhqAeT2LECqAeU2LECqAeV2LECqAep67ECqAemvhuoB5bYG6gHqpuxAqgH_56xAqgH35-xAqgHrb6xAqgHv9OxAtgHANIIMAiAYRABMgiKgoCAgICACDoPgECAwICAgICogAKog5AYSL39wTpYwMP6257gmANgAPoLAggBgAwBqg0CVVPiDRMIuoL7257gmAMV9chJBR0rdza56g0TCLDl-9ue4JgDFfXISQUdK3c2uYgO____________AdAVAYAXAbIXEBgMKgo4MTI4MDI3ODk4UAGqGBcJGNnOd4ZRGkESCjgxMjgwMjc4OTgYAQ&num=1&sig=AOD64_0unkcgA5KkO-sP3D2SnHwBbLwyIg&adurl=https://exch.quantserve.com/r?gpp=DBABzw~1YNN~BVVqAAAAAAJQ.QA&gpp_sid=7&a=p-1RYxePXT9bCS2&labels=_qc.clk,_click.adserver.rtb,_click.rand.1183764635&rtbip=192.184.70.74&rtb_id=CdQQMCqU9L8WEQMwMCqU9L8WGDx8evlHnmSJzdeW6pg&redirecturl3=https://servedby.flashtalking.com/click/8/225725;7902652;6544789;210;0/?gpp_sid=7&gdpr=0&ft_impID=AFB0BFC6-52B4-A18A-4585-4367C5F3F01E&ft_custom=ovJkTJ-zJGenuSNKv7gweJvoN2yswDW15gI=&g=6927D02FC9DFFB&random=957032.4131361329&ft_width=300&ft_height=250&url=https://www.adobe.com/creativecloud/photography.html?sdid=RPZBN3LK&mv=display&mv2=display
+                          - img "Click Here" [ref=f160e10]
+                        - link [ref=f160e12] [cursor=pointer]:
+                          - /url: http://www.youronlinechoices.com/
+                          - img "AdChoices arrow" [ref=f160e13]
+                      - link [ref=f160e14] [cursor=pointer]:
+                        - /url: "https://pixel.quantcount.com/r?a=p-9fYuixa7g_Hm2;rand=1183764635;labels=_click.creative.iab,_qc.iab.clk.p-1RYxePXT9bCS2.${LINE_ITEM_ID}.11124483;redirecturl2=http://www.quantcast.com/adchoices"
+                    - iframe
+                    - iframe
+                - iframe [ref=f144e1565]:
+                  - /baseURI: https://3a50dccbcffddaff3a2eff86537d520a.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+                  - generic [ref=f161e1]:
+                    - generic [ref=f161e5]:
+                      - insertion [ref=f161e7]:
+                        - iframe [ref=f161e8]:
+                          - /baseURI: https://ad.doubleclick.net/ddm/adi/N1337415.3752770-QUANTCAST/B26168715.358384322;dc_ver=107.319;sz=300x250;u_sd=2;gdpr=0;dc_adk=2235425244;ord=b8e0yz;click=https%3A%2F%2Fexch.quantserve.com%2Fr%3Fgpp%3DDBABzw~1YNN~BVVqAAAAAAJQ.QA%26gpp_sid%3D7%26a%3Dp-SNr40Ehwe26Xy%26labels%3D_qc.clk%2C_click.adserver.rtb%2C_click.rand.1113360426%26rtbip%3D192.184.70.170%26rtb_id%3DCaAwMDqU9L8WERMgMDqU9L8WGDyQ6-I8hvGsn07A7Yo%26redirecturl3%3D;uach=WyJtYWNPUyIsIjI3LjIuMSIsImFybSIsIiIsIjE1OS4wLjgxNTQuMTA4IixudWxsLDAsbnVsbCwiNjQiLFtbIkdvb2dsZSBDaHJvbWUiLCIxNTkuMC44MTU0LjEwOCJdLFsiTm90L0EpQnJhbmQiLCI4LjAuMC4wIl0sWyJDaHJvbWl1bSIsIjE1OS4wLjgxNTQuMTA4Il1dLDBd;dc_rfl=1,https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F962-Glenverness-Dr-Marietta-GA-30068%2F14227640_zpid%2F$0;xdt=1;crlt=OMAzQMu9r6;cmpl=32;gcsr=m;stc=1;chaa=1;sttr=2;prcl=s
+                          - link [ref=f163e4] [cursor=pointer]:
+                            - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsv-Nfufbl5JJzK0T1XsEiFtgPX5X8DeUlSDZCmItAqlVC7qwAMUDAqiBJR6X4q5LNTzR_---B_k0ePdp_moIjRktfS4EhJ8YLMP4YIncYcZomzyjcTwtWmIzjZBDeikMZJKSMs7pdcZya3UoU1mvoKdlWJd--G18ADkQMiMUn6Zn6bLyOSkd_uuuh9EX4mi55tUxunYBzXzc6HVDOK2IjiGBRLzmS4Y3olD7p9gLbu2AsH3QzikzmTTYkf99Hr3eeBu1x1_1wWfG59fLK116r6yQCY0J2DcGJgcnagFxXEGgEaTQvuv6K6Gmwz4155HJs_N0ckhOj0P4iob3ZCNQJKWbuo9Or01TrhP9hFu7yE4DVvFimvO66mKT21KxgmOaRJUW2vL19ryBYksjK86PUNh1CAUcbcL_v_dEhfD4Oui_DwW_4c199dBe3lCiGXgsJM5&sai=AMfl-YRxYNuOt97NAEElMZZhGXej2kt_8hxc00qTRI_NxVeHt6wWP8SapkOPdNjFR7dfaEbVv8YLneIVL9d1ifgwaXgTK7B__lQivX7_Pm7yd95zSOy0ph9i1DnWhS1qoWeydgkH61VnwOwFkMqmg3Jkmx6geCL2EgQOgHJDdqRT7rHDUe1CMFkIZRkHTeVHXFW9Qk_Tw16TkDefH4cw78Wz2e0JRT2jJMdvTe3oFNsjr0hitvFNhn1oIZ1OLtQkqf49W7VMPdvc06FiMeWVzhATPwy3AkN-AdW5q66KY7PyX2y4SeHJ9lX7skBUc3-sRmg6ecdlEppmJGQ0ioaySvUgKpKQ0zbzabI&sig=Cg0ArKJSzKioKR7QRgfw&cry=1&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://exch.quantserve.com/r%3Fgpp%3DDBABzw~1YNN~BVVqAAAAAAJQ.QA%26gpp_sid%3D7%26a%3Dp-SNr40Ehwe26Xy%26labels%3D_qc.clk,_click.adserver.rtb,_click.rand.1113360426%26rtbip%3D192.184.70.170%26rtb_id%3DCaAwMDqU9L8WERMgMDqU9L8WGDyQ6-I8hvGsn07A7Yo%26redirecturl3%3Dhttps://donorservices.alz.org/page/FUNVTUAYTKY%253Futm_campaign%253Devg%2526utm_source%253Dquantcast%2526utm_medium%253Ddisplay%2526utm_content%253Dacq_oct_rethink%2526c_src%253D%2526c_src2%253D%2526dclid%253D%2525edclid!%2526gad_source%253D7%2526gad_campaignid%253D19635044360
+                            - img "Advertisement" [ref=f163e5]
+                      - link [ref=f161e9] [cursor=pointer]:
+                        - /url: "https://pixel.quantcount.com/r?a=p-9fYuixa7g_Hm2;rand=1113360426;labels=_click.creative.iab,_qc.iab.clk.p-SNr40Ehwe26Xy.${LINE_ITEM_ID}.10995366;redirecturl2=http://www.quantcast.com/adchoices"
+                    - iframe
+              - list [ref=f144e622]:
+                - listitem [ref=f144e623]:
+                  - link "Georgia" [ref=f144e624] [cursor=pointer]:
+                    - /url: "/ga/"
+                - listitem [ref=f144e1295]:
+                  - generic [aria-hidden] [ref=f144e1296]: •
+                  - link "Cobb County" [ref=f144e1297] [cursor=pointer]:
+                    - /url: "/cobb-county-ga/"
+                - listitem [ref=f144e625]:
+                  - generic [aria-hidden] [ref=f144e626]: •
+                  - link "Marietta" [ref=f144e627] [cursor=pointer]:
+                    - /url: "/marietta-ga/"
+                - listitem [ref=f144e628]:
+                  - generic [aria-hidden] [ref=f144e629]: •
+                  - link "30068" [ref=f144e630] [cursor=pointer]:
+                    - /url: "/marietta-ga-30068/"
+                - listitem [ref=f144e631]:
+                  - generic [aria-hidden] [ref=f144e632]: •
+                  - strong [ref=f144e633]: 962 Glenverness Dr
+              - generic [ref=f144e635]:
+                - generic [ref=f144e636]:
+                  - heading "Nearby cities" [level=2] [ref=f144e1298]
+                  - list [ref=f144e1300]:
+                    - listitem [ref=f144e1301]:
+                      - link "Acworth Real estate" [ref=f144e1302] [cursor=pointer]:
+                        - /url: "/acworth-ga/"
+                    - listitem [ref=f144e1304]:
+                      - link "Austell Real estate" [ref=f144e1305] [cursor=pointer]:
+                        - /url: "/austell-ga/"
+                    - listitem [ref=f144e1307]:
+                      - link "Kennesaw Real estate" [ref=f144e1308] [cursor=pointer]:
+                        - /url: "/kennesaw-ga/"
+                    - listitem [ref=f144e1310]:
+                      - link "Mableton Real estate" [ref=f144e1311] [cursor=pointer]:
+                        - /url: "/mableton-ga/"
+                    - listitem [ref=f144e1313]:
+                      - link "Marietta Real estate" [ref=f144e1314] [cursor=pointer]:
+                        - /url: "/marietta-ga/"
+                    - listitem [ref=f144e1316]:
+                      - link "Powder Springs Real estate" [ref=f144e1317] [cursor=pointer]:
+                        - /url: "/powder-springs-ga/"
+                    - listitem [ref=f144e1319]:
+                      - link "Smyrna Real estate" [ref=f144e1320] [cursor=pointer]:
+                        - /url: "/smyrna-ga/"
+                    - listitem [ref=f144e1322]:
+                      - link "Vinings Real estate" [ref=f144e1323] [cursor=pointer]:
+                        - /url: "/vinings-ga/"
+                  - button "Show more" [ref=f144e674] [cursor=pointer]
+                - contentinfo [ref=f144e680]:
+                  - navigation [ref=f144e682]:
+                    - list [ref=f144e683]:
+                      - listitem [ref=f144e684]:
+                        - link "About" [ref=f144e685] [cursor=pointer]:
+                          - /url: "/z/corp/about/"
+                      - listitem [ref=f144e686]:
+                        - link "Zestimates" [ref=f144e687] [cursor=pointer]:
+                          - /url: "/zestimate/"
+                      - listitem [ref=f144e688]:
+                        - link "News" [ref=f144e689] [cursor=pointer]:
+                          - /url: "/news/"
+                      - listitem [ref=f144e690]:
+                        - link "Research" [ref=f144e691] [cursor=pointer]:
+                          - /url: "/research/"
+                      - listitem [ref=f144e692]:
+                        - link "Careers" [ref=f144e693] [cursor=pointer]:
+                          - /url: "/careers/"
+                      - listitem [ref=f144e694]:
+                        - link "Applicant Privacy Notice" [ref=f144e695] [cursor=pointer]:
+                          - /url: "/careers/global-applicant-privacy-notice/"
+                      - listitem [ref=f144e696]:
+                        - link "Help" [ref=f144e697] [cursor=pointer]:
+                          - /url: https://www.zillow.help/
+                      - listitem [ref=f144e698]:
+                        - link "Advertise" [ref=f144e699] [cursor=pointer]:
+                          - /url: "/partners/advertise/"
+                      - listitem [ref=f144e700]:
+                        - link "Fair Housing Guide" [ref=f144e701] [cursor=pointer]:
+                          - /url: "/rental-manager/resources/fair-housing-guide/"
+                      - listitem [ref=f144e702]:
+                        - link "Advocacy" [ref=f144e703] [cursor=pointer]:
+                          - /url: https://advocacy.zillowgroup.com/
+                      - listitem [ref=f144e704]:
+                        - link "Terms of use" [ref=f144e705] [cursor=pointer]:
+                          - /url: "/z/corp/terms/"
+                      - listitem [ref=f144e706]:
+                        - link "Privacy Notice" [ref=f144e707] [cursor=pointer]:
+                          - /url: https://www.zillowgroup.com/zg-privacy-policy/
+                      - listitem [ref=f144e708]:
+                        - link "Ad Choices" [ref=f144e709] [cursor=pointer]:
+                          - /url: https://www.zillowgroup.com/zg-privacy-policy/#third-party
+                      - listitem [ref=f144e710]:
+                        - link "Cookie Preference" [ref=f144e711] [cursor=pointer]:
+                          - /url: javascript:;
+                      - listitem [ref=f144e712]:
+                        - link "Learn" [ref=f144e713] [cursor=pointer]:
+                          - /url: "/learn/"
+                      - listitem [ref=f144e714]:
+                        - link "AI" [ref=f144e715] [cursor=pointer]:
+                          - /url: "/tech/"
+                      - listitem [ref=f144e716]:
+                        - link "Mobile Apps" [ref=f144e717] [cursor=pointer]:
+                          - /url: "/buy/app-download/"
+                    - list [ref=f144e718]:
+                      - listitem [ref=f144e719]:
+                        - link "Trulia" [ref=f144e720] [cursor=pointer]:
+                          - /url: https://www.trulia.com/
+                      - listitem [ref=f144e721]:
+                        - link "StreetEasy" [ref=f144e722] [cursor=pointer]:
+                          - /url: https://streeteasy.com/
+                      - listitem [ref=f144e723]:
+                        - link "HotPads" [ref=f144e724] [cursor=pointer]:
+                          - /url: https://hotpads.com/
+                      - listitem [ref=f144e725]:
+                        - link "Out East" [ref=f144e726] [cursor=pointer]:
+                          - /url: https://outeast.com/
+                    - link "Do not sell or share my personal information" [ref=f144e728] [cursor=pointer]:
+                      - /url: https://privacy.zillowgroup.com/cookie
+                      - text: Do Not Sell or Share My Personal Information
+                      - generic [aria-hidden] [ref=f144e729]: →
+                  - generic [ref=f144e730]:
+                    - paragraph [ref=f144e732]:
+                      - text: Zillow Group is committed to ensuring digital accessibility for individuals with disabilities. We are continuously working to improve the accessibility of our web experience for everyone, and we welcome feedback and accommodation requests. If you wish to report an issue or seek an accommodation, please
+                      - link "let us know" [ref=f144e733] [cursor=pointer]:
+                        - /url: https://www.zillow.help/contact-us
+                      - text: .
+                    - paragraph [ref=f144e735]:
+                      - link "Affiliated Business Arrangement Disclosure" [ref=f144e736] [cursor=pointer]:
+                        - /url: "/affiliated-business-arrangement-disclosure/"
+                      - text: Zillow, Inc. holds real estate brokerage
+                      - link "licenses" [ref=f144e737] [cursor=pointer]:
+                        - /url: "/c/info/real-estate-licenses/"
+                      - text: in multiple states. Zillow (Canada), Inc. holds real estate brokerage
+                      - link "licenses" [ref=f144e738] [cursor=pointer]:
+                        - /url: "/c/info/real-estate-licenses/"
+                      - text: "in multiple provinces.All mortgage lending products and information provided by Zillow Home Loans, LLC, NMLS #10287."
+                      - link "NMLS Consumer Access" [ref=f144e739] [cursor=pointer]:
+                        - /url: https://www.nmlsconsumeraccess.org/
+                      - text: Licensed Mortgage Banker, N.Y.S. Department of Financial Services2600 Michelson Drive, Suite 1201, Irvine, CA 92612 | Equal Housing Lender |
+                      - link "Licensing Information" [ref=f144e740] [cursor=pointer]:
+                        - /url: "/homeloans/licensing/"
+                      - link "§ 442-H New York Standard Operating Procedures" [ref=f144e741] [cursor=pointer]:
+                        - /url: https://www.zillowstatic.com/s3/pfs/static/SOP_NYS_10-4-23.pdf
+                      - link "§ New York Fair Housing Notice" [ref=f144e742] [cursor=pointer]:
+                        - /url: https://www.zillowstatic.com/s3/pfs/static/fairhousingnotice_10-4-23.pdf
+                      - text: "TREC:"
+                      - link "Information about brokerage services" [ref=f144e743] [cursor=pointer]:
+                        - /url: https://delivery.digitallibrary.zillowgroup.com/public/TRECNO.IABS1-1INFORMATIONABOUTBROKERAGESERVICES_pdf_Original.pdf
+                      - text: ","
+                      - link "Consumer protection notice" [ref=f144e744] [cursor=pointer]:
+                        - /url: https://www.trec.texas.gov/forms/consumer-protection-notice
+                      - text: "California DRE #1522444"
+                      - link "Contact Zillow, Inc. Brokerage" [ref=f144e745] [cursor=pointer]:
+                        - /url: "/c/info/contact-us/"
+                    - paragraph [ref=f144e747]: For listings in Canada, the trademarks REALTOR®, REALTORS®, and the REALTOR® logo are controlled by The Canadian Real Estate Association (CREA) and identify real estate professionals who are members of CREA. The trademarks MLS®, Multiple Listing Service® and the associated logos are owned by CREA and identify the quality of services provided by real estate professionals who are members of CREA. Used under license.
+                    - list [ref=f144e748]:
+                      - listitem [ref=f144e749]:
+                        - link "Download on the App Store" [ref=f144e750] [cursor=pointer]:
+                          - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_ios-download
+                          - img "App store logo" [ref=f144e751]
+                      - listitem [ref=f144e752]:
+                        - link "Get it on Google play" [ref=f144e753] [cursor=pointer]:
+                          - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_android-download
+                          - img "Google play logo" [ref=f144e754]
+                    - list [ref=f144e755]:
+                      - listitem [ref=f144e756]:
+                        - link "Zillow.com homepage" [ref=f144e757] [cursor=pointer]:
+                          - /url: /
+                          - img "Zillow logo" [ref=f144e758]
+                      - listitem [ref=f144e759]:
+                        - generic [ref=f144e760]:
+                          - text: "Follow us:"
+                          - link "Visit us on Facebook" [ref=f144e761] [cursor=pointer]:
+                            - /url: http://www.facebook.com/Zillow
+                            - generic [ref=f144e765]: Visit us on facebook
+                          - link "Visit us on Instagram" [ref=f144e766] [cursor=pointer]:
+                            - /url: https://www.instagram.com/zillow
+                            - generic [ref=f144e773]: Visit us on instagram
+                          - link "Visit us on TikTok" [ref=f144e774] [cursor=pointer]:
+                            - /url: https://www.tiktok.com/@zillow
+                            - generic [ref=f144e778]: Visit us on tiktok
+                      - listitem [ref=f144e779]:
+                        - generic [ref=f144e780]: © 2006 to 2026 Zillow
+                        - generic [aria-hidden] [ref=f144e781]: © 2006-2026 Zillow
+                        - link "Equal Housing Opportunity" [ref=f144e783] [cursor=pointer]:
+                          - /url: https://www.hud.gov/program_offices/fair_housing_equal_opp
+                  - img "Footer art" [ref=f144e791]
+        - generic [ref=f144e1567]:
+          - region "filters" [ref=f144e1568]:
+            - generic [ref=f144e1574]:
+              - generic [ref=f144e1575] [cursor=pointer]: Search
+              - generic [ref=f144e1576]:
+                - group [ref=f144e1578]:
+                  - combobox "Search" [ref=f144e1579]: Marietta GA
+                  - generic [ref=f144e1580]:
+                    - button "Clear search text" [ref=f144e1581] [cursor=pointer]
+                    - button "Submit Search" [ref=f144e1585] [cursor=pointer]
+                - generic [ref=f144e1589]: No options are currently available.
+            - generic [ref=f144e1592]:
+              - button "For sale" [pressed] [ref=f144e1594] [cursor=pointer]
+              - button "Price" [ref=f144e1600] [cursor=pointer]
+              - button "Beds & baths" [ref=f144e1605] [cursor=pointer]
+              - button "Property type" [ref=f144e1611] [cursor=pointer]
+              - button "Filters" [ref=f144e1617] [cursor=pointer]
+            - button "Save search" [ref=f144e1626] [cursor=pointer]
+          - generic [ref=f144e1628]:
+            - generic [ref=f144e1629]:
+              - main [ref=f144e1630]:
+                - generic [ref=f144e1631]:
+                  - heading "Marietta GA Real Estate & Homes For Sale" [level=2] [ref=f144e1635]
+                  - generic [ref=f144e1636]:
+                    - heading "313 results" [level=2] [ref=f144e1637]
+                    - button "Sort options, Homes for You selected" [ref=f144e1639] [cursor=pointer]:
+                      - generic [ref=f144e1640]: "Sort: Homes for You"
+                - list [ref=f144e1644]:
+                  - listitem [ref=f144e1645]:
+                    - generic [ref=f144e1647]:
+                      - time
+                      - generic "286 River Cliff Gate SE, Marietta, GA 30067" [ref=f144e1648]:
+                        - generic [ref=f144e1649] [cursor=pointer]:
+                          - link "$1,025,000" [ref=f144e1651]:
+                            - /url: "/homedetails/286-River-Cliff-Gate-SE-Marietta-GA-30067/14282452_zpid/"
+                          - generic [ref=f144e1655]:
+                            - list [ref=f144e1656]:
+                              - listitem [ref=f144e1657]: 5 bds
+                              - listitem [ref=f144e1659]: 4 ba
+                              - listitem [ref=f144e1661]: 3,812 sqft
+                            - text: Active
+                          - link "286 River Cliff Gate SE, Marietta, GA 30067" [ref=f144e1662]:
+                            - /url: "/homedetails/286-River-Cliff-Gate-SE-Marietta-GA-30067/14282452_zpid/"
+                          - generic [ref=f144e1664]: OPENDOOR BROKERAGE
+                          - button "Show more" [ref=f144e1666]:
+                            - generic [ref=f144e1667]: More
+                        - generic [ref=f144e1670] [cursor=pointer]:
+                          - generic:
+                            - generic "Showcase" [ref=f144e1672]
+                            - button "Save" [ref=f144e1674]
+                          - generic [ref=f144e1680]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f144e1681]
+                              - button "Next photo" [ref=f144e1685]
+                            - group "Slide 1 of 39" [ref=f144e1690]:
+                              - link [ref=f144e1691]:
+                                - /url: "/homedetails/286-River-Cliff-Gate-SE-Marietta-GA-30067/14282452_zpid/"
+                                - img "286 River Cliff Gate SE, Marietta, GA 30067" [ref=f144e1693]
+                  - listitem [ref=f144e1698]:
+                    - generic [ref=f144e1700]:
+                      - time
+                      - generic "3028 Canton View Walk, Marietta, GA 30068" [ref=f144e1701]:
+                        - generic [ref=f144e1702] [cursor=pointer]:
+                          - link "$1,675,000" [ref=f144e1704]:
+                            - /url: "/homedetails/3028-Canton-View-Walk-Marietta-GA-30068/80385207_zpid/"
+                          - generic [ref=f144e1708]:
+                            - list [ref=f144e1709]:
+                              - listitem [ref=f144e1710]: 6 bds
+                              - listitem [ref=f144e1712]: 5 ba
+                              - listitem [ref=f144e1714]: 6,923 sqft
+                            - text: Active
+                          - link "3028 Canton View Walk, Marietta, GA 30068" [ref=f144e1715]:
+                            - /url: "/homedetails/3028-Canton-View-Walk-Marietta-GA-30068/80385207_zpid/"
+                          - generic [ref=f144e1717]: BHHS GEORGIA PROPERTIES
+                          - button "Show more" [ref=f144e1719]:
+                            - generic [ref=f144e1720]: More
+                        - generic [ref=f144e1723] [cursor=pointer]:
+                          - generic:
+                            - generic "Showcase" [ref=f144e1725]
+                            - button "Save" [ref=f144e1727]
+                          - generic [ref=f144e1733]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f144e1734]
+                              - button "Next photo" [ref=f144e1738]
+                            - group "Slide 1 of 76" [ref=f144e1743]:
+                              - link [ref=f144e1744]:
+                                - /url: "/homedetails/3028-Canton-View-Walk-Marietta-GA-30068/80385207_zpid/"
+                                - img "3028 Canton View Walk, Marietta, GA 30068" [ref=f144e1746]
+                  - listitem [ref=f144e1751]:
+                    - generic [ref=f144e1753]:
+                      - time
+                      - generic "3155 Hembree Trace Dr, Marietta, GA 30062" [ref=f144e1754]:
+                        - generic [ref=f144e1755] [cursor=pointer]:
+                          - link "$800,000" [ref=f144e1757]:
+                            - /url: "/homedetails/3155-Hembree-Trace-Dr-Marietta-GA-30062/14249629_zpid/"
+                          - generic [ref=f144e1761]:
+                            - list [ref=f144e1762]:
+                              - listitem [ref=f144e1763]: 5 bds
+                              - listitem [ref=f144e1765]: 5 ba
+                              - listitem [ref=f144e1767]: 4,397 sqft
+                            - text: Active Under Contract
+                          - link "3155 Hembree Trace Dr, Marietta, GA 30062" [ref=f144e1768]:
+                            - /url: "/homedetails/3155-Hembree-Trace-Dr-Marietta-GA-30062/14249629_zpid/"
+                          - generic [ref=f144e1770]: LOKATION REAL ESTATE LLC
+                          - button "Show more" [ref=f144e1772]:
+                            - generic [ref=f144e1773]: More
+                        - generic [ref=f144e1776] [cursor=pointer]:
+                          - generic:
+                            - generic "Showcase" [ref=f144e1778]
+                            - button "Save" [ref=f144e1780]
+                          - generic [ref=f144e1786]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f144e1787]
+                              - button "Next photo" [ref=f144e1791]
+                            - group "Slide 1 of 45" [ref=f144e1796]:
+                              - link [ref=f144e1797]:
+                                - /url: "/homedetails/3155-Hembree-Trace-Dr-Marietta-GA-30062/14249629_zpid/"
+                                - img "3155 Hembree Trace Dr, Marietta, GA 30062" [ref=f144e1799]
+                  - listitem [ref=f144e1804]:
+                    - generic [ref=f144e1806]:
+                      - time
+                      - generic "4474 Cove Island Dr NE, Marietta, GA 30067" [ref=f144e1807]:
+                        - generic [ref=f144e1808] [cursor=pointer]:
+                          - link "$899,950" [ref=f144e1810]:
+                            - /url: "/homedetails/4474-Cove-Island-Dr-NE-Marietta-GA-30067/2070136014_zpid/"
+                          - generic [ref=f144e1814]:
+                            - list [ref=f144e1815]:
+                              - listitem [ref=f144e1816]: 6 bds
+                              - listitem [ref=f144e1818]: 5 ba
+                              - listitem [ref=f144e1820]: 5,173 sqft
+                            - text: Active
+                          - link "4474 Cove Island Dr NE, Marietta, GA 30067" [ref=f144e1821]:
+                            - /url: "/homedetails/4474-Cove-Island-Dr-NE-Marietta-GA-30067/2070136014_zpid/"
+                          - generic [ref=f144e1823]: MATTHEWS REAL ESTATE GROUP
+                          - button "Show more" [ref=f144e1825]:
+                            - generic [ref=f144e1826]: More
+                        - generic [ref=f144e1829] [cursor=pointer]:
+                          - generic:
+                            - generic "79 days on Zillow" [ref=f144e1831]
+                            - button "Save" [ref=f144e1833]
+                          - generic [ref=f144e1839]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f144e1840]
+                              - button "Next photo" [ref=f144e1844]
+                            - group "Slide 1 of 110" [ref=f144e1849]:
+                              - link [ref=f144e1850]:
+                                - /url: "/homedetails/4474-Cove-Island-Dr-NE-Marietta-GA-30067/2070136014_zpid/"
+                                - img "4474 Cove Island Dr NE, Marietta, GA 30067" [ref=f144e1852]
+                  - listitem [ref=f144e1857]:
+                    - generic [ref=f144e1859]:
+                      - time
+                      - generic "3500 Pebble Hill Dr, Marietta, GA 30062" [ref=f144e1860]:
+                        - generic [ref=f144e1861] [cursor=pointer]:
+                          - link "$525,000" [ref=f144e1863]:
+                            - /url: "/homedetails/3500-Pebble-Hill-Dr-Marietta-GA-30062/14240901_zpid/"
+                          - generic [ref=f144e1867]:
+                            - list [ref=f144e1868]:
+                              - listitem [ref=f144e1869]: 4 bds
+                              - listitem [ref=f144e1871]: 3 ba
+                              - listitem [ref=f144e1873]: 3,269 sqft
+                            - text: Active Under Contract
+                          - link "3500 Pebble Hill Dr, Marietta, GA 30062" [ref=f144e1874]:
+                            - /url: "/homedetails/3500-Pebble-Hill-Dr-Marietta-GA-30062/14240901_zpid/"
+                          - generic [ref=f144e1876]: ENGEL & VÖLKERS ATLANTA
+                          - button "Show more" [ref=f144e1878]:
+                            - generic [ref=f144e1879]: More
+                        - generic [ref=f144e1882] [cursor=pointer]:
+                          - generic:
+                            - generic "Plentiful cream cabinetry" [ref=f144e1884]
+                            - button "Save" [ref=f144e1886]
+                          - generic [ref=f144e1892]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f144e1893]
+                              - button "Next photo" [ref=f144e1897]
+                            - group "Slide 1 of 54" [ref=f144e1902]:
+                              - link [ref=f144e1903]:
+                                - /url: "/homedetails/3500-Pebble-Hill-Dr-Marietta-GA-30062/14240901_zpid/"
+                                - img "3500 Pebble Hill Dr, Marietta, GA 30062" [ref=f144e1905]
+                  - listitem [ref=f144e1910]:
+                    - generic [ref=f144e1912]:
+                      - time
+                      - generic "4970 Karls Gate Dr, Marietta, GA 30068" [ref=f144e1913]:
+                        - generic [ref=f144e1914] [cursor=pointer]:
+                          - link "$700,000" [ref=f144e1916]:
+                            - /url: "/homedetails/4970-Karls-Gate-Dr-Marietta-GA-30068/14224785_zpid/"
+                          - generic [ref=f144e1920]:
+                            - list [ref=f144e1921]:
+                              - listitem [ref=f144e1922]: 4 bds
+                              - listitem [ref=f144e1924]: 3 ba
+                              - listitem [ref=f144e1926]: 4,179 sqft
+                            - text: Active Under Contract
+                          - link "4970 Karls Gate Dr, Marietta, GA 30068" [ref=f144e1927]:
+                            - /url: "/homedetails/4970-Karls-Gate-Dr-Marietta-GA-30068/14224785_zpid/"
+                          - generic [ref=f144e1929]: ATLANTA COMMUNITIES
+                          - button "Show more" [ref=f144e1931]:
+                            - generic [ref=f144e1932]: More
+                        - generic [ref=f144e1935] [cursor=pointer]:
+                          - generic:
+                            - generic "Stately ranch home" [ref=f144e1937]
+                            - button "Save" [ref=f144e1939]
+                          - generic [ref=f144e1945]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f144e1946]
+                              - button "Next photo" [ref=f144e1950]
+                            - group "Slide 1 of 29" [ref=f144e1955]:
+                              - link [ref=f144e1956]:
+                                - /url: "/homedetails/4970-Karls-Gate-Dr-Marietta-GA-30068/14224785_zpid/"
+                                - img "4970 Karls Gate Dr, Marietta, GA 30068" [ref=f144e1958]
+                  - listitem [ref=f144e1963]:
+                    - generic [ref=f144e1965]:
+                      - time
+                      - generic "4217 N Mountain Rd NE, Marietta, GA 30066" [ref=f144e1966]:
+                        - generic [ref=f144e1967] [cursor=pointer]:
+                          - link "$599,000" [ref=f144e1969]:
+                            - /url: "/homedetails/4217-N-Mountain-Rd-NE-Marietta-GA-30066/14237300_zpid/"
+                          - generic [ref=f144e1973]:
+                            - list [ref=f144e1974]:
+                              - listitem [ref=f144e1975]: 5 bds
+                              - listitem [ref=f144e1977]: 4 ba
+                              - listitem [ref=f144e1979]: 3,920 sqft
+                            - text: Active
+                          - link "4217 N Mountain Rd NE, Marietta, GA 30066" [ref=f144e1980]:
+                            - /url: "/homedetails/4217-N-Mountain-Rd-NE-Marietta-GA-30066/14237300_zpid/"
+                          - generic [ref=f144e1982]: MARK SPAIN REAL ESTATE
+                          - button "Show more" [ref=f144e1984]:
+                            - generic [ref=f144e1985]: More
+                        - generic [ref=f144e1988] [cursor=pointer]:
+                          - generic:
+                            - generic "Showcase" [ref=f144e1990]
+                            - button "Save" [ref=f144e1992]
+                          - generic [ref=f144e1998]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f144e1999]
+                              - button "Next photo" [ref=f144e2003]
+                            - group "Slide 1 of 34" [ref=f144e2008]:
+                              - link [ref=f144e2009]:
+                                - /url: "/homedetails/4217-N-Mountain-Rd-NE-Marietta-GA-30066/14237300_zpid/"
+                                - img "4217 N Mountain Rd NE, Marietta, GA 30066" [ref=f144e2011]
+                  - listitem [ref=f144e2016]:
+                    - generic [ref=f144e2018]:
+                      - time
+                      - generic "3601 Longfellow Trl, Marietta, GA 30062" [ref=f144e2019]:
+                        - generic [ref=f144e2020] [cursor=pointer]:
+                          - link "$625,000" [ref=f144e2022]:
+                            - /url: "/homedetails/3601-Longfellow-Trl-Marietta-GA-30062/14253422_zpid/"
+                          - generic [ref=f144e2026]:
+                            - list [ref=f144e2027]:
+                              - listitem [ref=f144e2028]: 3 bds
+                              - listitem [ref=f144e2030]: 3 ba
+                              - listitem [ref=f144e2032]: 2,142 sqft
+                            - text: Active
+                          - link "3601 Longfellow Trl, Marietta, GA 30062" [ref=f144e2033]:
+                            - /url: "/homedetails/3601-Longfellow-Trl-Marietta-GA-30062/14253422_zpid/"
+                          - generic [ref=f144e2035]: ATLANTA COMMUNITIES
+                          - button "Show more" [ref=f144e2037]:
+                            - generic [ref=f144e2038]: More
+                        - generic [ref=f144e2041] [cursor=pointer]:
+                          - generic:
+                            - 'generic "Open: Sat 11am-1pm (12/19)" [ref=f144e2043]'
+                            - button "Save" [ref=f144e2045]
+                          - generic [ref=f144e2051]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f144e2052]
+                              - button "Next photo" [ref=f144e2056]
+                            - group "Slide 1 of 43" [ref=f144e2061]:
+                              - link [ref=f144e2062]:
+                                - /url: "/homedetails/3601-Longfellow-Trl-Marietta-GA-30062/14253422_zpid/"
+                                - img "3601 Longfellow Trl, Marietta, GA 30062" [ref=f144e2064]
+                  - listitem [ref=f144e2069]:
+                    - generic [ref=f144e2071]:
+                      - time
+                      - generic "2965 Pond View Ct, Marietta, GA 30062" [ref=f144e2072]:
+                        - generic [ref=f144e2073] [cursor=pointer]:
+                          - link "$699,900" [ref=f144e2075]:
+                            - /url: "/homedetails/2965-Pond-View-Ct-Marietta-GA-30062/14252697_zpid/"
+                          - generic [ref=f144e2079]:
+                            - list [ref=f144e2080]:
+                              - listitem [ref=f144e2081]: 4 bds
+                              - listitem [ref=f144e2083]: 3 ba
+                              - listitem [ref=f144e2085]: 2,886 sqft
+                            - text: Active
+                          - link "2965 Pond View Ct, Marietta, GA 30062" [ref=f144e2086]:
+                            - /url: "/homedetails/2965-Pond-View-Ct-Marietta-GA-30062/14252697_zpid/"
+                          - generic [ref=f144e2088]: HOMESMART
+                          - button "Show more" [ref=f144e2090]:
+                            - generic [ref=f144e2091]: More
+                        - generic [ref=f144e2094] [cursor=pointer]:
+                          - generic:
+                            - 'generic "Price cut: $49,100 (12/9)" [ref=f144e2096]'
+                            - button "Save" [ref=f144e2098]
+                          - generic [ref=f144e2104]:
+                            - list [aria-hidden]:
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                              - listitem
+                            - generic:
+                              - button "Previous photo" [ref=f144e2105]
+                              - button "Next photo" [ref=f144e2109]
+                            - group "Slide 1 of 8" [ref=f144e2114]:
+                              - link [ref=f144e2115]:
+                                - /url: "/homedetails/2965-Pond-View-Ct-Marietta-GA-30062/14252697_zpid/"
+                                - img "2965 Pond View Ct, Marietta, GA 30062" [ref=f144e2117]
+                  - listitem [ref=f144e2122]
+                  - listitem [ref=f144e2124]
+                  - listitem [ref=f144e2126]
+                  - listitem [ref=f144e2128]
+                  - listitem [ref=f144e2130]
+                  - listitem [ref=f144e2132]
+                  - listitem [ref=f144e2134]
+                  - listitem [ref=f144e2136]
+                  - listitem [ref=f144e2138]
+                  - listitem [ref=f144e2140]
+                  - listitem [ref=f144e2142]
+                  - listitem [ref=f144e2144]
+                  - listitem [ref=f144e2146]
+                  - listitem [ref=f144e2148]
+                  - listitem [ref=f144e2150]
+                  - listitem [ref=f144e2152]
+                  - listitem [ref=f144e2154]
+                  - listitem [ref=f144e2156]
+                  - listitem [ref=f144e2158]
+                  - listitem [ref=f144e2160]
+                  - listitem [ref=f144e2162]
+                  - listitem [ref=f144e2164]
+                  - listitem [ref=f144e2166]
+                  - listitem [ref=f144e2168]
+                  - listitem [ref=f144e2170]
+                  - listitem [ref=f144e2172]
+                  - listitem [ref=f144e2174]
+                  - listitem [ref=f144e2176]
+                  - listitem [ref=f144e2178]
+                  - listitem [ref=f144e2180]
+                  - listitem [ref=f144e2182]
+                  - listitem [ref=f144e2184]
+                - navigation "Pagination" [ref=f144e2187]:
+                  - list [ref=f144e2188]:
+                    - listitem [ref=f144e2189]:
+                      - button "Previous page" [disabled] [ref=f144e2190]
+                    - listitem [ref=f144e2194]:
+                      - button "Page 1, current page" [ref=f144e2195] [cursor=pointer]:
+                        - generic [ref=f144e2196]: Page
+                        - text: "1"
+                    - listitem [ref=f144e2197]:
+                      - button "Page 2" [ref=f144e2198] [cursor=pointer]:
+                        - generic [ref=f144e2199]: Page
+                        - text: "2"
+                    - listitem [ref=f144e2200]:
+                      - button "Page 3" [ref=f144e2201] [cursor=pointer]:
+                        - generic [ref=f144e2202]: Page
+                        - text: "3"
+                    - listitem [ref=f144e2203]:
+                      - button "Page 4" [ref=f144e2204] [cursor=pointer]:
+                        - generic [ref=f144e2205]: Page
+                        - text: "4"
+                    - listitem [ref=f144e2206]:
+                      - button "Page 5" [ref=f144e2207] [cursor=pointer]:
+                        - generic [ref=f144e2208]: Page
+                        - text: "5"
+                    - listitem [ref=f144e2209]:
+                      - generic [ref=f144e2210]: …
+                    - listitem [ref=f144e2211]:
+                      - button "Page 8" [ref=f144e2212] [cursor=pointer]:
+                        - generic [ref=f144e2213]: Page
+                        - text: "8"
+                    - listitem [ref=f144e2214]:
+                      - button "Next page" [ref=f144e2215] [cursor=pointer]
+                - generic [ref=f144e2221]:
+                  - button "Save search" [ref=f144e2222] [cursor=pointer]:
+                    - generic [ref=f144e2223]: Save this search
+                  - text: to get email alerts when listings hit the market.
+                - list [ref=f144e2225]:
+                  - listitem [ref=f144e2226]:
+                    - paragraph [ref=f144e2227]:
+                      - generic [ref=f144e2228]:
+                        - text: Listings identified with the FMLS IDX logo come from FMLS and are held by brokerage firms other than the owner of this website. The listing brokerage is identified in any listing details. Information is deemed reliable but is not guaranteed. If you believe any FMLS listing contains material that infringes your copyrighted work please
+                        - link "click here" [ref=f144e2229] [cursor=pointer]:
+                          - /url: https://www.fmls.com/dmca
+                        - text: to review our DMCA policy and learn how to submit a takedown request. © 2026 First Multiple Listing Service, Inc.
+                        - link "Click here for more information" [ref=f144e2230] [cursor=pointer]:
+                          - /url: /mls-disclaimers/#30
+                  - listitem [ref=f144e2231]:
+                    - paragraph [ref=f144e2232]: The data relating to real estate for sale on this web site comes in part from the Broker Reciprocity Program of GAMLS. All real estate listings are marked with the GAMLS Broker Reciprocity thumbnail logo and detailed information about them includes the name of the listing brokers. The broker providing these data believes them to be correct, but advises interested parties to confirm them before relying on them in a purchase decision. Copyright 2026 GAMLS. All rights reserved.
+              - region "Community insights about Marietta" [ref=f144e2236]:
+                - heading "Community insights about Marietta" [level=2] [ref=f144e2237]
+                - paragraph [ref=f144e2239]:
+                  - strong [ref=f144e2240]: We need your input.
+                  - text: Your vote helps build a more accurate picture of what makes Marietta a great place to live.
+                - list [ref=f144e2241]:
+                  - listitem [ref=f144e2242]:
+                    - generic [ref=f144e2247]: Streets have sidewalks
+                    - generic [ref=f144e2248]:
+                      - 'button "Agree: Streets have sidewalks" [ref=f144e2249] [cursor=pointer]'
+                      - 'button "Disagree: Streets have sidewalks" [ref=f144e2253] [cursor=pointer]'
+                  - listitem [ref=f144e2257]:
+                    - generic [ref=f144e2263]: Streets are well-lit
+                    - generic [ref=f144e2264]:
+                      - 'button "Agree: Streets are well-lit" [ref=f144e2265] [cursor=pointer]'
+                      - 'button "Disagree: Streets are well-lit" [ref=f144e2269] [cursor=pointer]'
+                  - listitem [ref=f144e2273]:
+                    - generic [ref=f144e2278]: School buses service the area
+                    - generic [ref=f144e2279]:
+                      - 'button "Agree: School buses service the area" [ref=f144e2280] [cursor=pointer]'
+                      - 'button "Disagree: School buses service the area" [ref=f144e2284] [cursor=pointer]'
+                  - listitem [ref=f144e2288]:
+                    - generic [ref=f144e2292]: Homes and yards are well-kept
+                    - generic [ref=f144e2293]:
+                      - 'button "Agree: Homes and yards are well-kept" [ref=f144e2294] [cursor=pointer]'
+                      - 'button "Disagree: Homes and yards are well-kept" [ref=f144e2298] [cursor=pointer]'
+                  - listitem [ref=f144e2302]:
+                    - generic [ref=f144e2307]: Restaurants and coffee shops are nearby
+                    - generic [ref=f144e2308]:
+                      - 'button "Agree: Restaurants and coffee shops are nearby" [ref=f144e2309] [cursor=pointer]'
+                      - 'button "Disagree: Restaurants and coffee shops are nearby" [ref=f144e2313] [cursor=pointer]'
+                  - listitem [ref=f144e2317]:
+                    - generic [ref=f144e2325]: Kids play outside
+                    - generic [ref=f144e2326]:
+                      - 'button "Agree: Kids play outside" [ref=f144e2327] [cursor=pointer]'
+                      - 'button "Disagree: Kids play outside" [ref=f144e2331] [cursor=pointer]'
+                  - listitem [ref=f144e2335]:
+                    - generic [ref=f144e2340]: It's dog-friendly
+                    - generic [ref=f144e2341]:
+                      - 'button "Agree: It''s dog-friendly" [ref=f144e2342] [cursor=pointer]'
+                      - 'button "Disagree: It''s dog-friendly" [ref=f144e2346] [cursor=pointer]'
+                  - listitem [ref=f144e2350]:
+                    - generic [ref=f144e2356]: Traffic gets heavy at peak hours
+                    - generic [ref=f144e2357]:
+                      - 'button "Agree: Traffic gets heavy at peak hours" [ref=f144e2358] [cursor=pointer]'
+                      - 'button "Disagree: Traffic gets heavy at peak hours" [ref=f144e2362] [cursor=pointer]'
+                  - listitem [ref=f144e2366]:
+                    - generic [ref=f144e2370]: Cell or internet service can be spotty
+                    - generic [ref=f144e2371]:
+                      - 'button "Agree: Cell or internet service can be spotty" [ref=f144e2372] [cursor=pointer]'
+                      - 'button "Disagree: Cell or internet service can be spotty" [ref=f144e2376] [cursor=pointer]'
+                  - listitem [ref=f144e2380]:
+                    - generic [ref=f144e2384]: There's holiday spirit
+                    - generic [ref=f144e2385]:
+                      - 'button "Agree: There''s holiday spirit" [ref=f144e2386] [cursor=pointer]'
+                      - 'button "Disagree: There''s holiday spirit" [ref=f144e2390] [cursor=pointer]'
+                - paragraph [ref=f144e2394]:
+                  - link "Learn more" [ref=f144e2395] [cursor=pointer]:
+                    - /url: "/c/community-feature-scores/"
+                  - text: about how ratings work.
+              - generic [ref=f144e2396]:
+                - list [ref=f144e2398]:
+                  - listitem [ref=f144e2399]:
+                    - generic [ref=f144e2400]: For Sale
+                    - text: ":"
+                  - listitem [ref=f144e2401]:
+                    - link "Georgia" [ref=f144e2403] [cursor=pointer]:
+                      - /url: "/ga/"
+                    - text: •
+                  - listitem [ref=f144e2404]:
+                    - link "Cobb County" [ref=f144e2406] [cursor=pointer]:
+                      - /url: "/cobb-county-ga/"
+                    - text: •
+                  - listitem [ref=f144e2407]:
+                    - generic [ref=f144e2408]: Marietta
+                - generic [ref=f144e2409]:
+                  - heading "Find a Home You'll Love" [level=2] [ref=f144e2410]
+                  - generic [ref=f144e2412]:
+                    - button [ref=f144e2413] [cursor=pointer]:
+                      - heading "Search by Bedroom Size" [level=3] [ref=f144e2418]
+                    - list [ref=f144e2422]:
+                      - listitem [ref=f144e2423]:
+                        - link "1 Bedroom Homes for Sale in Marietta GA" [ref=f144e2425] [cursor=pointer]:
+                          - /url: "/marietta-ga/1-bedrooms/"
+                      - listitem [ref=f144e2426]:
+                        - link "2 Bedroom Homes for Sale in Marietta GA" [ref=f144e2428] [cursor=pointer]:
+                          - /url: "/marietta-ga/2-bedrooms/"
+                      - listitem [ref=f144e2429]:
+                        - link "3 Bedroom Homes for Sale in Marietta GA" [ref=f144e2431] [cursor=pointer]:
+                          - /url: "/marietta-ga/3-bedrooms/"
+                      - listitem [ref=f144e2432]:
+                        - link "4 Bedroom Homes for Sale in Marietta GA" [ref=f144e2434] [cursor=pointer]:
+                          - /url: "/marietta-ga/4-bedrooms/"
+                      - listitem [ref=f144e2435]:
+                        - link "5 Bedroom Homes for Sale in Marietta GA" [ref=f144e2437] [cursor=pointer]:
+                          - /url: "/marietta-ga/5-bedrooms/"
+                  - generic [ref=f144e2439]:
+                    - button [ref=f144e2440] [cursor=pointer]:
+                      - heading "Homes by Price" [level=3] [ref=f144e2446]
+                    - list [ref=f144e2450]:
+                      - listitem [ref=f144e2451]:
+                        - link "Homes for Sale Under 100K in Marietta GA" [ref=f144e2453] [cursor=pointer]:
+                          - /url: "/marietta-ga/under-100000/"
+                      - listitem [ref=f144e2454]:
+                        - link "Homes for Sale Under 150K in Marietta GA" [ref=f144e2456] [cursor=pointer]:
+                          - /url: "/marietta-ga/under-150000/"
+                      - listitem [ref=f144e2457]:
+                        - link "Homes for Sale Under 200K in Marietta GA" [ref=f144e2459] [cursor=pointer]:
+                          - /url: "/marietta-ga/under-200000/"
+                      - listitem [ref=f144e2460]:
+                        - link "Homes for Sale Under 20K in Marietta GA" [ref=f144e2462] [cursor=pointer]:
+                          - /url: "/marietta-ga/under-20000/"
+                      - listitem [ref=f144e2463]:
+                        - link "Homes for Sale Under 250K in Marietta GA" [ref=f144e2465] [cursor=pointer]:
+                          - /url: "/marietta-ga/under-250000/"
+                      - listitem [ref=f144e2466]:
+                        - link "Homes for Sale Under 300K in Marietta GA" [ref=f144e2468] [cursor=pointer]:
+                          - /url: "/marietta-ga/under-300000/"
+                      - listitem [ref=f144e2469]:
+                        - link "Homes for Sale Under 30K in Marietta GA" [ref=f144e2471] [cursor=pointer]:
+                          - /url: "/marietta-ga/under-30000/"
+                      - listitem [ref=f144e2472]:
+                        - link "Homes for Sale Under 400K in Marietta GA" [ref=f144e2474] [cursor=pointer]:
+                          - /url: "/marietta-ga/under-400000/"
+                  - generic [ref=f144e2476]:
+                    - button [ref=f144e2477] [cursor=pointer]:
+                      - heading "Choose Homes by Amenity" [level=3] [ref=f144e2483]
+                    - list [ref=f144e2487]:
+                      - listitem [ref=f144e2488]:
+                        - link "Marietta Luxury Homes for Sale" [ref=f144e2490] [cursor=pointer]:
+                          - /url: "/marietta-ga/luxury-homes/"
+                      - listitem [ref=f144e2491]:
+                        - link "Marietta Waterfront Homes for Sale" [ref=f144e2493] [cursor=pointer]:
+                          - /url: "/marietta-ga/waterfront/"
+                  - generic [ref=f144e2495]:
+                    - button [ref=f144e2496] [cursor=pointer]:
+                      - heading "Select Property Type" [level=3] [ref=f144e2506]
+                    - list [ref=f144e2510]:
+                      - listitem [ref=f144e2511]:
+                        - link "Marietta Single Family Homes for Sale" [ref=f144e2513] [cursor=pointer]:
+                          - /url: "/marietta-ga/houses/"
+                      - listitem [ref=f144e2514]:
+                        - link "Marietta Condos for Sale" [ref=f144e2516] [cursor=pointer]:
+                          - /url: "/marietta-ga/condos/"
+                      - listitem [ref=f144e2517]:
+                        - link "Marietta Short Sales Homes for Sale" [ref=f144e2519] [cursor=pointer]:
+                          - /url: "/marietta-ga/short-sale/"
+                      - listitem [ref=f144e2520]:
+                        - link "Marietta Townhomes for Sale" [ref=f144e2522] [cursor=pointer]:
+                          - /url: "/marietta-ga/townhomes/"
+                      - listitem [ref=f144e2523]:
+                        - link "Marietta Duplexes & Triplexes for Sale" [ref=f144e2525] [cursor=pointer]:
+                          - /url: "/marietta-ga/duplex/"
+                      - listitem [ref=f144e2526]:
+                        - link "Marietta Land for Sale" [ref=f144e2528] [cursor=pointer]:
+                          - /url: "/marietta-ga/land/"
+                  - generic [ref=f144e2530]:
+                    - button [ref=f144e2531] [cursor=pointer]:
+                      - heading "Popular Searches in Marietta GA" [level=3] [ref=f144e2537]
+                    - list [ref=f144e2541]:
+                      - listitem [ref=f144e2542]:
+                        - link "Newest Marietta Real Estate Listings" [ref=f144e2544] [cursor=pointer]:
+                          - /url: "/marietta-ga/newest/"
+                      - listitem [ref=f144e2545]:
+                        - link "Homes for Sale in Marietta GA with 3D Home Virtual Tours" [ref=f144e2547] [cursor=pointer]:
+                          - /url: "/marietta-ga/3d-home-virtual-tours/"
+                      - listitem [ref=f144e2548]:
+                        - link "No HOA Homes for Sale in Marietta GA" [ref=f144e2550] [cursor=pointer]:
+                          - /url: "/marietta-ga/no-hoa-fees/"
+                      - listitem [ref=f144e2551]:
+                        - link "Homes for Sale in Marietta GA with Air Conditioning" [ref=f144e2553] [cursor=pointer]:
+                          - /url: "/marietta-ga/with-air-conditioning/"
+                      - listitem [ref=f144e2554]:
+                        - link "Homes for Sale in Marietta GA with Basement" [ref=f144e2556] [cursor=pointer]:
+                          - /url: "/marietta-ga/with-basement/"
+                      - listitem [ref=f144e2557]:
+                        - link "Homes for Sale in Marietta GA with Garage" [ref=f144e2559] [cursor=pointer]:
+                          - /url: "/marietta-ga/with-garage/"
+                      - listitem [ref=f144e2560]:
+                        - link "Homes for Sale in Marietta GA with Pool" [ref=f144e2562] [cursor=pointer]:
+                          - /url: "/marietta-ga/with-pool/"
+                      - listitem [ref=f144e2563]:
+                        - link "Single Story Homes for Sale in Marietta GA" [ref=f144e2565] [cursor=pointer]:
+                          - /url: "/marietta-ga/single-story/"
+                      - listitem [ref=f144e2566]:
+                        - link "Marietta Housing Market" [ref=f144e2568] [cursor=pointer]:
+                          - /url: "/home-values/12562/marietta-ga/"
+                      - listitem [ref=f144e2569]:
+                        - link "Cobb County GA Zip Codes" [ref=f144e2571] [cursor=pointer]:
+                          - /url: "/browse/homes/ga/cobb-county/"
+                - generic [ref=f144e2572]:
+                  - heading "Explore Nearby & Average Home Values" [level=2] [ref=f144e2573]
+                  - generic [ref=f144e2575]:
+                    - button [ref=f144e2576] [cursor=pointer]:
+                      - heading "Nearby Marietta City Homes" [level=3] [ref=f144e2583]
+                    - list [ref=f144e2587]:
+                      - listitem [ref=f144e2588]:
+                        - link "Atlanta Homes for Sale" [ref=f144e2590] [cursor=pointer]:
+                          - /url: "/atlanta-ga/"
+                        - generic [ref=f144e2591]: $373,428
+                      - listitem [ref=f144e2592]:
+                        - link "Kennesaw Homes for Sale" [ref=f144e2594] [cursor=pointer]:
+                          - /url: "/kennesaw-ga/"
+                        - generic [ref=f144e2595]: $393,996
+                      - listitem [ref=f144e2596]:
+                        - link "Sandy Springs Homes for Sale" [ref=f144e2598] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga/"
+                        - generic [ref=f144e2599]: $679,302
+                      - listitem [ref=f144e2600]:
+                        - link "Woodstock Homes for Sale" [ref=f144e2602] [cursor=pointer]:
+                          - /url: "/woodstock-ga/"
+                        - generic [ref=f144e2603]: $444,798
+                      - listitem [ref=f144e2604]:
+                        - link "Roswell Homes for Sale" [ref=f144e2606] [cursor=pointer]:
+                          - /url: "/roswell-ga/"
+                        - generic [ref=f144e2607]: $642,159
+                      - listitem [ref=f144e2608]:
+                        - link "Acworth Homes for Sale" [ref=f144e2610] [cursor=pointer]:
+                          - /url: "/acworth-ga/"
+                        - generic [ref=f144e2611]: $398,996
+                      - listitem [ref=f144e2612]:
+                        - link "Smyrna Homes for Sale" [ref=f144e2614] [cursor=pointer]:
+                          - /url: "/smyrna-ga/"
+                        - generic [ref=f144e2615]: $433,603
+                      - listitem [ref=f144e2616]:
+                        - link "Powder Springs Homes for Sale" [ref=f144e2618] [cursor=pointer]:
+                          - /url: "/powder-springs-ga/"
+                        - generic [ref=f144e2619]: $358,486
+                      - listitem [ref=f144e2620]:
+                        - link "Brookhaven Homes for Sale" [ref=f144e2622] [cursor=pointer]:
+                          - /url: "/brookhaven-ga/"
+                        - generic [ref=f144e2623]: $740,545
+                      - listitem [ref=f144e2624]:
+                        - link "Dunwoody Homes for Sale" [ref=f144e2626] [cursor=pointer]:
+                          - /url: "/dunwoody-ga/"
+                        - generic [ref=f144e2627]: $661,681
+                      - listitem [ref=f144e2628]:
+                        - link "Austell Homes for Sale" [ref=f144e2630] [cursor=pointer]:
+                          - /url: "/austell-ga/"
+                        - generic [ref=f144e2631]: $287,935
+                      - listitem [ref=f144e2632]:
+                        - link "Milton Homes for Sale" [ref=f144e2634] [cursor=pointer]:
+                          - /url: "/milton-ga/"
+                        - generic [ref=f144e2635]: $930,262
+                      - listitem [ref=f144e2636]:
+                        - link "Mableton Homes for Sale" [ref=f144e2638] [cursor=pointer]:
+                          - /url: "/mableton-ga/"
+                        - generic [ref=f144e2639]: $343,711
+                      - listitem [ref=f144e2640]:
+                        - link "Chamblee Homes for Sale" [ref=f144e2642] [cursor=pointer]:
+                          - /url: "/chamblee-ga/"
+                        - generic [ref=f144e2643]: $468,256
+                      - listitem [ref=f144e2644]:
+                        - link "Lithia Springs Homes for Sale" [ref=f144e2646] [cursor=pointer]:
+                          - /url: "/lithia-springs-ga/"
+                        - generic [ref=f144e2647]: $270,117
+                      - listitem [ref=f144e2648]:
+                        - link "Hiram Homes for Sale" [ref=f144e2650] [cursor=pointer]:
+                          - /url: "/hiram-ga/"
+                        - generic [ref=f144e2651]: $304,570
+                      - listitem [ref=f144e2652]:
+                        - link "Vinings Homes for Sale" [ref=f144e2654] [cursor=pointer]:
+                          - /url: "/vinings-ga/"
+                        - generic [ref=f144e2655]: $475,929
+                      - listitem [ref=f144e2656]:
+                        - link "Holly Springs Homes for Sale" [ref=f144e2658] [cursor=pointer]:
+                          - /url: "/holly-springs-ga/"
+                        - generic [ref=f144e2659]: $422,791
+                      - listitem [ref=f144e2660]:
+                        - link "Doraville Homes for Sale" [ref=f144e2662] [cursor=pointer]:
+                          - /url: "/doraville-ga/"
+                        - generic [ref=f144e2663]: $357,882
+                  - generic [ref=f144e2665]:
+                    - button [ref=f144e2666] [cursor=pointer]:
+                      - heading "Marietta Neighborhood Homes" [level=3] [ref=f144e2671]
+                    - list [ref=f144e2675]:
+                      - listitem [ref=f144e2676]:
+                        - link "Indian Hills Homes for Sale" [ref=f144e2678] [cursor=pointer]:
+                          - /url: "/indian-hills-marietta-ga/"
+                        - generic [ref=f144e2679]: $768,085
+                      - listitem [ref=f144e2680]:
+                        - link "Pine Valley Farms Homes for Sale" [ref=f144e2682] [cursor=pointer]:
+                          - /url: "/pine-valley-farms-marietta-ga/"
+                        - generic [ref=f144e2683]: $375,665
+                      - listitem [ref=f144e2684]:
+                        - link "St. Charles Square Homes for Sale" [ref=f144e2686] [cursor=pointer]:
+                          - /url: "/st-charles-square-marietta-ga/"
+                        - generic [ref=f144e2687]: $564,260
+                      - listitem [ref=f144e2688]:
+                        - link "Belmont Homes for Sale" [ref=f144e2690] [cursor=pointer]:
+                          - /url: "/belmont-marietta-ga/"
+                        - generic [ref=f144e2691]: $1,065,791
+                      - listitem [ref=f144e2692]:
+                        - link "Millridge Homes for Sale" [ref=f144e2694] [cursor=pointer]:
+                          - /url: "/millridge-marietta-ga/"
+                        - generic [ref=f144e2695]: "-"
+                      - listitem [ref=f144e2696]:
+                        - link "Crossgate Homes for Sale" [ref=f144e2698] [cursor=pointer]:
+                          - /url: "/crossgate-marietta-ga/"
+                        - generic [ref=f144e2699]: $423,380
+                      - listitem [ref=f144e2700]:
+                        - link "Ashebrook Homes for Sale" [ref=f144e2702] [cursor=pointer]:
+                          - /url: "/ashebrook-marietta-ga/"
+                        - generic [ref=f144e2703]: $921,801
+                      - listitem [ref=f144e2704]:
+                        - link "Dunleith Homes for Sale" [ref=f144e2706] [cursor=pointer]:
+                          - /url: "/dunleith-marietta-ga/"
+                        - generic [ref=f144e2707]: $428,131
+                      - listitem [ref=f144e2708]:
+                        - link "Lees Crossing Homes for Sale" [ref=f144e2710] [cursor=pointer]:
+                          - /url: "/lees-crossing-marietta-ga/"
+                        - generic [ref=f144e2711]: $573,595
+                      - listitem [ref=f144e2712]:
+                        - link "Weatherstone Homes for Sale" [ref=f144e2714] [cursor=pointer]:
+                          - /url: "/weatherstone-marietta-ga/"
+                        - generic [ref=f144e2715]: $540,916
+                      - listitem [ref=f144e2716]:
+                        - link "Piedmont Hills Homes for Sale" [ref=f144e2718] [cursor=pointer]:
+                          - /url: "/piedmont-hills-marietta-ga/"
+                        - generic [ref=f144e2719]: $385,634
+                      - listitem [ref=f144e2720]:
+                        - link "Oakton Homes for Sale" [ref=f144e2722] [cursor=pointer]:
+                          - /url: "/oakton-marietta-ga/"
+                        - generic [ref=f144e2723]: $1,031,092
+                      - listitem [ref=f144e2724]:
+                        - link "Oak Creek Estates Homes for Sale" [ref=f144e2726] [cursor=pointer]:
+                          - /url: "/oak-creek-estates-marietta-ga/"
+                        - generic [ref=f144e2727]: $457,462
+                      - listitem [ref=f144e2728]:
+                        - link "Heritage Woods Homes for Sale" [ref=f144e2730] [cursor=pointer]:
+                          - /url: "/heritage-woods-marietta-ga/"
+                        - generic [ref=f144e2731]: $439,965
+                      - listitem [ref=f144e2732]:
+                        - link "Central Business District Homes for Sale" [ref=f144e2734] [cursor=pointer]:
+                          - /url: "/central-business-district-marietta-ga/"
+                        - generic [ref=f144e2735]: "-"
+                  - generic [ref=f144e2737]:
+                    - button [ref=f144e2738] [cursor=pointer]:
+                      - heading "Marietta Homes by Zip Code" [level=3] [ref=f144e2744]
+                    - list [ref=f144e2748]:
+                      - listitem [ref=f144e2749]:
+                        - link "30144 Homes for Sale" [ref=f144e2751] [cursor=pointer]:
+                          - /url: "/kennesaw-ga-30144/"
+                        - generic [ref=f144e2752]: $372,924
+                      - listitem [ref=f144e2753]:
+                        - link "30062 Homes for Sale" [ref=f144e2755] [cursor=pointer]:
+                          - /url: "/marietta-ga-30062/"
+                        - generic [ref=f144e2756]: $543,333
+                      - listitem [ref=f144e2757]:
+                        - link "30066 Homes for Sale" [ref=f144e2759] [cursor=pointer]:
+                          - /url: "/marietta-ga-30066/"
+                        - generic [ref=f144e2760]: $433,747
+                      - listitem [ref=f144e2761]:
+                        - link "30075 Homes for Sale" [ref=f144e2763] [cursor=pointer]:
+                          - /url: "/roswell-ga-30075/"
+                        - generic [ref=f144e2764]: $693,020
+                      - listitem [ref=f144e2765]:
+                        - link "30080 Homes for Sale" [ref=f144e2767] [cursor=pointer]:
+                          - /url: "/smyrna-ga-30080/"
+                        - generic [ref=f144e2768]: $429,313
+                      - listitem [ref=f144e2769]:
+                        - link "30064 Homes for Sale" [ref=f144e2771] [cursor=pointer]:
+                          - /url: "/marietta-ga-30064/"
+                        - generic [ref=f144e2772]: $488,627
+                      - listitem [ref=f144e2773]:
+                        - link "30067 Homes for Sale" [ref=f144e2775] [cursor=pointer]:
+                          - /url: "/marietta-ga-30067/"
+                        - generic [ref=f144e2776]: $395,508
+                      - listitem [ref=f144e2777]:
+                        - link "30152 Homes for Sale" [ref=f144e2779] [cursor=pointer]:
+                          - /url: "/kennesaw-ga-30152/"
+                        - generic [ref=f144e2780]: $467,350
+                      - listitem [ref=f144e2781]:
+                        - link "30126 Homes for Sale" [ref=f144e2783] [cursor=pointer]:
+                          - /url: "/smyrna-ga-30126/"
+                        - generic [ref=f144e2784]: $362,103
+                      - listitem [ref=f144e2785]:
+                        - link "30328 Homes for Sale" [ref=f144e2787] [cursor=pointer]:
+                          - /url: "/sandy-springs-ga-30328/"
+                        - generic [ref=f144e2788]: $612,171
+                      - listitem [ref=f144e2789]:
+                        - link "30060 Homes for Sale" [ref=f144e2791] [cursor=pointer]:
+                          - /url: "/marietta-ga-30060/"
+                        - generic [ref=f144e2792]: $335,773
+                      - listitem [ref=f144e2793]:
+                        - link "30008 Homes for Sale" [ref=f144e2795] [cursor=pointer]:
+                          - /url: "/marietta-ga-30008/"
+                        - generic [ref=f144e2796]: $319,121
+                      - listitem [ref=f144e2797]:
+                        - link "30339 Homes for Sale" [ref=f144e2799] [cursor=pointer]:
+                          - /url: "/atlanta-ga-30339/"
+                        - generic [ref=f144e2800]: $459,812
+                      - listitem [ref=f144e2801]:
+                        - link "30068 Homes for Sale" [ref=f144e2803] [cursor=pointer]:
+                          - /url: "/marietta-ga-30068/"
+                        - generic [ref=f144e2804]: $663,081
+                      - listitem [ref=f144e2805]:
+                        - link "30342 Homes for Sale" [ref=f144e2807] [cursor=pointer]:
+                          - /url: "/atlanta-ga-30342/"
+                        - generic [ref=f144e2808]: $841,748
+                      - listitem [ref=f144e2809]:
+                        - link "30082 Homes for Sale" [ref=f144e2811] [cursor=pointer]:
+                          - /url: "/smyrna-ga-30082/"
+                        - generic [ref=f144e2812]: $435,038
+                      - listitem [ref=f144e2813]:
+                        - link "30327 Homes for Sale" [ref=f144e2815] [cursor=pointer]:
+                          - /url: "/atlanta-ga-30327/"
+                        - generic [ref=f144e2816]: $1,538,051
+                - generic [ref=f144e2818]:
+                  - button [ref=f144e2819] [cursor=pointer]:
+                    - heading "Estimate Your Home Sale Proceeds" [level=3] [ref=f144e2825]
+                  - list [ref=f144e2829]:
+                    - listitem [ref=f144e2830]:
+                      - link "Home Sale Calculator" [ref=f144e2832] [cursor=pointer]:
+                        - /url: "/home-sale-calculator/"
+                - generic [ref=f144e2834]:
+                  - button [ref=f144e2835] [cursor=pointer]:
+                    - heading "More to Explore in Marietta GA" [level=3] [ref=f144e2841]
+                  - list [ref=f144e2845]:
+                    - listitem [ref=f144e2846]:
+                      - link "Homes for Sale Under $500K in Marietta GA" [ref=f144e2848] [cursor=pointer]:
+                        - /url: "/marietta-ga/under-500000/"
+                    - listitem [ref=f144e2849]:
+                      - link "Homes for Sale Under $600K in Marietta GA" [ref=f144e2851] [cursor=pointer]:
+                        - /url: "/marietta-ga/under-600000/"
+                    - listitem [ref=f144e2852]:
+                      - link "Homes for Sale Under $700K in Marietta GA" [ref=f144e2854] [cursor=pointer]:
+                        - /url: "/marietta-ga/under-700000/"
+                    - listitem [ref=f144e2855]:
+                      - link "Homes for Sale Under $800K in Marietta GA" [ref=f144e2857] [cursor=pointer]:
+                        - /url: "/marietta-ga/under-800000/"
+                    - listitem [ref=f144e2858]:
+                      - link "Homes for Sale Under $900K in Marietta GA" [ref=f144e2860] [cursor=pointer]:
+                        - /url: "/marietta-ga/under-900000/"
+                    - listitem [ref=f144e2861]:
+                      - link "Marietta GA Cheap Homes For Sale" [ref=f144e2863] [cursor=pointer]:
+                        - /url: "/marietta-ga/cheap/"
+                    - listitem [ref=f144e2864]:
+                      - link "Price Reduced Homes for Sale in Marietta GA" [ref=f144e2866] [cursor=pointer]:
+                        - /url: "/marietta-ga/price-reduced/"
+                - generic [ref=f144e2868]:
+                  - button [ref=f144e2869] [cursor=pointer]:
+                    - heading "Have You Considered Renting?" [level=3] [ref=f144e2875]
+                  - list [ref=f144e2879]:
+                    - listitem [ref=f144e2880]:
+                      - link "Marietta Apartments for Rent" [ref=f144e2882] [cursor=pointer]:
+                        - /url: "/marietta-ga/apartments/"
+                    - listitem [ref=f144e2883]:
+                      - link "Marietta Luxury Apartments for Rent" [ref=f144e2885] [cursor=pointer]:
+                        - /url: "/marietta-ga/luxury-apartments/"
+                    - listitem [ref=f144e2886]:
+                      - link "Marietta Townhomes for Rent" [ref=f144e2888] [cursor=pointer]:
+                        - /url: "/marietta-ga/rent-townhomes/"
+              - generic [ref=f144e2890]:
+                - paragraph [ref=f144e2891]:
+                  - strong [ref=f144e2892]: "Disclaimer:"
+                  - text: School attendance zone boundaries are supplied by Pitney Bowes and are subject to change. Check with the applicable school district prior to making a decision based on these boundaries.
+                - paragraph [ref=f144e2893]:
+                  - strong [ref=f144e2894]: "About the ratings:"
+                  - text: GreatSchools ratings are based on a comparison of test results for all schools in the state. It is designed to be a starting point to help parents make baseline comparisons, not the only factor in selecting the right school for your family.
+                  - link "Learn more" [ref=f144e2895] [cursor=pointer]:
+                    - /url: https://www.greatschools.org/gk/ratings/
+              - contentinfo [ref=f144e2898]:
+                - navigation [ref=f144e2900]:
+                  - list [ref=f144e2901]:
+                    - listitem [ref=f144e2902]:
+                      - link "About" [ref=f144e2903] [cursor=pointer]:
+                        - /url: "/z/corp/about/"
+                    - listitem [ref=f144e2904]:
+                      - link "Zestimates" [ref=f144e2905] [cursor=pointer]:
+                        - /url: "/zestimate/"
+                    - listitem [ref=f144e2906]:
+                      - link "News" [ref=f144e2907] [cursor=pointer]:
+                        - /url: "/news/"
+                    - listitem [ref=f144e2908]:
+                      - link "Research" [ref=f144e2909] [cursor=pointer]:
+                        - /url: "/research/"
+                    - listitem [ref=f144e2910]:
+                      - link "Careers" [ref=f144e2911] [cursor=pointer]:
+                        - /url: "/careers/"
+                    - listitem [ref=f144e2912]:
+                      - link "Applicant Privacy Notice" [ref=f144e2913] [cursor=pointer]:
+                        - /url: "/careers/global-applicant-privacy-notice/"
+                    - listitem [ref=f144e2914]:
+                      - link "Help" [ref=f144e2915] [cursor=pointer]:
+                        - /url: https://www.zillow.help/
+                    - listitem [ref=f144e2916]:
+                      - link "Advertise" [ref=f144e2917] [cursor=pointer]:
+                        - /url: "/partners/advertise/"
+                    - listitem [ref=f144e2918]:
+                      - link "Fair Housing Guide" [ref=f144e2919] [cursor=pointer]:
+                        - /url: "/rentals-network/fair-housing-guide/"
+                    - listitem [ref=f144e2920]:
+                      - link "Advocacy" [ref=f144e2921] [cursor=pointer]:
+                        - /url: "/news/advocacy/"
+                    - listitem [ref=f144e2922]:
+                      - link "Terms of use" [ref=f144e2923] [cursor=pointer]:
+                        - /url: "/corporate/terms-of-use/"
+                    - listitem [ref=f144e2924]:
+                      - link "Privacy Notice" [ref=f144e2925] [cursor=pointer]:
+                        - /url: "/corporate/zg-privacy-notice/"
+                    - listitem [ref=f144e2926]:
+                      - link "Ad Choices" [ref=f144e2927] [cursor=pointer]:
+                        - /url: https://www.zillowgroup.com/zg-privacy-policy/#third-party
+                    - listitem [ref=f144e2928]:
+                      - link "Cookie Preference" [ref=f144e2929] [cursor=pointer]:
+                        - /url: javascript:;
+                    - listitem [ref=f144e2930]:
+                      - link "Learn" [ref=f144e2931] [cursor=pointer]:
+                        - /url: "/learn/"
+                    - listitem [ref=f144e2932]:
+                      - link "AI" [ref=f144e2933] [cursor=pointer]:
+                        - /url: "/tech/"
+                    - listitem [ref=f144e2934]:
+                      - link "Mobile Apps" [ref=f144e2935] [cursor=pointer]:
+                        - /url: "/buy/app-download/"
+                  - list [ref=f144e2936]:
+                    - listitem [ref=f144e2937]:
+                      - link "Trulia" [ref=f144e2938] [cursor=pointer]:
+                        - /url: https://www.trulia.com/
+                    - listitem [ref=f144e2939]:
+                      - link "StreetEasy" [ref=f144e2940] [cursor=pointer]:
+                        - /url: https://streeteasy.com/
+                    - listitem [ref=f144e2941]:
+                      - link "HotPads" [ref=f144e2942] [cursor=pointer]:
+                        - /url: https://hotpads.com/
+                    - listitem [ref=f144e2943]:
+                      - link "Out East" [ref=f144e2944] [cursor=pointer]:
+                        - /url: https://outeast.com/
+                  - link "Do not sell or share my personal information" [ref=f144e2946] [cursor=pointer]:
+                    - /url: https://privacy.zillowgroup.com/cookie
+                    - text: Do Not Sell or Share My Personal Information
+                    - generic [aria-hidden] [ref=f144e2947]: →
+                - generic [ref=f144e2948]:
+                  - paragraph [ref=f144e2950]:
+                    - text: Zillow Group is committed to ensuring digital accessibility for individuals with disabilities. We are continuously working to improve the accessibility of our web experience for everyone, and we welcome feedback and accommodation requests. If you wish to report an issue or seek an accommodation, please
+                    - link "let us know" [ref=f144e2951] [cursor=pointer]:
+                      - /url: https://www.zillow.help/contact-us
+                    - text: .
+                  - paragraph [ref=f144e2953]:
+                    - link "Affiliated Business Arrangement Disclosure" [ref=f144e2954] [cursor=pointer]:
+                      - /url: "/affiliated-business-arrangement-disclosure/"
+                    - text: Zillow, Inc. holds real estate brokerage
+                    - link "licenses" [ref=f144e2955] [cursor=pointer]:
+                      - /url: "/c/info/real-estate-licenses/"
+                    - text: in multiple states. Zillow (Canada), Inc. holds real estate brokerage
+                    - link "licenses" [ref=f144e2956] [cursor=pointer]:
+                      - /url: "/c/info/real-estate-licenses/"
+                    - text: "in multiple provinces.All mortgage lending products and information provided by Zillow Home Loans, LLC, NMLS #10287."
+                    - link "NMLS Consumer Access" [ref=f144e2957] [cursor=pointer]:
+                      - /url: https://www.nmlsconsumeraccess.org/
+                    - text: Licensed Mortgage Banker, N.Y.S. Department of Financial Services2600 Michelson Drive, Suite 1201, Irvine, CA 92612 | Equal Housing Lender |
+                    - link "Licensing Information" [ref=f144e2958] [cursor=pointer]:
+                      - /url: "/homeloans/licensing/"
+                    - link "§ 442-H New York Standard Operating Procedures" [ref=f144e2959] [cursor=pointer]:
+                      - /url: https://www.zillowstatic.com/s3/pfs/static/SOP_NYS_10-4-23.pdf
+                    - link "§ New York Fair Housing Notice" [ref=f144e2960] [cursor=pointer]:
+                      - /url: https://www.zillowstatic.com/s3/pfs/static/fairhousingnotice_10-4-23.pdf
+                    - text: "TREC:"
+                    - link "Information about brokerage services" [ref=f144e2961] [cursor=pointer]:
+                      - /url: https://delivery.digitallibrary.zillowgroup.com/public/TRECNO.IABS1-1INFORMATIONABOUTBROKERAGESERVICES_pdf_Original.pdf
+                    - text: ","
+                    - link "Consumer protection notice" [ref=f144e2962] [cursor=pointer]:
+                      - /url: https://www.trec.texas.gov/forms/consumer-protection-notice
+                    - text: "California DRE #1522444"
+                    - link "Contact Zillow, Inc. Brokerage" [ref=f144e2963] [cursor=pointer]:
+                      - /url: "/c/info/contact-us/"
+                  - paragraph [ref=f144e2965]: For listings in Canada, the trademarks REALTOR®, REALTORS®, and the REALTOR® logo are controlled by The Canadian Real Estate Association (CREA) and identify real estate professionals who are members of CREA. The trademarks MLS®, Multiple Listing Service® and the associated logos are owned by CREA and identify the quality of services provided by real estate professionals who are members of CREA. Used under license.
+                  - list [ref=f144e2966]:
+                    - listitem [ref=f144e2967]:
+                      - link "Download on the App Store" [ref=f144e2968] [cursor=pointer]:
+                        - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_ios-download
+                        - img "App store logo" [ref=f144e2969]
+                    - listitem [ref=f144e2970]:
+                      - link "Get it on Google play" [ref=f144e2971] [cursor=pointer]:
+                        - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_android-download
+                        - img "Google play logo" [ref=f144e2972]
+                  - list [ref=f144e2973]:
+                    - listitem [ref=f144e2974]:
+                      - link "Zillow.com homepage" [ref=f144e2975] [cursor=pointer]:
+                        - /url: /
+                        - img "Zillow logo" [ref=f144e2976]
+                    - listitem [ref=f144e2977]:
+                      - generic [ref=f144e2978]:
+                        - text: "Follow us:"
+                        - link "Visit us on Facebook" [ref=f144e2979] [cursor=pointer]:
+                          - /url: https://www.facebook.com/Zillow
+                          - generic [ref=f144e2983]: Visit us on facebook
+                        - link "Visit us on Instagram" [ref=f144e2984] [cursor=pointer]:
+                          - /url: https://www.instagram.com/zillow/
+                          - generic [ref=f144e2991]: Visit us on instagram
+                        - link "Visit us on TikTok" [ref=f144e2992] [cursor=pointer]:
+                          - /url: https://www.tiktok.com/@zillow
+                          - generic [ref=f144e2996]: Visit us on tiktok
+                    - listitem [ref=f144e2997]:
+                      - generic [ref=f144e2998]: © 2006 to 2026 Zillow
+                      - generic [aria-hidden] [ref=f144e2999]: © 2006-2026 Zillow
+                      - link "Equal Housing Opportunity" [ref=f144e3001] [cursor=pointer]:
+                        - /url: https://www.hud.gov/program_offices/fair_housing_equal_opp
+                - img "Footer art" [ref=f144e3009]
+            - region "map" [ref=f144e3010]
+    - generic [ref=f144e848]:
+      - link "Search" [ref=f144e849] [cursor=pointer]:
+        - /url: /homes
+      - link "Updates" [ref=f144e856] [cursor=pointer]:
+        - /url: "/login/updates/"
+      - link "Favorites" [ref=f144e863] [cursor=pointer]:
+        - /url: "/login/favorites/"
+      - link "Plan" [ref=f144e870] [cursor=pointer]:
+        - /url: /plan
+      - link "Inbox" [ref=f144e877] [cursor=pointer]:
+        - /url: "/login/inbox/"
+  - generic:
+    - list
+  - alert [ref=f144e792]
+  - generic:
+    - list
+  - generic:
+    - list

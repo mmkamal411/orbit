@@ -1,0 +1,2125 @@
+- generic [ref=f498e2]:
+  - generic [ref=f498e5]:
+    - banner [ref=f498e6]:
+      - generic [ref=f498e7]:
+        - button "Redfin Homepage Link" [ref=f498e9] [cursor=pointer]
+        - generic [ref=f498e19]:
+          - searchbox "Search for properties" [ref=f498e21]
+          - button "submit search" [ref=f498e22] [cursor=pointer]
+      - generic [ref=f498e26]:
+        - button "Join / Sign in" [ref=f498e28] [cursor=pointer]
+        - button "Redfin Navigation Menu" [ref=f498e30] [cursor=pointer]
+    - generic:
+      - generic [ref=f498e36]:
+        - link [ref=f498e37] [cursor=pointer]:
+          - /url: /
+        - button [ref=f498e43] [cursor=pointer]
+      - generic [ref=f498e48]:
+        - button [ref=f498e50] [cursor=pointer]: Join / Sign in
+        - separator [ref=f498e51]
+        - searchbox [ref=f498e60]
+        - list [ref=f498e61]:
+          - listitem [ref=f498e62]:
+            - button [ref=f498e63] [cursor=pointer]:
+              - generic [ref=f498e64]: Buy
+          - listitem [ref=f498e68]:
+            - button [ref=f498e69] [cursor=pointer]:
+              - generic [ref=f498e70]: Rent
+          - listitem [ref=f498e74]:
+            - button [ref=f498e75] [cursor=pointer]:
+              - generic [ref=f498e76]: Sell
+          - listitem [ref=f498e80]:
+            - button [ref=f498e81] [cursor=pointer]:
+              - generic [ref=f498e82]: Mortgage
+          - listitem [ref=f498e86]:
+            - button [ref=f498e87] [cursor=pointer]:
+              - generic [ref=f498e88]: Real estate agents
+        - link [ref=f498e93] [cursor=pointer]:
+          - /url: https://redfin.onelink.me/iy7h?browserId=e0F2NosHShSwaP-mB91Wjw
+          - generic [ref=f498e104]:
+            - generic [ref=f498e105]: Explore homes easier in the app
+            - generic [ref=f498e106]: (1.3M+)
+  - generic [ref=f498e129]:
+    - tablist [ref=f498e131]:
+      - tab [ref=f498e132] [cursor=pointer]:
+        - link "Feed" [ref=f498e134]:
+          - /url: /feed
+      - tab "Overview" [ref=f498e139] [cursor=pointer]
+      - tab "Sale & tax history" [ref=f498e141] [cursor=pointer]
+      - tab "Property details" [ref=f498e143] [cursor=pointer]
+      - tab "Neighborhood" [ref=f498e145] [cursor=pointer]
+      - tab "Climate" [ref=f498e147] [cursor=pointer]
+    - generic [ref=f498e151]:
+      - button "Favorite this home" [ref=f498e154] [cursor=pointer]: Favorite
+      - button "Edit Facts" [ref=f498e161] [cursor=pointer]
+      - button "Share" [ref=f498e168] [cursor=pointer]
+  - generic [ref=f498e173]:
+    - button "OFF MARKET Google street view image for 3073 Elmendorf Ln NW, Kennesaw, GA 30144 Street View" [ref=f498e177]:
+      - generic [ref=f498e180]:
+        - generic [ref=f498e181]: OFF MARKET
+        - img "Google street view image for 3073 Elmendorf Ln NW, Kennesaw, GA 30144" [ref=f498e186] [cursor=pointer]
+      - button "Street View" [ref=f498e189] [cursor=pointer]
+    - generic [ref=f498e194]:
+      - generic [ref=f498e195]:
+        - generic [ref=f498e200]:
+          - generic [ref=f498e201]:
+            - generic [ref=f498e202]: Off market - Sold Nov 2005 for $228K
+            - generic [ref=f498e208]:
+              - generic [ref=f498e209]:
+                - generic [ref=f498e210]:
+                  - generic [ref=f498e211]: $420,528
+                  - generic [ref=f498e213]:
+                    - generic [ref=f498e214]:
+                      - generic [ref=f498e215]: Est. refi payment
+                      - generic [ref=f498e216]:
+                        - generic [ref=f498e217]: $1,813
+                        - text: /mo
+                      - link [ref=f498e218] [cursor=pointer]
+                    - button "See my rate ❯" [ref=f498e223] [cursor=pointer]
+                - generic [ref=f498e224]:
+                  - generic [ref=f498e225]:
+                    - generic [ref=f498e226]: "4"
+                    - generic [ref=f498e227]: bd
+                  - generic [ref=f498e228]: •
+                  - generic [ref=f498e229]: 2.5 ba
+                  - generic [ref=f498e231]: •
+                  - generic [ref=f498e232]:
+                    - generic [ref=f498e233]: 2,861
+                    - generic [ref=f498e234]: sq ft
+              - heading "3073 Elmendorf Ln NW, Kennesaw, GA 30144" [level=1] [ref=f498e237]
+          - button [ref=f498e238] [cursor=pointer]:
+            - img "map-entry" [ref=f498e239]
+        - generic [ref=f498e247]:
+          - button "Claim home Claim home to manage this property" [ref=f498e249] [cursor=pointer]:
+            - generic [ref=f498e250]:
+              - text: Claim home
+              - generic [ref=f498e251]: Claim home to manage this property
+          - generic [ref=f498e253]:
+            - button "View dashboard" [ref=f498e254] [cursor=pointer]
+            - button "Edit facts" [ref=f498e260] [cursor=pointer]
+        - generic [ref=f498e268]:
+          - heading "About this home" [level=2] [ref=f498e269]
+          - generic [ref=f498e271]:
+            - generic [ref=f498e272]:
+              - text: 3073 Elmendorf Ln NW is a 2,861 square foot house on a 10,019 square foot lot with 4 bedrooms and 2.5 bathrooms. - it last sold on November 17, 2005 for $228,500. Based on Redfin's Kennesaw data, we estimate the home's value is $420,528. That Redfin estimate is 10% lower than the average sale price of nearby comparable homes. It is also 17% more than the median sale price of all homes in the 30144 zip code. The Redfin estimate for the property at 3073 Elmendorf Ln NW is also 5% less than nearby properties that are currently not on the market. These figures were last calculated on
+              - time [ref=f498e273]: December 19, 2026
+              - text: .
+            - generic [ref=f498e278]:
+              - generic [ref=f498e284]:
+                - generic [ref=f498e285]: Single-family
+                - generic [ref=f498e286]: Property Type
+              - generic [ref=f498e292]:
+                - generic [ref=f498e293]: "2000"
+                - generic [ref=f498e294]: Year Built
+              - generic [ref=f498e300]:
+                - generic [ref=f498e301]: 10,019 sq ft
+                - generic [ref=f498e302]: Lot Size
+              - generic [ref=f498e308]:
+                - generic [ref=f498e309]: $147
+                - generic [ref=f498e310]: Est. Price/Sq.Ft.
+            - generic [ref=f498e315]:
+              - text: "Source:"
+              - generic [ref=f498e316]: Public Records
+        - generic [ref=f498e319]:
+          - heading "Redfin Estimate" [level=2] [ref=f498e320]
+          - generic [ref=f498e322]:
+            - generic [ref=f498e323]:
+              - generic [ref=f498e324]: $420,528
+              - generic [ref=f498e327]:
+                - generic [ref=f498e328]:
+                  - generic [ref=f498e329]: $192K
+                  - text: since sold in November 2005
+                - generic [ref=f498e333]:
+                  - generic [ref=f498e334]: $24K
+                  - text: since November
+            - generic [ref=f498e338]:
+              - tablist [ref=f498e340]:
+                - tab "Recently sold homes" [ref=f498e341] [cursor=pointer]
+                - tab "Estimate history" [ref=f498e348] [cursor=pointer]
+                - tab "Homes for sale" [ref=f498e354] [cursor=pointer]
+              - generic [ref=f498e364]:
+                - generic [ref=f498e365]:
+                  - paragraph [ref=f498e367]:
+                    - text: This home's estimate is
+                    - strong [ref=f498e368]: 10.2%
+                    - text: lower than the average sale price ($468K) of 6 comparable homes.
+                  - group "View mode" [ref=f498e369]:
+                    - button "Home cards view" [pressed] [ref=f498e370] [cursor=pointer]
+                    - button "Table view" [ref=f498e371] [cursor=pointer]
+                - generic [ref=f498e373]:
+                  - group "carousel" [ref=f498e375]:
+                    - generic [ref=f498e376]:
+                      - list [ref=f498e377]:
+                        - listitem [aria-hidden] [ref=f498e378]:
+                          - button [ref=f498e380] [cursor=pointer]:
+                            - generic [ref=f498e381]: SOLD JUL 24, 2026
+                            - group [ref=f498e386]:
+                              - generic [ref=f498e387]:
+                                - list [ref=f498e388]:
+                                  - listitem [aria-hidden] [ref=f498e389]:
+                                    - link [aria-hidden] [ref=f498e391]:
+                                      - /url: /GA/Kennesaw/4154-Berkeley-Lndg-NW-30144/home/25296005
+                                - button [ref=f498e392]
+                                - button [ref=f498e396]
+                            - generic [ref=f498e400]:
+                              - generic [ref=f498e401]:
+                                - generic [ref=f498e402]: $579,900
+                                - generic [ref=f498e404]: A
+                              - generic [ref=f498e406]:
+                                - generic [ref=f498e407]: 5 beds
+                                - generic [ref=f498e408]: 2.5 baths
+                                - generic [ref=f498e409]:
+                                  - generic [ref=f498e410]: 3,022
+                                  - text: sq ft
+                              - link [ref=f498e411]:
+                                - /url: /GA/Kennesaw/4154-Berkeley-Lndg-NW-30144/home/25296005
+                                - text: 4154 Berkeley Lndg NW, Kennesaw, GA 30144
+                        - listitem [aria-hidden] [ref=f498e412]:
+                          - button [ref=f498e414] [cursor=pointer]:
+                            - generic [ref=f498e415]: SOLD OCT 27, 2026
+                            - group [ref=f498e420]:
+                              - generic [ref=f498e421]:
+                                - list [ref=f498e422]:
+                                  - listitem [aria-hidden] [ref=f498e423]:
+                                    - link [aria-hidden] [ref=f498e425]:
+                                      - /url: /GA/Kennesaw/3145-Elmendorf-Dr-NW-30144/home/25277244
+                                - button [ref=f498e426]
+                                - button [ref=f498e430]
+                            - generic [ref=f498e434]:
+                              - generic [ref=f498e435]:
+                                - generic [ref=f498e436]: $385,000
+                                - generic [ref=f498e438]: B
+                              - generic [ref=f498e440]:
+                                - generic [ref=f498e441]: 4 beds
+                                - generic [ref=f498e442]: 2.5 baths
+                                - generic [ref=f498e443]:
+                                  - generic [ref=f498e444]: 2,904
+                                  - text: sq ft
+                              - link [ref=f498e445]:
+                                - /url: /GA/Kennesaw/3145-Elmendorf-Dr-NW-30144/home/25277244
+                                - text: 3145 Elmendorf Dr NW, Kennesaw, GA 30144
+                        - listitem [aria-hidden] [ref=f498e446]:
+                          - button [ref=f498e448] [cursor=pointer]:
+                            - generic [ref=f498e449]: SOLD JUL 10, 2026
+                            - group [ref=f498e454]:
+                              - generic [ref=f498e455]:
+                                - list [ref=f498e456]:
+                                  - listitem [aria-hidden] [ref=f498e457]:
+                                    - link [aria-hidden] [ref=f498e459]:
+                                      - /url: /GA/Kennesaw/2730-Spindletop-Ln-NW-30144/home/25368080
+                                - button [ref=f498e460]
+                                - button [ref=f498e464]
+                            - generic [ref=f498e468]:
+                              - generic [ref=f498e469]:
+                                - generic [ref=f498e470]: $450,000
+                                - generic [ref=f498e472]: C
+                              - generic [ref=f498e474]:
+                                - generic [ref=f498e475]: 4 beds
+                                - generic [ref=f498e476]: 2.5 baths
+                                - generic [ref=f498e477]:
+                                  - generic [ref=f498e478]: 2,675
+                                  - text: sq ft
+                              - link [ref=f498e479]:
+                                - /url: /GA/Kennesaw/2730-Spindletop-Ln-NW-30144/home/25368080
+                                - text: 2730 Spindletop Ln NW, Kennesaw, GA 30144
+                        - listitem [aria-hidden] [ref=f498e480]:
+                          - button [ref=f498e482] [cursor=pointer]:
+                            - generic [ref=f498e483]: SOLD OCT 23, 2026
+                            - group [ref=f498e488]:
+                              - generic [ref=f498e489]:
+                                - list [ref=f498e490]:
+                                  - listitem [aria-hidden] [ref=f498e491]:
+                                    - link [aria-hidden] [ref=f498e493]:
+                                      - /url: /GA/Kennesaw/2873-Donamire-Ln-NW-30144/home/25298443
+                                - button [ref=f498e494]
+                                - button [ref=f498e498]
+                            - generic [ref=f498e502]:
+                              - generic [ref=f498e503]:
+                                - generic [ref=f498e504]: $463,000
+                                - generic [ref=f498e506]: D
+                              - generic [ref=f498e508]:
+                                - generic [ref=f498e509]: 4 beds
+                                - generic [ref=f498e510]: 2.5 baths
+                                - generic [ref=f498e511]:
+                                  - generic [ref=f498e512]: 2,413
+                                  - text: sq ft
+                              - link [ref=f498e513]:
+                                - /url: /GA/Kennesaw/2873-Donamire-Ln-NW-30144/home/25298443
+                                - text: 2873 Donamire Ln NW, Kennesaw, GA 30144
+                        - listitem [aria-hidden] [ref=f498e514]:
+                          - button [ref=f498e516] [cursor=pointer]:
+                            - generic [ref=f498e517]: SOLD JUN 30, 2026
+                            - generic [ref=f498e526]:
+                              - generic [ref=f498e527]:
+                                - generic [ref=f498e528]: $449,900
+                                - generic [ref=f498e530]: E
+                              - generic [ref=f498e532]:
+                                - generic [ref=f498e533]: 4 beds
+                                - generic [ref=f498e534]: 2.5 baths
+                                - generic [ref=f498e535]:
+                                  - generic [ref=f498e536]: 2,516
+                                  - text: sq ft
+                              - link [ref=f498e537]:
+                                - /url: /GA/Kennesaw/3324-Spindletop-Dr-NW-30144/home/25295414
+                                - text: 3324 Spindletop Dr NW, Kennesaw, GA 30144
+                        - listitem [aria-hidden] [ref=f498e538]:
+                          - button [ref=f498e540] [cursor=pointer]:
+                            - generic [ref=f498e541]: SOLD MAY 7, 2026
+                            - group [ref=f498e546]:
+                              - generic [ref=f498e547]:
+                                - list [ref=f498e548]:
+                                  - listitem [aria-hidden] [ref=f498e549]:
+                                    - link [aria-hidden] [ref=f498e551]:
+                                      - /url: /GA/Kennesaw/3648-Elmendorf-Cv-NW-30144/home/25406376
+                                - button [ref=f498e552]
+                                - button [ref=f498e556]
+                            - generic [ref=f498e560]:
+                              - generic [ref=f498e561]:
+                                - generic [ref=f498e562]: $483,000
+                                - generic [ref=f498e564]: F
+                              - generic [ref=f498e566]:
+                                - generic [ref=f498e567]: 4 beds
+                                - generic [ref=f498e568]: 2.5 baths
+                                - generic [ref=f498e569]:
+                                  - generic [ref=f498e570]: 2,816
+                                  - text: sq ft
+                              - link [ref=f498e571]:
+                                - /url: /GA/Kennesaw/3648-Elmendorf-Cv-NW-30144/home/25406376
+                                - text: 3648 Elmendorf Cv, Kennesaw, GA 30144
+                      - button "next" [ref=f498e572] [cursor=pointer]
+                  - button [aria-hidden] [ref=f498e577]:
+                    - generic [ref=f498e578]:
+                      - region [ref=f498e579]
+                      - generic [ref=f498e580]:
+                        - generic [ref=f498e600]:
+                          - generic [ref=f498e602] [cursor=pointer]: A
+                          - generic [ref=f498e603] [cursor=pointer]: B
+                          - generic [ref=f498e604] [cursor=pointer]: C
+                          - generic [ref=f498e605] [cursor=pointer]: D
+                          - generic [ref=f498e606] [cursor=pointer]: E
+                          - generic [ref=f498e607] [cursor=pointer]: F
+                        - iframe [aria-hidden] [ref=f498e612]:
+                          - /baseURI: https://www.redfin.com/GA/Kennesaw/3073-Elmendorf-Ln-NW-30144/home/25450859
+                        - generic [ref=f498e614] [cursor=pointer]:
+                          - button [ref=f498e615]
+                          - button [ref=f498e617]
+                        - button [ref=f498e618] [cursor=pointer]
+                        - link [ref=f498e620] [cursor=pointer]:
+                          - /url: https://maps.google.com/maps?ll=34.040369,-84.635344&z=16&t=m&hl=en-US&gl=US&mapclient=apiv3
+                        - generic [ref=f498e623]:
+                          - generic [ref=f498e624]: Map data ©2026 Google
+                          - link [ref=f498e633] [cursor=pointer]:
+                            - /url: https://www.google.com/intl/en-US_US/help/terms_maps.html
+                            - text: Terms
+                          - link [ref=f498e638] [cursor=pointer]:
+                            - /url: https://www.google.com/maps/@34.0403691,-84.6353436,16z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3
+                            - text: Report a map error
+            - generic [ref=f498e639]:
+              - generic [ref=f498e640]: Claim this home to receive a free report every month with insights on the changing estimate.
+              - button "I own 3073 Elmendorf Ln NW" [ref=f498e642] [cursor=pointer]
+        - generic [ref=f498e645]:
+          - heading "Earn from this home" [level=2] [ref=f498e646]
+          - generic [ref=f498e647]:
+            - generic [ref=f498e648]:
+              - generic [ref=f498e649]: Sell
+              - generic [ref=f498e654]:
+                - generic [ref=f498e655]:
+                  - generic [ref=f498e656]: $316,305
+                  - generic [ref=f498e657]: Est. take-home
+                - paragraph [ref=f498e658]: List your home with Redfin and save $4,205
+                - button "See full breakdown" [ref=f498e659] [cursor=pointer]
+            - generic [ref=f498e664]:
+              - generic [ref=f498e665]: Refinance
+              - generic [ref=f498e672]:
+                - generic [ref=f498e673]:
+                  - generic [ref=f498e674]: $336,422
+                  - generic [ref=f498e675]: Est. cash available
+                - paragraph [ref=f498e676]: Get cash now or lower your monthly rate
+                - button "Compare options" [ref=f498e677] [cursor=pointer]
+            - generic [ref=f498e682]:
+              - generic [ref=f498e683]: Rent
+              - generic [ref=f498e689]:
+                - generic [ref=f498e690]:
+                  - generic [ref=f498e691]: $2,731/mo
+                  - generic [ref=f498e692]: Redfin rental estimate
+                - paragraph [ref=f498e693]: List your home for rent
+                - button "See nearby rentals" [ref=f498e694] [cursor=pointer]
+        - generic [ref=f498e701]:
+          - heading "Market trends in 30144, GA" [level=2] [ref=f498e702]
+          - generic [ref=f498e703]:
+            - generic [ref=f498e704]:
+              - paragraph [ref=f498e705]: Last updated November 2026
+              - generic [ref=f498e706]:
+                - generic [ref=f498e708]:
+                  - generic [ref=f498e709]:
+                    - paragraph [ref=f498e710]: Buyer's Market
+                    - paragraph [ref=f498e718]: Seller's Market
+                  - paragraph [ref=f498e719]:
+                    - link "Seller's market" [ref=f498e720] [cursor=pointer]
+                - generic [ref=f498e721]:
+                  - generic [ref=f498e722]:
+                    - generic [ref=f498e723]: Sale-to-list price
+                    - generic [ref=f498e724]:
+                      - generic [ref=f498e725]: 98.8%
+                      - paragraph [ref=f498e726]:
+                        - generic [ref=f498e730]: 0.2%
+                        - generic [ref=f498e731]: MoM
+                  - generic [ref=f498e732]:
+                    - generic [ref=f498e733]: Median sale price
+                    - generic [ref=f498e734]:
+                      - generic [ref=f498e735]: $370K
+                      - paragraph [ref=f498e736]:
+                        - generic [ref=f498e740]: $18K
+                        - generic [ref=f498e741]: MoM
+                  - generic [ref=f498e742]:
+                    - generic [ref=f498e743]: Avg. days on market
+                    - generic [ref=f498e744]:
+                      - generic [ref=f498e745]: 36d
+                      - paragraph [ref=f498e746]:
+                        - generic [ref=f498e747]: 0 days
+                        - generic [ref=f498e748]: MoM
+                  - generic [ref=f498e749]:
+                    - generic [ref=f498e750]: Recently sold homes
+                    - generic [ref=f498e751]:
+                      - generic [ref=f498e752]: "142"
+                      - paragraph [ref=f498e753]:
+                        - generic [ref=f498e757]: "21"
+                        - generic [ref=f498e758]: MoM
+            - generic [ref=f498e760]:
+              - text: New listings for sale
+              - group "carousel" [ref=f498e761]:
+                - generic [ref=f498e762]:
+                  - list [ref=f498e763]:
+                    - listitem [aria-hidden] [ref=f498e764]:
+                      - button [ref=f498e765] [cursor=pointer]:
+                        - group [ref=f498e767]:
+                          - generic [ref=f498e768]:
+                            - list [ref=f498e769]:
+                              - listitem [aria-hidden] [ref=f498e770]:
+                                - link [aria-hidden] [ref=f498e772]:
+                                  - /url: /GA/Kennesaw/4226-Lakes-End-Dr-NW-30144/home/25351527
+                              - listitem [aria-hidden] [ref=f498e773]:
+                                - link [aria-hidden] [ref=f498e775]:
+                                  - /url: /GA/Kennesaw/4226-Lakes-End-Dr-NW-30144/home/25351527
+                              - listitem [aria-hidden] [ref=f498e776]
+                              - listitem [aria-hidden] [ref=f498e777]
+                              - listitem [aria-hidden] [ref=f498e778]
+                              - listitem [aria-hidden] [ref=f498e779]
+                              - listitem [aria-hidden] [ref=f498e780]
+                              - listitem [aria-hidden] [ref=f498e781]
+                              - listitem [aria-hidden] [ref=f498e782]
+                              - listitem [aria-hidden] [ref=f498e783]
+                              - listitem [aria-hidden] [ref=f498e784]
+                              - listitem [aria-hidden] [ref=f498e785]
+                              - listitem [aria-hidden] [ref=f498e786]
+                              - listitem [aria-hidden] [ref=f498e787]
+                              - listitem [aria-hidden] [ref=f498e788]
+                              - listitem [aria-hidden] [ref=f498e789]
+                              - listitem [aria-hidden] [ref=f498e790]
+                              - listitem [aria-hidden] [ref=f498e791]
+                              - listitem [aria-hidden] [ref=f498e792]
+                              - listitem [aria-hidden] [ref=f498e793]
+                              - listitem [aria-hidden] [ref=f498e794]
+                              - listitem [aria-hidden] [ref=f498e795]
+                              - listitem [aria-hidden] [ref=f498e796]
+                              - listitem [aria-hidden] [ref=f498e797]:
+                                - link [aria-hidden] [ref=f498e799]:
+                                  - /url: /GA/Kennesaw/4226-Lakes-End-Dr-NW-30144/home/25351527
+                            - button [ref=f498e800]
+                            - button [ref=f498e804]
+                        - generic [ref=f498e808]:
+                          - generic [ref=f498e809]: $315,000
+                          - generic [ref=f498e811]:
+                            - generic [ref=f498e812]: 4 beds
+                            - generic [ref=f498e813]: 3 baths
+                            - generic [ref=f498e814]:
+                              - generic [ref=f498e815]: 2,056
+                              - text: sq ft
+                          - link [ref=f498e816]:
+                            - /url: /GA/Kennesaw/4226-Lakes-End-Dr-NW-30144/home/25351527
+                            - text: 4226 Lakes End Dr NW, Kennesaw, GA 30144
+                    - listitem [aria-hidden] [ref=f498e817]:
+                      - button [ref=f498e818] [cursor=pointer]:
+                        - generic [ref=f498e819]: FLOOR PLAN
+                        - group [ref=f498e824]:
+                          - generic [ref=f498e825]:
+                            - list [ref=f498e826]:
+                              - listitem [aria-hidden] [ref=f498e827]:
+                                - link [aria-hidden] [ref=f498e829]:
+                                  - /url: /GA/Kennesaw/258-Rustic-Ridge-Dr-NE-30144/home/25303210
+                              - listitem [aria-hidden] [ref=f498e830]:
+                                - link [aria-hidden] [ref=f498e832]:
+                                  - /url: /GA/Kennesaw/258-Rustic-Ridge-Dr-NE-30144/home/25303210
+                              - listitem [aria-hidden] [ref=f498e833]
+                              - listitem [aria-hidden] [ref=f498e834]
+                              - listitem [aria-hidden] [ref=f498e835]
+                              - listitem [aria-hidden] [ref=f498e836]
+                              - listitem [aria-hidden] [ref=f498e837]
+                              - listitem [aria-hidden] [ref=f498e838]
+                              - listitem [aria-hidden] [ref=f498e839]
+                              - listitem [aria-hidden] [ref=f498e840]
+                              - listitem [aria-hidden] [ref=f498e841]
+                              - listitem [aria-hidden] [ref=f498e842]
+                              - listitem [aria-hidden] [ref=f498e843]
+                              - listitem [aria-hidden] [ref=f498e844]
+                              - listitem [aria-hidden] [ref=f498e845]
+                              - listitem [aria-hidden] [ref=f498e846]
+                              - listitem [aria-hidden] [ref=f498e847]
+                              - listitem [aria-hidden] [ref=f498e848]
+                              - listitem [aria-hidden] [ref=f498e849]
+                              - listitem [aria-hidden] [ref=f498e850]
+                              - listitem [aria-hidden] [ref=f498e851]
+                              - listitem [aria-hidden] [ref=f498e852]
+                              - listitem [aria-hidden] [ref=f498e853]:
+                                - link [aria-hidden] [ref=f498e855]:
+                                  - /url: /GA/Kennesaw/258-Rustic-Ridge-Dr-NE-30144/home/25303210
+                            - button [ref=f498e856]
+                            - button [ref=f498e860]
+                        - generic [ref=f498e864]:
+                          - generic [ref=f498e865]: $380,000
+                          - generic [ref=f498e867]:
+                            - generic [ref=f498e868]: 3 beds
+                            - generic [ref=f498e869]: 2 baths
+                            - generic [ref=f498e870]:
+                              - generic [ref=f498e871]: 1,784
+                              - text: sq ft
+                          - link [ref=f498e872]:
+                            - /url: /GA/Kennesaw/258-Rustic-Ridge-Dr-NE-30144/home/25303210
+                            - text: 258 Rustic Ridge Dr NE, Kennesaw, GA 30144
+                    - listitem [aria-hidden] [ref=f498e873]:
+                      - button [ref=f498e874] [cursor=pointer]:
+                        - group [ref=f498e876]:
+                          - generic [ref=f498e877]:
+                            - list [ref=f498e878]:
+                              - listitem [aria-hidden] [ref=f498e879]:
+                                - link [aria-hidden] [ref=f498e881]:
+                                  - /url: /GA/Kennesaw/373-Heritage-Park-Trce-NW-30144/unit-4/home/25407942
+                              - listitem [aria-hidden] [ref=f498e882]:
+                                - link [aria-hidden] [ref=f498e884]:
+                                  - /url: /GA/Kennesaw/373-Heritage-Park-Trce-NW-30144/unit-4/home/25407942
+                              - listitem [aria-hidden] [ref=f498e885]
+                              - listitem [aria-hidden] [ref=f498e886]
+                              - listitem [aria-hidden] [ref=f498e887]
+                              - listitem [aria-hidden] [ref=f498e888]
+                              - listitem [aria-hidden] [ref=f498e889]
+                              - listitem [aria-hidden] [ref=f498e890]
+                              - listitem [aria-hidden] [ref=f498e891]
+                              - listitem [aria-hidden] [ref=f498e892]
+                              - listitem [aria-hidden] [ref=f498e893]
+                              - listitem [aria-hidden] [ref=f498e894]
+                              - listitem [aria-hidden] [ref=f498e895]
+                              - listitem [aria-hidden] [ref=f498e896]
+                              - listitem [aria-hidden] [ref=f498e897]
+                              - listitem [aria-hidden] [ref=f498e898]
+                              - listitem [aria-hidden] [ref=f498e899]
+                              - listitem [aria-hidden] [ref=f498e900]
+                              - listitem [aria-hidden] [ref=f498e901]
+                              - listitem [aria-hidden] [ref=f498e902]
+                              - listitem [aria-hidden] [ref=f498e903]
+                              - listitem [aria-hidden] [ref=f498e904]
+                              - listitem [aria-hidden] [ref=f498e905]
+                              - listitem [aria-hidden] [ref=f498e906]
+                              - listitem [aria-hidden] [ref=f498e907]
+                              - listitem [aria-hidden] [ref=f498e908]
+                              - listitem [aria-hidden] [ref=f498e909]
+                              - listitem [aria-hidden] [ref=f498e910]
+                              - listitem [aria-hidden] [ref=f498e911]
+                              - listitem [aria-hidden] [ref=f498e912]
+                              - listitem [aria-hidden] [ref=f498e913]
+                              - listitem [aria-hidden] [ref=f498e914]:
+                                - link [aria-hidden] [ref=f498e916]:
+                                  - /url: /GA/Kennesaw/373-Heritage-Park-Trce-NW-30144/unit-4/home/25407942
+                            - button [ref=f498e917]
+                            - button [ref=f498e921]
+                        - generic [ref=f498e925]:
+                          - generic [ref=f498e926]: $344,000
+                          - generic [ref=f498e928]:
+                            - generic [ref=f498e929]: 3 beds
+                            - generic [ref=f498e930]: 3.5 baths
+                            - generic [ref=f498e931]:
+                              - generic [ref=f498e932]: 1,781
+                              - text: sq ft
+                          - link [ref=f498e933]:
+                            - /url: /GA/Kennesaw/373-Heritage-Park-Trce-NW-30144/unit-4/home/25407942
+                            - text: "373 Heritage Park Trce NW #4, Kennesaw, GA 30144"
+                    - listitem [aria-hidden] [ref=f498e934]:
+                      - button [ref=f498e935] [cursor=pointer]:
+                        - group [ref=f498e937]:
+                          - generic [ref=f498e938]:
+                            - list [ref=f498e939]:
+                              - listitem [aria-hidden] [ref=f498e940]:
+                                - link [aria-hidden] [ref=f498e942]:
+                                  - /url: /GA/Kennesaw/3946-Marquette-Way-NW-30144/home/25445013
+                              - listitem [aria-hidden] [ref=f498e943]:
+                                - link [aria-hidden] [ref=f498e945]:
+                                  - /url: /GA/Kennesaw/3946-Marquette-Way-NW-30144/home/25445013
+                              - listitem [aria-hidden] [ref=f498e946]
+                              - listitem [aria-hidden] [ref=f498e947]
+                              - listitem [aria-hidden] [ref=f498e948]
+                              - listitem [aria-hidden] [ref=f498e949]
+                              - listitem [aria-hidden] [ref=f498e950]
+                              - listitem [aria-hidden] [ref=f498e951]
+                              - listitem [aria-hidden] [ref=f498e952]
+                              - listitem [aria-hidden] [ref=f498e953]
+                              - listitem [aria-hidden] [ref=f498e954]
+                              - listitem [aria-hidden] [ref=f498e955]
+                              - listitem [aria-hidden] [ref=f498e956]
+                              - listitem [aria-hidden] [ref=f498e957]
+                              - listitem [aria-hidden] [ref=f498e958]
+                              - listitem [aria-hidden] [ref=f498e959]
+                              - listitem [aria-hidden] [ref=f498e960]
+                              - listitem [aria-hidden] [ref=f498e961]
+                              - listitem [aria-hidden] [ref=f498e962]
+                              - listitem [aria-hidden] [ref=f498e963]
+                              - listitem [aria-hidden] [ref=f498e964]
+                              - listitem [aria-hidden] [ref=f498e965]
+                              - listitem [aria-hidden] [ref=f498e966]
+                              - listitem [aria-hidden] [ref=f498e967]
+                              - listitem [aria-hidden] [ref=f498e968]
+                              - listitem [aria-hidden] [ref=f498e969]
+                              - listitem [aria-hidden] [ref=f498e970]
+                              - listitem [aria-hidden] [ref=f498e971]
+                              - listitem [aria-hidden] [ref=f498e972]
+                              - listitem [aria-hidden] [ref=f498e973]
+                              - listitem [aria-hidden] [ref=f498e974]
+                              - listitem [aria-hidden] [ref=f498e975]
+                              - listitem [aria-hidden] [ref=f498e976]
+                              - listitem [aria-hidden] [ref=f498e977]
+                              - listitem [aria-hidden] [ref=f498e978]
+                              - listitem [aria-hidden] [ref=f498e979]
+                              - listitem [aria-hidden] [ref=f498e980]
+                              - listitem [aria-hidden] [ref=f498e981]
+                              - listitem [aria-hidden] [ref=f498e982]
+                              - listitem [aria-hidden] [ref=f498e983]
+                              - listitem [aria-hidden] [ref=f498e984]
+                              - listitem [aria-hidden] [ref=f498e985]
+                              - listitem [aria-hidden] [ref=f498e986]
+                              - listitem [aria-hidden] [ref=f498e987]
+                              - listitem [aria-hidden] [ref=f498e988]
+                              - listitem [aria-hidden] [ref=f498e989]
+                              - listitem [aria-hidden] [ref=f498e990]
+                              - listitem [aria-hidden] [ref=f498e991]
+                              - listitem [aria-hidden] [ref=f498e992]
+                              - listitem [aria-hidden] [ref=f498e993]
+                              - listitem [aria-hidden] [ref=f498e994]
+                              - listitem [aria-hidden] [ref=f498e995]
+                              - listitem [aria-hidden] [ref=f498e996]
+                              - listitem [aria-hidden] [ref=f498e997]
+                              - listitem [aria-hidden] [ref=f498e998]
+                              - listitem [aria-hidden] [ref=f498e999]
+                              - listitem [aria-hidden] [ref=f498e1000]
+                              - listitem [aria-hidden] [ref=f498e1001]
+                              - listitem [aria-hidden] [ref=f498e1002]
+                              - listitem [aria-hidden] [ref=f498e1003]
+                              - listitem [aria-hidden] [ref=f498e1004]
+                              - listitem [aria-hidden] [ref=f498e1005]
+                              - listitem [aria-hidden] [ref=f498e1006]:
+                                - link [aria-hidden] [ref=f498e1008]:
+                                  - /url: /GA/Kennesaw/3946-Marquette-Way-NW-30144/home/25445013
+                            - button [ref=f498e1009]
+                            - button [ref=f498e1013]
+                        - generic [ref=f498e1017]:
+                          - generic [ref=f498e1018]: $600,000
+                          - generic [ref=f498e1020]:
+                            - generic [ref=f498e1021]: 4 beds
+                            - generic [ref=f498e1022]: 2.5 baths
+                            - generic [ref=f498e1023]:
+                              - generic [ref=f498e1024]: 3,115
+                              - text: sq ft
+                          - link [ref=f498e1025]:
+                            - /url: /GA/Kennesaw/3946-Marquette-Way-NW-30144/home/25445013
+                            - text: 3946 Marquette Way NW, Kennesaw, GA 30144
+                    - listitem [aria-hidden] [ref=f498e1026]:
+                      - button [ref=f498e1027] [cursor=pointer]:
+                        - generic [ref=f498e1028]: HOT HOME
+                        - group [ref=f498e1033]:
+                          - generic [ref=f498e1034]:
+                            - list [ref=f498e1035]:
+                              - listitem [aria-hidden] [ref=f498e1036]:
+                                - link [aria-hidden] [ref=f498e1038]:
+                                  - /url: /GA/Kennesaw/3050-Wrens-Way-NW-30144/home/25291310
+                              - listitem [aria-hidden] [ref=f498e1039]:
+                                - link [aria-hidden] [ref=f498e1041]:
+                                  - /url: /GA/Kennesaw/3050-Wrens-Way-NW-30144/home/25291310
+                              - listitem [aria-hidden] [ref=f498e1042]
+                              - listitem [aria-hidden] [ref=f498e1043]
+                              - listitem [aria-hidden] [ref=f498e1044]
+                              - listitem [aria-hidden] [ref=f498e1045]
+                              - listitem [aria-hidden] [ref=f498e1046]
+                              - listitem [aria-hidden] [ref=f498e1047]
+                              - listitem [aria-hidden] [ref=f498e1048]
+                              - listitem [aria-hidden] [ref=f498e1049]
+                              - listitem [aria-hidden] [ref=f498e1050]
+                              - listitem [aria-hidden] [ref=f498e1051]
+                              - listitem [aria-hidden] [ref=f498e1052]
+                              - listitem [aria-hidden] [ref=f498e1053]
+                              - listitem [aria-hidden] [ref=f498e1054]
+                              - listitem [aria-hidden] [ref=f498e1055]
+                              - listitem [aria-hidden] [ref=f498e1056]
+                              - listitem [aria-hidden] [ref=f498e1057]
+                              - listitem [aria-hidden] [ref=f498e1058]
+                              - listitem [aria-hidden] [ref=f498e1059]
+                              - listitem [aria-hidden] [ref=f498e1060]
+                              - listitem [aria-hidden] [ref=f498e1061]
+                              - listitem [aria-hidden] [ref=f498e1062]
+                              - listitem [aria-hidden] [ref=f498e1063]
+                              - listitem [aria-hidden] [ref=f498e1064]
+                              - listitem [aria-hidden] [ref=f498e1065]
+                              - listitem [aria-hidden] [ref=f498e1066]
+                              - listitem [aria-hidden] [ref=f498e1067]
+                              - listitem [aria-hidden] [ref=f498e1068]
+                              - listitem [aria-hidden] [ref=f498e1069]
+                              - listitem [aria-hidden] [ref=f498e1070]
+                              - listitem [aria-hidden] [ref=f498e1071]
+                              - listitem [aria-hidden] [ref=f498e1072]
+                              - listitem [aria-hidden] [ref=f498e1073]
+                              - listitem [aria-hidden] [ref=f498e1074]
+                              - listitem [aria-hidden] [ref=f498e1075]
+                              - listitem [aria-hidden] [ref=f498e1076]
+                              - listitem [aria-hidden] [ref=f498e1077]
+                              - listitem [aria-hidden] [ref=f498e1078]
+                              - listitem [aria-hidden] [ref=f498e1079]
+                              - listitem [aria-hidden] [ref=f498e1080]
+                              - listitem [aria-hidden] [ref=f498e1081]
+                              - listitem [aria-hidden] [ref=f498e1082]
+                              - listitem [aria-hidden] [ref=f498e1083]
+                              - listitem [aria-hidden] [ref=f498e1084]
+                              - listitem [aria-hidden] [ref=f498e1085]
+                              - listitem [aria-hidden] [ref=f498e1086]:
+                                - link [aria-hidden] [ref=f498e1088]:
+                                  - /url: /GA/Kennesaw/3050-Wrens-Way-NW-30144/home/25291310
+                            - button [ref=f498e1089]
+                            - button [ref=f498e1093]
+                        - generic [ref=f498e1097]:
+                          - generic [ref=f498e1098]: $439,900
+                          - generic [ref=f498e1100]:
+                            - generic [ref=f498e1101]: 4 beds
+                            - generic [ref=f498e1102]: 3 baths
+                            - generic [ref=f498e1103]:
+                              - generic [ref=f498e1104]: 2,122
+                              - text: sq ft
+                          - link [ref=f498e1105]:
+                            - /url: /GA/Kennesaw/3050-Wrens-Way-NW-30144/home/25291310
+                            - text: 3050 Wrens Way NW, Kennesaw, GA 30144
+                    - listitem [aria-hidden] [ref=f498e1106]:
+                      - button [ref=f498e1107] [cursor=pointer]:
+                        - group [ref=f498e1109]:
+                          - generic [ref=f498e1110]:
+                            - list [ref=f498e1111]:
+                              - listitem [aria-hidden] [ref=f498e1112]:
+                                - link [aria-hidden] [ref=f498e1114]:
+                                  - /url: /GA/Kennesaw/3243-Blue-Springs-Trce-NW-30144/home/108278951
+                              - listitem [aria-hidden] [ref=f498e1115]:
+                                - link [aria-hidden] [ref=f498e1117]:
+                                  - /url: /GA/Kennesaw/3243-Blue-Springs-Trce-NW-30144/home/108278951
+                              - listitem [aria-hidden] [ref=f498e1118]
+                              - listitem [aria-hidden] [ref=f498e1119]
+                              - listitem [aria-hidden] [ref=f498e1120]
+                              - listitem [aria-hidden] [ref=f498e1121]
+                              - listitem [aria-hidden] [ref=f498e1122]
+                              - listitem [aria-hidden] [ref=f498e1123]
+                              - listitem [aria-hidden] [ref=f498e1124]
+                              - listitem [aria-hidden] [ref=f498e1125]
+                              - listitem [aria-hidden] [ref=f498e1126]
+                              - listitem [aria-hidden] [ref=f498e1127]
+                              - listitem [aria-hidden] [ref=f498e1128]
+                              - listitem [aria-hidden] [ref=f498e1129]
+                              - listitem [aria-hidden] [ref=f498e1130]
+                              - listitem [aria-hidden] [ref=f498e1131]
+                              - listitem [aria-hidden] [ref=f498e1132]
+                              - listitem [aria-hidden] [ref=f498e1133]
+                              - listitem [aria-hidden] [ref=f498e1134]
+                              - listitem [aria-hidden] [ref=f498e1135]
+                              - listitem [aria-hidden] [ref=f498e1136]
+                              - listitem [aria-hidden] [ref=f498e1137]
+                              - listitem [aria-hidden] [ref=f498e1138]
+                              - listitem [aria-hidden] [ref=f498e1139]
+                              - listitem [aria-hidden] [ref=f498e1140]:
+                                - link [aria-hidden] [ref=f498e1142]:
+                                  - /url: /GA/Kennesaw/3243-Blue-Springs-Trce-NW-30144/home/108278951
+                            - button [ref=f498e1143]
+                            - button [ref=f498e1147]
+                        - generic [ref=f498e1151]:
+                          - generic [ref=f498e1152]: $334,900
+                          - generic [ref=f498e1154]:
+                            - generic [ref=f498e1155]: 3 beds
+                            - generic [ref=f498e1156]: 2.5 baths
+                            - generic [ref=f498e1157]:
+                              - generic [ref=f498e1158]: 1,918
+                              - text: sq ft
+                          - link [ref=f498e1159]:
+                            - /url: /GA/Kennesaw/3243-Blue-Springs-Trce-NW-30144/home/108278951
+                            - text: 3243 Blue Springs Trce NW, Kennesaw, GA 30144
+                    - listitem [aria-hidden] [ref=f498e1160]:
+                      - button [ref=f498e1161] [cursor=pointer]:
+                        - group [ref=f498e1163]:
+                          - generic [ref=f498e1164]:
+                            - list [ref=f498e1165]:
+                              - listitem [aria-hidden] [ref=f498e1166]:
+                                - link [aria-hidden] [ref=f498e1168]:
+                                  - /url: /GA/Kennesaw/Undisclosed-address-30144/home/25331295
+                              - listitem [aria-hidden] [ref=f498e1169]:
+                                - link [aria-hidden] [ref=f498e1171]:
+                                  - /url: /GA/Kennesaw/Undisclosed-address-30144/home/25331295
+                              - listitem [aria-hidden] [ref=f498e1172]
+                              - listitem [aria-hidden] [ref=f498e1173]
+                              - listitem [aria-hidden] [ref=f498e1174]
+                              - listitem [aria-hidden] [ref=f498e1175]
+                              - listitem [aria-hidden] [ref=f498e1176]
+                              - listitem [aria-hidden] [ref=f498e1177]
+                              - listitem [aria-hidden] [ref=f498e1178]
+                              - listitem [aria-hidden] [ref=f498e1179]
+                              - listitem [aria-hidden] [ref=f498e1180]
+                              - listitem [aria-hidden] [ref=f498e1181]
+                              - listitem [aria-hidden] [ref=f498e1182]
+                              - listitem [aria-hidden] [ref=f498e1183]
+                              - listitem [aria-hidden] [ref=f498e1184]
+                              - listitem [aria-hidden] [ref=f498e1185]
+                              - listitem [aria-hidden] [ref=f498e1186]
+                              - listitem [aria-hidden] [ref=f498e1187]
+                              - listitem [aria-hidden] [ref=f498e1188]
+                              - listitem [aria-hidden] [ref=f498e1189]
+                              - listitem [aria-hidden] [ref=f498e1190]
+                              - listitem [aria-hidden] [ref=f498e1191]
+                              - listitem [aria-hidden] [ref=f498e1192]
+                              - listitem [aria-hidden] [ref=f498e1193]
+                              - listitem [aria-hidden] [ref=f498e1194]
+                              - listitem [aria-hidden] [ref=f498e1195]
+                              - listitem [aria-hidden] [ref=f498e1196]
+                              - listitem [aria-hidden] [ref=f498e1197]
+                              - listitem [aria-hidden] [ref=f498e1198]
+                              - listitem [aria-hidden] [ref=f498e1199]:
+                                - link [aria-hidden] [ref=f498e1201]:
+                                  - /url: /GA/Kennesaw/Undisclosed-address-30144/home/25331295
+                            - button [ref=f498e1202]
+                            - button [ref=f498e1206]
+                        - generic [ref=f498e1210]:
+                          - generic [ref=f498e1211]: $439,900
+                          - generic [ref=f498e1213]:
+                            - generic [ref=f498e1214]: 3 beds
+                            - generic [ref=f498e1215]: 3.5 baths
+                            - generic [ref=f498e1216]:
+                              - generic [ref=f498e1217]: 2,850
+                              - text: sq ft
+                          - link [ref=f498e1218]:
+                            - /url: /GA/Kennesaw/Undisclosed-address-30144/home/25331295
+                            - text: Kennesaw, GA 30144
+                    - listitem [aria-hidden] [ref=f498e1219]:
+                      - button [ref=f498e1220] [cursor=pointer]:
+                        - group [ref=f498e1222]:
+                          - generic [ref=f498e1223]:
+                            - list [ref=f498e1224]:
+                              - listitem [aria-hidden] [ref=f498e1225]:
+                                - link [aria-hidden] [ref=f498e1227]:
+                                  - /url: /GA/Kennesaw/1045-Plantation-Way-NW-30144/home/25400481
+                              - listitem [aria-hidden] [ref=f498e1228]:
+                                - link [aria-hidden] [ref=f498e1230]:
+                                  - /url: /GA/Kennesaw/1045-Plantation-Way-NW-30144/home/25400481
+                              - listitem [aria-hidden] [ref=f498e1231]
+                              - listitem [aria-hidden] [ref=f498e1232]
+                              - listitem [aria-hidden] [ref=f498e1233]
+                              - listitem [aria-hidden] [ref=f498e1234]
+                              - listitem [aria-hidden] [ref=f498e1235]
+                              - listitem [aria-hidden] [ref=f498e1236]
+                              - listitem [aria-hidden] [ref=f498e1237]
+                              - listitem [aria-hidden] [ref=f498e1238]
+                              - listitem [aria-hidden] [ref=f498e1239]
+                              - listitem [aria-hidden] [ref=f498e1240]
+                              - listitem [aria-hidden] [ref=f498e1241]
+                              - listitem [aria-hidden] [ref=f498e1242]
+                              - listitem [aria-hidden] [ref=f498e1243]
+                              - listitem [aria-hidden] [ref=f498e1244]
+                              - listitem [aria-hidden] [ref=f498e1245]
+                              - listitem [aria-hidden] [ref=f498e1246]
+                              - listitem [aria-hidden] [ref=f498e1247]
+                              - listitem [aria-hidden] [ref=f498e1248]
+                              - listitem [aria-hidden] [ref=f498e1249]
+                              - listitem [aria-hidden] [ref=f498e1250]
+                              - listitem [aria-hidden] [ref=f498e1251]
+                              - listitem [aria-hidden] [ref=f498e1252]
+                              - listitem [aria-hidden] [ref=f498e1253]
+                              - listitem [aria-hidden] [ref=f498e1254]
+                              - listitem [aria-hidden] [ref=f498e1255]
+                              - listitem [aria-hidden] [ref=f498e1256]
+                              - listitem [aria-hidden] [ref=f498e1257]
+                              - listitem [aria-hidden] [ref=f498e1258]
+                              - listitem [aria-hidden] [ref=f498e1259]
+                              - listitem [aria-hidden] [ref=f498e1260]
+                              - listitem [aria-hidden] [ref=f498e1261]
+                              - listitem [aria-hidden] [ref=f498e1262]
+                              - listitem [aria-hidden] [ref=f498e1263]
+                              - listitem [aria-hidden] [ref=f498e1264]
+                              - listitem [aria-hidden] [ref=f498e1265]
+                              - listitem [aria-hidden] [ref=f498e1266]
+                              - listitem [aria-hidden] [ref=f498e1267]
+                              - listitem [aria-hidden] [ref=f498e1268]
+                              - listitem [aria-hidden] [ref=f498e1269]
+                              - listitem [aria-hidden] [ref=f498e1270]
+                              - listitem [aria-hidden] [ref=f498e1271]
+                              - listitem [aria-hidden] [ref=f498e1272]
+                              - listitem [aria-hidden] [ref=f498e1273]
+                              - listitem [aria-hidden] [ref=f498e1274]
+                              - listitem [aria-hidden] [ref=f498e1275]:
+                                - link [aria-hidden] [ref=f498e1277]:
+                                  - /url: /GA/Kennesaw/1045-Plantation-Way-NW-30144/home/25400481
+                            - button [ref=f498e1278]
+                            - button [ref=f498e1282]
+                        - generic [ref=f498e1286]:
+                          - generic [ref=f498e1287]: $229,900
+                          - generic [ref=f498e1289]:
+                            - generic [ref=f498e1290]: 2 beds
+                            - generic [ref=f498e1291]: 2.5 baths
+                            - generic [ref=f498e1292]:
+                              - generic [ref=f498e1293]: 1,664
+                              - text: sq ft
+                          - link [ref=f498e1294]:
+                            - /url: /GA/Kennesaw/1045-Plantation-Way-NW-30144/home/25400481
+                            - text: 1045 Plantation Way NW, Kennesaw, GA 30144
+                    - listitem [aria-hidden] [ref=f498e1295]:
+                      - button [ref=f498e1296] [cursor=pointer]:
+                        - generic [ref=f498e1297]: FLOOR PLAN
+                        - group [ref=f498e1302]:
+                          - generic [ref=f498e1303]:
+                            - list [ref=f498e1304]:
+                              - listitem [aria-hidden] [ref=f498e1305]:
+                                - link [aria-hidden] [ref=f498e1307]:
+                                  - /url: /GA/Kennesaw/4206-Lakes-End-Dr-NW-30144/home/25351520
+                              - listitem [aria-hidden] [ref=f498e1308]:
+                                - link [aria-hidden] [ref=f498e1310]:
+                                  - /url: /GA/Kennesaw/4206-Lakes-End-Dr-NW-30144/home/25351520
+                              - listitem [aria-hidden] [ref=f498e1311]
+                              - listitem [aria-hidden] [ref=f498e1312]
+                              - listitem [aria-hidden] [ref=f498e1313]
+                              - listitem [aria-hidden] [ref=f498e1314]
+                              - listitem [aria-hidden] [ref=f498e1315]
+                              - listitem [aria-hidden] [ref=f498e1316]
+                              - listitem [aria-hidden] [ref=f498e1317]
+                              - listitem [aria-hidden] [ref=f498e1318]
+                              - listitem [aria-hidden] [ref=f498e1319]
+                              - listitem [aria-hidden] [ref=f498e1320]
+                              - listitem [aria-hidden] [ref=f498e1321]
+                              - listitem [aria-hidden] [ref=f498e1322]
+                              - listitem [aria-hidden] [ref=f498e1323]
+                              - listitem [aria-hidden] [ref=f498e1324]
+                              - listitem [aria-hidden] [ref=f498e1325]
+                              - listitem [aria-hidden] [ref=f498e1326]
+                              - listitem [aria-hidden] [ref=f498e1327]
+                              - listitem [aria-hidden] [ref=f498e1328]
+                              - listitem [aria-hidden] [ref=f498e1329]
+                              - listitem [aria-hidden] [ref=f498e1330]
+                              - listitem [aria-hidden] [ref=f498e1331]
+                              - listitem [aria-hidden] [ref=f498e1332]
+                              - listitem [aria-hidden] [ref=f498e1333]
+                              - listitem [aria-hidden] [ref=f498e1334]
+                              - listitem [aria-hidden] [ref=f498e1335]
+                              - listitem [aria-hidden] [ref=f498e1336]
+                              - listitem [aria-hidden] [ref=f498e1337]
+                              - listitem [aria-hidden] [ref=f498e1338]
+                              - listitem [aria-hidden] [ref=f498e1339]
+                              - listitem [aria-hidden] [ref=f498e1340]
+                              - listitem [aria-hidden] [ref=f498e1341]
+                              - listitem [aria-hidden] [ref=f498e1342]
+                              - listitem [aria-hidden] [ref=f498e1343]
+                              - listitem [aria-hidden] [ref=f498e1344]
+                              - listitem [aria-hidden] [ref=f498e1345]
+                              - listitem [aria-hidden] [ref=f498e1346]
+                              - listitem [aria-hidden] [ref=f498e1347]
+                              - listitem [aria-hidden] [ref=f498e1348]
+                              - listitem [aria-hidden] [ref=f498e1349]
+                              - listitem [aria-hidden] [ref=f498e1350]
+                              - listitem [aria-hidden] [ref=f498e1351]
+                              - listitem [aria-hidden] [ref=f498e1352]
+                              - listitem [aria-hidden] [ref=f498e1353]
+                              - listitem [aria-hidden] [ref=f498e1354]:
+                                - link [aria-hidden] [ref=f498e1356]:
+                                  - /url: /GA/Kennesaw/4206-Lakes-End-Dr-NW-30144/home/25351520
+                            - button [ref=f498e1357]
+                            - button [ref=f498e1361]
+                        - generic [ref=f498e1365]:
+                          - generic [ref=f498e1366]: $324,900
+                          - generic [ref=f498e1368]:
+                            - generic [ref=f498e1369]: 4 beds
+                            - generic [ref=f498e1370]: 3 baths
+                            - generic [ref=f498e1371]:
+                              - generic [ref=f498e1372]: 2,591
+                              - text: sq ft
+                          - link [ref=f498e1373]:
+                            - /url: /GA/Kennesaw/4206-Lakes-End-Dr-NW-30144/home/25351520
+                            - text: 4206 Lakes End Dr NW, Kennesaw, GA 30144
+                    - listitem [aria-hidden] [ref=f498e1374]:
+                      - button [ref=f498e1375] [cursor=pointer]:
+                        - generic [ref=f498e1376]: COMING SOON
+                        - generic [ref=f498e1385]:
+                          - generic [ref=f498e1386]: $410,000
+                          - generic [ref=f498e1388]:
+                            - generic [ref=f498e1389]: 4 beds
+                            - generic [ref=f498e1390]: 2.5 baths
+                            - generic [ref=f498e1391]:
+                              - generic [ref=f498e1392]: 2,792
+                              - text: sq ft
+                          - link [ref=f498e1393]:
+                            - /url: /GA/Kennesaw/1170-Cool-Springs-Dr-NW-30144/home/25341975
+                            - text: 1170 Cool Springs Dr NW, Kennesaw, GA 30144
+                    - listitem [aria-hidden] [ref=f498e1394]:
+                      - generic [ref=f498e1395]:
+                        - paragraph [ref=f498e1396]: See all
+                        - button [ref=f498e1397] [cursor=pointer]:
+                          - generic [ref=f498e1398]: More homes
+                  - button "next" [ref=f498e1402] [cursor=pointer]
+            - paragraph [ref=f498e1406]: Provided by Redfin
+        - generic [ref=f498e1410]:
+          - heading "Sale history for 3073 Elmendorf Ln NW" [level=2] [ref=f498e1415]
+          - generic [ref=f498e1419]:
+            - tabpanel [ref=f498e1420]:
+              - generic [ref=f498e1424]:
+                - generic [ref=f498e1425]:
+                  - generic [ref=f498e1426]: Date
+                  - generic [ref=f498e1427]: Event
+                  - generic [ref=f498e1428]: Price
+                - generic [ref=f498e1429]: Public Records
+                - generic [ref=f498e1432]:
+                  - generic [ref=f498e1433]: Nov 17, 2005
+                  - generic [ref=f498e1434]: Sold
+                  - generic [ref=f498e1435]:
+                    - text: $228,500
+                    - paragraph [ref=f498e1436]: $80/sq ft
+            - text: =
+        - generic [ref=f498e1440]:
+          - heading "Tax history for 3073 Elmendorf Ln NW" [level=2] [ref=f498e1445]
+          - generic [ref=f498e1449]:
+            - generic [ref=f498e1450]:
+              - generic [ref=f498e1453]:
+                - generic [ref=f498e1454]:
+                  - generic [ref=f498e1455]: Year
+                  - generic [ref=f498e1456]: Property tax
+                  - generic [ref=f498e1457]: Land + Additions
+                  - generic [ref=f498e1458]: = Assessment*
+                - generic [ref=f498e1459]:
+                  - generic [ref=f498e1460]: "2026"
+                  - generic [ref=f498e1461]:
+                    - text: $4,154
+                    - generic [ref=f498e1462]: (−11.5%)
+                  - generic [ref=f498e1463]: $40,000 + $144,036
+                  - generic [ref=f498e1464]: $184,036
+                - generic [ref=f498e1465]:
+                  - generic [ref=f498e1466]: "2025"
+                  - generic [ref=f498e1467]:
+                    - text: $4,696
+                    - generic [ref=f498e1468]: (+1.7%)
+                  - generic [ref=f498e1469]: $40,000 + $144,036
+                  - generic [ref=f498e1470]: $184,036
+                - generic [ref=f498e1471]:
+                  - generic [ref=f498e1472]: "2024"
+                  - generic [ref=f498e1473]:
+                    - text: $4,618
+                    - generic [ref=f498e1474]: (+13.3%)
+                  - generic [ref=f498e1475]: $28,000 + $152,240
+                  - generic [ref=f498e1476]: $180,240
+                - generic [ref=f498e1477]:
+                  - generic [ref=f498e1478]: "2023"
+                  - generic [ref=f498e1479]:
+                    - text: $4,075
+                    - generic [ref=f498e1480]: (+14.7%)
+                  - generic [ref=f498e1481]: $28,000 + $152,240
+                  - generic [ref=f498e1482]: $180,240
+                - generic [ref=f498e1483]:
+                  - generic [ref=f498e1484]: "2022"
+                  - generic [ref=f498e1485]: $3,553
+                  - generic [ref=f498e1486]: $28,000 + $102,064
+                  - generic [ref=f498e1487]: $130,064
+                - generic [ref=f498e1488]:
+                  - generic [ref=f498e1489]: "2021"
+                  - generic [ref=f498e1490]:
+                    - text: $3,553
+                    - generic [ref=f498e1491]: (+1.1%)
+                  - generic [ref=f498e1492]: $28,000 + $102,064
+                  - generic [ref=f498e1493]: $130,064
+                - generic [ref=f498e1494]:
+                  - generic [ref=f498e1495]: "2020"
+                  - generic [ref=f498e1496]:
+                    - text: $3,515
+                    - generic [ref=f498e1497]: (+4.4%)
+                  - generic [ref=f498e1498]: $29,600 + $86,220
+                  - generic [ref=f498e1499]: $115,820
+                - generic [ref=f498e1500]:
+                  - generic [ref=f498e1501]: "2019"
+                  - generic [ref=f498e1502]:
+                    - text: $3,366
+                    - generic [ref=f498e1503]: (+16.7%)
+                  - generic [ref=f498e1504]: $29,600 + $86,220
+                  - generic [ref=f498e1505]: $115,820
+                - generic [ref=f498e1506]:
+                  - generic [ref=f498e1507]: "2018"
+                  - generic [ref=f498e1508]:
+                    - text: $2,883
+                    - generic [ref=f498e1509]: (+5.6%)
+                  - generic [ref=f498e1510]: $20,000 + $74,996
+                  - generic [ref=f498e1511]: $94,996
+                - generic [ref=f498e1512]:
+                  - generic [ref=f498e1513]: "2017"
+                  - generic [ref=f498e1514]: $2,731
+                  - generic [ref=f498e1515]: $20,000 + $74,996
+                  - generic [ref=f498e1516]: $94,996
+                - generic [ref=f498e1517]:
+                  - generic [ref=f498e1518]: "2016"
+                  - generic [ref=f498e1519]:
+                    - text: $2,731
+                    - generic [ref=f498e1520]: (+5.8%)
+                  - generic [ref=f498e1521]: $20,000 + $74,996
+                  - generic [ref=f498e1522]: $94,996
+                - generic [ref=f498e1523]:
+                  - generic [ref=f498e1524]: "2014"
+                  - generic [ref=f498e1525]:
+                    - text: $2,581
+                    - generic [ref=f498e1526]: (+20.0%)
+                  - generic [ref=f498e1527]: $20,000 + $66,884
+                  - generic [ref=f498e1528]: $86,884
+                - generic [ref=f498e1529]:
+                  - generic [ref=f498e1530]: "2013"
+                  - generic [ref=f498e1531]:
+                    - text: $2,150
+                    - generic [ref=f498e1532]: (−0.8%)
+                  - generic [ref=f498e1533]: $19,000 + $52,772
+                  - generic [ref=f498e1534]: $71,772
+                - generic [ref=f498e1535]:
+                  - generic [ref=f498e1536]: "2012"
+                  - generic [ref=f498e1537]:
+                    - text: $2,168
+                    - generic [ref=f498e1538]: (−13.3%)
+                  - generic [ref=f498e1539]: $19,000 + $52,772
+                  - generic [ref=f498e1540]: $71,772
+                - generic [ref=f498e1541]:
+                  - generic [ref=f498e1542]: "2011"
+                  - generic [ref=f498e1543]:
+                    - text: $2,501
+                    - generic [ref=f498e1544]: (+5.3%)
+                - generic [ref=f498e1547]:
+                  - generic [ref=f498e1548]: "2010"
+                  - generic [ref=f498e1549]: $2,376
+                - generic [ref=f498e1552]:
+                  - generic [ref=f498e1553]: "2009"
+                  - generic [ref=f498e1554]:
+                    - text: $2,376
+                    - generic [ref=f498e1555]: (−8.3%)
+                - generic [ref=f498e1558]:
+                  - generic [ref=f498e1559]: "2008"
+                  - generic [ref=f498e1560]: $2,590
+              - button "Show all content" [ref=f498e1565] [cursor=pointer]: Show more
+            - paragraph [ref=f498e1569]: "*Taxable value of land and structures on it (\"additions\") is determined regularly by local assessors and does not affect market price."
+        - generic [ref=f498e1574]:
+          - heading "Zoning" [level=2] [ref=f498e1579]
+          - tabpanel [ref=f498e1584]:
+            - generic [ref=f498e1585]:
+              - paragraph [ref=f498e1587]: PRD
+              - generic [ref=f498e1588]:
+                - paragraph [ref=f498e1589]: Planned Residential Development District
+                - text: "The PRD district is established to encourage and provide flexible site plan and building arrangements under a unified plan of development rather than lot-by-lot regulation. The developer benefits from better land utilization and design flexibility. Review of and approval of the development plan by the board of commissioners provides an opportunity to ensure that the development will be in harmony with the character of the neighborhood in which the development is located. The PRD district may be located within any residential category as defined by the Cobb County Comprehensive Plan: A Policy Guide, adopted November 27, 1990. The PRD district is not intended to encourage greater density of development, but rather to encourage ingenuity and resourcefulness in land planning to ensure the provision of park and recreation land and facilities for the use of the occupants of the development in order to obtain a more desirable environment. PRD development shall be compatible with surrounding development."
+              - generic [ref=f498e1590]:
+                - generic [ref=f498e1591]: Permitted uses
+                - paragraph [ref=f498e1592]: "Include but are not limited to:"
+                - list [ref=f498e1593]:
+                  - listitem [ref=f498e1594]: Equestrian facility
+                  - listitem [ref=f498e1595]: Livestock production
+                  - listitem [ref=f498e1596]: Housing-Group
+                  - listitem [ref=f498e1597]: Housing-Single unit
+                  - listitem [ref=f498e1598]: Housing-Multiple units
+                  - listitem [ref=f498e1599]: Recreation
+                  - listitem [ref=f498e1600]: Golf related
+                  - listitem [ref=f498e1601]: Communications tower
+                  - listitem [ref=f498e1602]: Park & open space
+              - button "Learn more on municipality website" [ref=f498e1603] [cursor=pointer]
+        - generic [ref=f498e1607]:
+          - heading "Property details" [level=2] [ref=f498e1608]
+          - generic [ref=f498e1609]:
+            - generic [ref=f498e1611]:
+              - heading [level=3] [ref=f498e1612]: Interior
+              - generic [ref=f498e1613]:
+                - list [ref=f498e1614]:
+                  - listitem [ref=f498e1615]: Basement Information
+                  - listitem [ref=f498e1616]: "Basement Sq. Ft: 580"
+                  - listitem [ref=f498e1617]: "Basement Finish: Finished"
+                  - listitem [ref=f498e1618]: "Basement Type: Full"
+                - list [ref=f498e1619]:
+                  - listitem [ref=f498e1620]: Bathroom Information
+                  - listitem [ref=f498e1621]: "# of Full Baths: 2"
+                  - listitem [ref=f498e1622]: "# of 1/2 Baths: 1"
+                  - listitem [ref=f498e1623]: "# of Bathroom Fixtures: 13"
+                - list [ref=f498e1624]:
+                  - listitem [ref=f498e1625]: Heating & Cooling
+                  - listitem [ref=f498e1626]: "Air Conditioning Type: Central"
+                  - listitem [ref=f498e1627]: "Heating Fuel Type: Gas"
+                  - listitem [ref=f498e1628]: "Heating Type: Central"
+                - list [ref=f498e1629]:
+                  - listitem [ref=f498e1630]: Room Information
+                  - listitem [ref=f498e1631]: "# of Rooms: 8"
+              - heading [level=3] [ref=f498e1632]: Exterior
+              - generic [ref=f498e1633]:
+                - list [ref=f498e1634]:
+                  - listitem [ref=f498e1635]: Exterior Information
+                  - listitem [ref=f498e1636]: "Physical Condition: Average"
+                  - listitem [ref=f498e1637]: "Building Construction Quality: Good"
+                  - listitem [ref=f498e1638]: "Exterior Wall: Brick/Stone"
+                - list [ref=f498e1639]:
+                  - listitem [ref=f498e1640]: Property Information
+                  - listitem [ref=f498e1641]: "Subdivision Name: HERITAGE CLUB U-8"
+                  - listitem [ref=f498e1642]: "Living Sq. Ft: 2,861"
+                  - listitem [ref=f498e1643]: "Ground Floor Sq. Ft: 987"
+                  - listitem [ref=f498e1644]: "Building Sq. Ft: 3,521"
+                  - listitem [ref=f498e1645]: "# of Stories: 2"
+                  - listitem [ref=f498e1646]: "Stories Type: 2"
+                - list [ref=f498e1647]:
+                  - listitem [ref=f498e1648]: Parking & Garage Information
+                  - listitem [ref=f498e1649]: "Parking Type: Attached Frame Garage"
+                  - listitem [ref=f498e1650]: "Garage/Parking Sq. Ft: 380"
+                  - listitem [ref=f498e1651]: "Garage / Carport Type: Attached Frame"
+                - list [ref=f498e1652]:
+                  - listitem [ref=f498e1653]: Lot Information
+                  - listitem [ref=f498e1654]: "# of Buildings: 1"
+                  - listitem [ref=f498e1655]: "Land Sq. Ft: 10,019"
+                  - listitem [ref=f498e1656]: "Legal Lot Number: 367"
+                  - listitem [ref=f498e1657]: "Municipality Name: UNINCORPORATED"
+                  - listitem [ref=f498e1658]: "Acres: 0.23"
+                  - listitem [ref=f498e1659]: "State Use Description: RESIDENTIAL 1 FAMILY"
+              - heading [level=3] [ref=f498e1660]: Financial
+              - list [ref=f498e1662]:
+                - listitem [ref=f498e1663]: Assessor Information
+                - listitem [ref=f498e1664]: "Assessment Year: 2026"
+                - listitem [ref=f498e1665]: "Tax District County: UNINCORPORATED"
+                - listitem [ref=f498e1666]: "Tax Area: UNINCORPORATED"
+              - heading [level=3] [ref=f498e1667]: Public facts
+              - generic [ref=f498e1668]:
+                - list [ref=f498e1669]:
+                  - listitem [ref=f498e1670]: "Beds: 4"
+                  - listitem [ref=f498e1671]: "Baths: 2.5"
+                  - listitem [ref=f498e1672]: "Sq. Ft.: 2,861"
+                  - listitem [ref=f498e1673]: "Stories: 2.0"
+                  - listitem [ref=f498e1674]: "Lot Size: 10,019 square feet"
+                  - listitem [ref=f498e1675]: "Style: Single Family Residential"
+                  - listitem [ref=f498e1676]: "Year Built: 2000"
+                  - listitem [ref=f498e1677]: "Year Renovated: —"
+                  - listitem [ref=f498e1678]: "County: Cobb County"
+                  - listitem [ref=f498e1679]: "APN: 20010303120"
+                - generic [ref=f498e1680]: Home facts updated by county records on Dec 14, 2026
+            - button "Show all content" [ref=f498e1683] [cursor=pointer]: Show all property details
+        - heading "Around this home" [level=2] [ref=f498e1690]
+        - generic [ref=f498e1695]:
+          - heading "Schools" [level=2] [ref=f498e1700]
+          - generic [ref=f498e1702]:
+            - tablist [ref=f498e1704]:
+              - tab "K - 12" [ref=f498e1705] [cursor=pointer]
+              - tab "Preschool & daycare" [ref=f498e1707] [cursor=pointer]
+            - generic [ref=f498e1710]:
+              - generic [ref=f498e1711]:
+                - button "Kennesaw Elementary School Public PreK-2 • Assigned • 0.7mi" [ref=f498e1714] [cursor=pointer]:
+                  - generic [ref=f498e1716]:
+                    - generic [ref=f498e1717]: Kennesaw Elementary School
+                    - paragraph [ref=f498e1718]: Public PreK-2 • Assigned • 0.7mi
+                - button "Awtrey Middle School Public 6-8 • Assigned • 0.7mi 5/10" [ref=f498e1725] [cursor=pointer]:
+                  - generic [ref=f498e1726]:
+                    - generic [ref=f498e1727]:
+                      - generic [ref=f498e1728]: Awtrey Middle School
+                      - paragraph [ref=f498e1729]: Public 6-8 • Assigned • 0.7mi
+                    - generic [ref=f498e1730]: 5/10
+                - button "North Cobb High School Public 9-12 • Assigned • 0.8mi 6/10" [ref=f498e1737] [cursor=pointer]:
+                  - generic [ref=f498e1738]:
+                    - generic [ref=f498e1739]:
+                      - generic [ref=f498e1740]: North Cobb High School
+                      - paragraph [ref=f498e1741]: Public 9-12 • Assigned • 0.8mi
+                    - generic [ref=f498e1742]: 6/10
+              - button "Show all content" [ref=f498e1748] [cursor=pointer]: Show nearby schools
+            - generic [ref=f498e1752]:
+              - text: Provided by GreatSchools
+              - link [ref=f498e1753] [cursor=pointer]
+        - generic [ref=f498e1759]:
+          - heading "Lifestyle" [level=2] [ref=f498e1760]
+          - generic [ref=f498e1761]:
+            - button "0.2 /10 Car required Almost all errands need a car" [ref=f498e1762] [cursor=pointer]:
+              - generic [ref=f498e1770]:
+                - generic [ref=f498e1771]: "0.2"
+                - generic [ref=f498e1772]: /10
+              - paragraph [ref=f498e1773]: Car required
+              - paragraph [ref=f498e1774]: Almost all errands need a car
+            - button "1.1 /10 Some bikeability Minimal bike infrastructure" [ref=f498e1775] [cursor=pointer]:
+              - generic [ref=f498e1782]:
+                - generic [ref=f498e1783]: "1.1"
+                - generic [ref=f498e1784]: /10
+              - paragraph [ref=f498e1785]: Some bikeability
+              - paragraph [ref=f498e1786]: Minimal bike infrastructure
+            - button "9.8 /10 Silent zone Virtually no nearby noise" [ref=f498e1787] [cursor=pointer]:
+              - generic [ref=f498e1795]:
+                - generic [ref=f498e1796]: "9.8"
+                - generic [ref=f498e1797]: /10
+              - paragraph [ref=f498e1798]: Silent zone
+              - paragraph [ref=f498e1799]: Virtually no nearby noise
+            - button "1.2 /10 Few amenities Few or no wellness amenities nearby" [ref=f498e1800] [cursor=pointer]:
+              - generic [ref=f498e1807]:
+                - generic [ref=f498e1808]: "1.2"
+                - generic [ref=f498e1809]: /10
+              - paragraph [ref=f498e1810]: Few amenities
+              - paragraph [ref=f498e1811]: Few or no wellness amenities nearby
+            - button "1.3 /10 Always calm Calm at all hours" [ref=f498e1812] [cursor=pointer]:
+              - generic [ref=f498e1819]:
+                - generic [ref=f498e1820]: "1.3"
+                - generic [ref=f498e1821]: /10
+              - paragraph [ref=f498e1822]: Always calm
+              - paragraph [ref=f498e1823]: Calm at all hours
+          - paragraph [ref=f498e1824]: Provided by Walk Score and Local Logic
+        - generic [ref=f498e1828]:
+          - heading "Climate risks" [level=2] [ref=f498e1833]
+          - generic [ref=f498e1836]:
+            - button "1/10 Flood Factor Minimal risk of a flood reaching the building in the next 30 years" [ref=f498e1838] [cursor=pointer]:
+              - generic [ref=f498e1844]:
+                - generic [ref=f498e1845]: 1/10 Flood Factor
+                - paragraph [ref=f498e1846]: Minimal risk of a flood reaching the building in the next 30 years
+            - button "1/10 Fire Factor Unlikely to be in a wildfire in next 30 years" [ref=f498e1852] [cursor=pointer]:
+              - generic [ref=f498e1858]:
+                - generic [ref=f498e1859]: 1/10 Fire Factor
+                - paragraph [ref=f498e1860]: Unlikely to be in a wildfire in next 30 years
+            - button "5/10 Heat Factor 7 days above 103° expected this year, 18 days in 30 years" [ref=f498e1866] [cursor=pointer]:
+              - generic [ref=f498e1872]:
+                - generic [ref=f498e1873]: 5/10 Heat Factor
+                - paragraph [ref=f498e1874]: 7 days above 103° expected this year, 18 days in 30 years
+            - button "4/10 Wind Factor 17% chance of strong winds in next 30 years" [ref=f498e1880] [cursor=pointer]:
+              - generic [ref=f498e1887]:
+                - generic [ref=f498e1888]: 4/10 Wind Factor
+                - paragraph [ref=f498e1889]: 17% chance of strong winds in next 30 years
+            - button "4/10 Air Factor 6 unhealthy days expected this year, 7 days in 30 years" [ref=f498e1895] [cursor=pointer]:
+              - generic [ref=f498e1902]:
+                - generic [ref=f498e1903]: 4/10 Air Factor
+                - paragraph [ref=f498e1904]: 6 unhealthy days expected this year, 7 days in 30 years
+            - button "View full report" [ref=f498e1910] [cursor=pointer]
+            - generic [ref=f498e1911]:
+              - text: Provided by First Street
+              - link [ref=f498e1912] [cursor=pointer]
+        - generic [ref=f498e1919]:
+          - heading [level=2] [ref=f498e1924]:
+            - generic [ref=f498e1925]:
+              - text: Historical weather
+              - link "The Weather Channel" [ref=f498e1926] [cursor=pointer]:
+                - /url: /stingray/api/home/details/twcRedirect?lat=34.0403691&lng=-84.6353436
+          - generic [ref=f498e1947]:
+            - generic [ref=f498e1948]: Kennesaw, GA • 30144
+            - listbox [ref=f498e1950]:
+              - option "Temperature" [selected] [ref=f498e1951] [cursor=pointer]
+              - option "Precipitation" [ref=f498e1955] [cursor=pointer]
+              - option "Snowfall" [ref=f498e1959] [cursor=pointer]
+              - option "UV index" [ref=f498e1963] [cursor=pointer]
+              - option "Humidity" [ref=f498e1967] [cursor=pointer]
+            - generic [ref=f498e1972]:
+              - text: Average low and high temperatures (°F)
+              - generic [ref=f498e1973]:
+                - generic [ref=f498e1974]:
+                  - generic [ref=f498e1977]:
+                    - generic [ref=f498e1978]: 49°
+                    - generic [ref=f498e1980]: 31°
+                  - generic [ref=f498e1983]:
+                    - generic [ref=f498e1984]: 60°
+                    - generic [ref=f498e1986]: 38°
+                  - generic [ref=f498e1989]:
+                    - generic [ref=f498e1990]: 71°
+                    - generic [ref=f498e1992]: 48°
+                  - generic [ref=f498e1995]:
+                    - generic [ref=f498e1996]: 78°
+                    - generic [ref=f498e1998]: 55°
+                  - generic [ref=f498e2001]:
+                    - generic [ref=f498e2002]: 78°
+                    - generic [ref=f498e2004]: 61°
+                  - generic [ref=f498e2007]:
+                    - generic [ref=f498e2008]: 86°
+                    - generic [ref=f498e2010]: 68°
+                  - generic [ref=f498e2013]:
+                    - generic [ref=f498e2014]: 90°
+                    - generic [ref=f498e2016]: 73°
+                  - generic [ref=f498e2019]:
+                    - generic [ref=f498e2020]: 84°
+                    - generic [ref=f498e2022]: 68°
+                  - generic [ref=f498e2025]:
+                    - generic [ref=f498e2026]: 84°
+                    - generic [ref=f498e2028]: 65°
+                  - generic [ref=f498e2031]:
+                    - generic [ref=f498e2032]: 72°
+                    - generic [ref=f498e2034]: 53°
+                  - generic [ref=f498e2037]:
+                    - generic [ref=f498e2038]: 65°
+                    - generic [ref=f498e2040]: 44°
+                  - generic [ref=f498e2043]:
+                    - generic [ref=f498e2044]: 56°
+                    - generic [ref=f498e2046]: 36°
+                - generic [ref=f498e2047]:
+                  - generic [ref=f498e2048]: Jan
+                  - generic [ref=f498e2050]: Feb
+                  - generic [ref=f498e2052]: Mar
+                  - generic [ref=f498e2054]: Apr
+                  - generic [ref=f498e2056]: May
+                  - generic [ref=f498e2058]: Jun
+                  - generic [ref=f498e2060]: Jul
+                  - generic [ref=f498e2062]: Aug
+                  - generic [ref=f498e2064]: Sep
+                  - generic [ref=f498e2066]: Oct
+                  - generic [ref=f498e2068]: Nov
+                  - generic [ref=f498e2070]: Dec
+        - generic [ref=f498e2075]:
+          - heading "Sun exposure" [level=2] [ref=f498e2076]
+          - generic [ref=f498e2077]:
+            - paragraph [ref=f498e2079]: In this area, properties receive around 9.3 hours in June and 4.7 hours in December, which is comparable to the U.S. average for solar exposure.
+            - generic [ref=f498e2080]:
+              - generic [ref=f498e2081]:
+                - generic [ref=f498e2082]: 9.3 hrs
+                - generic [ref=f498e2085]: 4.7 hrs
+              - generic [ref=f498e2088]:
+                - generic [ref=f498e2089]: June
+                - generic [ref=f498e2090]: December
+            - button "View 3D sun simulation" [ref=f498e2091] [cursor=pointer]
+          - generic [ref=f498e2092]: Provided by Shadowmap
+      - generic [ref=f498e2098]:
+        - generic [ref=f498e2099]:
+          - generic [ref=f498e2100]:
+            - generic [ref=f498e2101]: Estimated sale price
+            - generic [ref=f498e2102]: $400,000 – $484,000
+          - paragraph [ref=f498e2103]:
+            - text: Reach more buyers when you sell with Redfin. Save up to $4,205 in
+            - generic [ref=f498e2104]:
+              - text: fees.
+              - link "disclaimer" [ref=f498e2106]:
+                - /url: /disclaimer
+                - link [ref=f498e2107] [cursor=pointer]
+            - text: 3 minutes to get started.
+          - button "Schedule a selling consultation" [ref=f498e2111] [cursor=pointer]
+        - generic [ref=f498e2114]:
+          - paragraph [ref=f498e2115]:
+            - text: Need the cash from your home fast? Sell to .
+            - link "disclaimer" [ref=f498e2120]:
+              - /url: /disclaimer
+              - link [ref=f498e2121] [cursor=pointer]
+          - button "Get a cash offer" [ref=f498e2125] [cursor=pointer]
+    - generic [ref=f498e2127]:
+      - generic [ref=f498e2131]:
+        - generic [ref=f498e2133]:
+          - heading "Nearby similar homes" [level=2] [ref=f498e2134]
+          - generic [ref=f498e2138]:
+            - generic [ref=f498e2140]:
+              - button "Property at 2657 Morningside Trl NW, Kennesaw, GA 30144, 4 beds, 3.5 baths" [ref=f498e2142] [cursor=pointer]:
+                - generic [ref=f498e2143]:
+                  - group "carousel" [ref=f498e2144]:
+                    - generic [ref=f498e2145]:
+                      - list [ref=f498e2146]:
+                        - listitem [aria-hidden] [ref=f498e2147]
+                      - button "previous" [ref=f498e2149]
+                      - button "next" [ref=f498e2153]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f498e2157]
+                - generic [ref=f498e2158]:
+                  - generic [ref=f498e2159]: $638,000
+                  - generic [ref=f498e2161]:
+                    - generic [ref=f498e2162]: 4 beds
+                    - generic [ref=f498e2163]: 3.5 baths
+                    - generic [ref=f498e2164]:
+                      - generic [ref=f498e2165]: 3,886
+                      - text: sq ft
+                  - link "2657 Morningside Trl NW, Kennesaw, GA 30144" [ref=f498e2166]:
+                    - /url: /GA/Kennesaw/2657-Morningside-Trl-NW-30144/home/25445276
+                  - generic [ref=f498e2167]: Cul-de-sac • Landscaped grounds • Covered front porch
+              - button "Property at 3361 Vernon Cmns NW, Kennesaw, GA 30144, 4 beds, 3 baths" [ref=f498e2170] [cursor=pointer]:
+                - generic [ref=f498e2171]: FOR SALE BY OWNER
+                - group "carousel" [ref=f498e2176]:
+                  - generic [ref=f498e2177]:
+                    - list [ref=f498e2178]:
+                      - listitem [aria-hidden] [ref=f498e2179]
+                    - button "previous" [ref=f498e2181]
+                    - button "next" [ref=f498e2185]
+                - generic [ref=f498e2189]:
+                  - generic [ref=f498e2190]: $406,500
+                  - generic [ref=f498e2192]:
+                    - generic [ref=f498e2193]: 4 beds
+                    - generic [ref=f498e2194]: 3 baths
+                    - generic [ref=f498e2195]:
+                      - generic [ref=f498e2196]: 2,162
+                      - text: sq ft
+                  - link "3361 Vernon Cmns NW, Kennesaw, GA 30144" [ref=f498e2197]:
+                    - /url: /GA/Kennesaw/3361-Vernon-Cmns-NW-30144/home/25367876
+                  - generic [ref=f498e2198]: Outdoor deck • Huge family room • Back deck area
+              - button "Property at 3795 Kirkwood Run NW, Kennesaw, GA 30144, 3 beds, 2.5 baths" [ref=f498e2201] [cursor=pointer]:
+                - generic [ref=f498e2202]:
+                  - group "carousel" [ref=f498e2203]:
+                    - generic [ref=f498e2204]:
+                      - list [ref=f498e2205]:
+                        - listitem [aria-hidden] [ref=f498e2206]
+                      - button "previous" [ref=f498e2208]
+                      - button "next" [ref=f498e2212]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f498e2216]
+                - generic [ref=f498e2217]:
+                  - generic [ref=f498e2218]: $399,000
+                  - generic [ref=f498e2220]:
+                    - generic [ref=f498e2221]: 3 beds
+                    - generic [ref=f498e2222]: 2.5 baths
+                    - generic [ref=f498e2223]:
+                      - generic [ref=f498e2224]: 2,271
+                      - text: sq ft
+                  - link "3795 Kirkwood Run NW, Kennesaw, GA 30144" [ref=f498e2225]:
+                    - /url: /GA/Kennesaw/3795-Kirkwood-Run-NW-30144/home/25461347
+                  - generic [ref=f498e2226]: Updated kitchen • Private patio • Fenced backyard
+              - button "Property at 3840 Nowlin Rd NW, Kennesaw, GA 30144, 4 beds, 3 baths" [ref=f498e2229] [cursor=pointer]:
+                - generic [ref=f498e2230]:
+                  - group "carousel" [ref=f498e2231]:
+                    - generic [ref=f498e2232]:
+                      - list [ref=f498e2233]:
+                        - listitem [aria-hidden] [ref=f498e2234]
+                      - button "previous" [ref=f498e2236]
+                      - button "next" [ref=f498e2240]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f498e2244]
+                - generic [ref=f498e2245]:
+                  - generic [ref=f498e2246]: $369,973
+                  - generic [ref=f498e2248]:
+                    - generic [ref=f498e2249]: 4 beds
+                    - generic [ref=f498e2250]: 3 baths
+                    - generic [ref=f498e2251]:
+                      - generic [ref=f498e2252]: 2,352
+                      - text: sq ft
+                  - link "3840 Nowlin Rd NW, Kennesaw, GA 30144" [ref=f498e2253]:
+                    - /url: /GA/Kennesaw/3840-Nowlin-Rd-NW-30144/home/25457457
+                  - generic [ref=f498e2254]: Wooded corner lot • Easy access to i-75 • Easy access to i-575
+              - button "Property at 3033 Donamire Ct NW, Kennesaw, GA 30144, 4 beds, 2.5 baths" [ref=f498e2257] [cursor=pointer]:
+                - generic [ref=f498e2258]:
+                  - group "carousel" [ref=f498e2259]:
+                    - generic [ref=f498e2260]:
+                      - list [ref=f498e2261]:
+                        - listitem [aria-hidden] [ref=f498e2262]
+                      - button "previous" [ref=f498e2264]
+                      - button "next" [ref=f498e2268]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f498e2272]
+                - generic [ref=f498e2273]:
+                  - generic [ref=f498e2274]: $440,000
+                  - generic [ref=f498e2276]:
+                    - generic [ref=f498e2277]: 4 beds
+                    - generic [ref=f498e2278]: 2.5 baths
+                    - generic [ref=f498e2279]:
+                      - generic [ref=f498e2280]: 2,416
+                      - text: sq ft
+                  - link "3033 Donamire Ct NW, Kennesaw, GA 30144" [ref=f498e2281]:
+                    - /url: /GA/Kennesaw/3033-Donamire-Ct-NW-30144/home/25357659
+                  - generic [ref=f498e2282]: Attached garage • Cul-de-sac street • Outdoor space
+              - button "Property at 2562 Fairlawn Downs NW, Kennesaw, GA 30144, 3 beds, 2.5 baths" [ref=f498e2285] [cursor=pointer]:
+                - generic [ref=f498e2286]:
+                  - group "carousel" [ref=f498e2287]:
+                    - generic [ref=f498e2288]:
+                      - list [ref=f498e2289]:
+                        - listitem [aria-hidden] [ref=f498e2290]
+                      - button "previous" [ref=f498e2292]
+                      - button "next" [ref=f498e2296]
+                  - img "First Multiple Listing Service (FMLS)" [ref=f498e2300]
+                - generic [ref=f498e2301]:
+                  - generic [ref=f498e2302]: $385,000
+                  - generic [ref=f498e2304]:
+                    - generic [ref=f498e2305]: 3 beds
+                    - generic [ref=f498e2306]: 2.5 baths
+                    - generic [ref=f498e2307]:
+                      - generic [ref=f498e2308]: 2,374
+                      - text: sq ft
+                  - link "2562 Fairlawn Downs NW, Kennesaw, GA 30144" [ref=f498e2309]:
+                    - /url: /GA/Kennesaw/2562-Fairlawn-Downs-NW-30144/home/25351662
+                  - generic [ref=f498e2310]: Hardwood floors • Modern kitchen • Gas fplc
+            - button "View more homes" [ref=f498e2313] [cursor=pointer]
+        - generic [ref=f498e2315]:
+          - heading "New listings for sale in 30144" [level=2] [ref=f498e2316]
+          - generic [ref=f498e2322]:
+            - button "Property at 4226 Lakes End Dr NW, Kennesaw, GA 30144, 4 beds, 3 baths" [ref=f498e2324] [cursor=pointer]:
+              - generic [ref=f498e2325]:
+                - group "carousel" [ref=f498e2326]:
+                  - generic [ref=f498e2327]:
+                    - list [ref=f498e2328]:
+                      - listitem [aria-hidden] [ref=f498e2329]
+                    - button "previous" [ref=f498e2331]
+                    - button "next" [ref=f498e2335]
+                - img "First Multiple Listing Service (FMLS)" [ref=f498e2339]
+              - generic [ref=f498e2340]:
+                - generic [ref=f498e2341]: $315,000
+                - generic [ref=f498e2343]:
+                  - generic [ref=f498e2344]: 4 beds
+                  - generic [ref=f498e2345]: 3 baths
+                  - generic [ref=f498e2346]:
+                    - generic [ref=f498e2347]: 2,056
+                    - text: sq ft
+                - link "4226 Lakes End Dr NW, Kennesaw, GA 30144" [ref=f498e2348]:
+                  - /url: /GA/Kennesaw/4226-Lakes-End-Dr-NW-30144/home/25351527
+                - generic [ref=f498e2349]: Bright open layout • Cozy fireplace • French-style doors
+            - button "Property at 258 Rustic Ridge Dr NE, Kennesaw, GA 30144, 3 beds, 2 baths" [ref=f498e2352] [cursor=pointer]:
+              - generic [ref=f498e2353]: FLOOR PLAN
+              - generic [ref=f498e2357]:
+                - group "carousel" [ref=f498e2358]:
+                  - generic [ref=f498e2359]:
+                    - list [ref=f498e2360]:
+                      - listitem [aria-hidden] [ref=f498e2361]
+                    - button "previous" [ref=f498e2363]
+                    - button "next" [ref=f498e2367]
+                - img "First Multiple Listing Service (FMLS)" [ref=f498e2371]
+              - generic [ref=f498e2372]:
+                - generic [ref=f498e2373]: $380,000
+                - generic [ref=f498e2375]:
+                  - generic [ref=f498e2376]: 3 beds
+                  - generic [ref=f498e2377]: 2 baths
+                  - generic [ref=f498e2378]:
+                    - generic [ref=f498e2379]: 1,784
+                    - text: sq ft
+                - link "258 Rustic Ridge Dr NE, Kennesaw, GA 30144" [ref=f498e2380]:
+                  - /url: /GA/Kennesaw/258-Rustic-Ridge-Dr-NE-30144/home/25303210
+                - generic [ref=f498e2381]: Private backyard • Central location • 0.35 acre lot
+            - 'button "Property at 373 Heritage Park Trce NW #4, Kennesaw, GA 30144, 3 beds, 3.5 baths" [ref=f498e2384] [cursor=pointer]':
+              - generic [ref=f498e2385]:
+                - group "carousel" [ref=f498e2386]:
+                  - generic [ref=f498e2387]:
+                    - list [ref=f498e2388]:
+                      - listitem [aria-hidden] [ref=f498e2389]
+                    - button "previous" [ref=f498e2391]
+                    - button "next" [ref=f498e2395]
+                - img "First Multiple Listing Service (FMLS)" [ref=f498e2399]
+              - generic [ref=f498e2400]:
+                - generic [ref=f498e2401]: $344,000
+                - generic [ref=f498e2403]:
+                  - generic [ref=f498e2404]: 3 beds
+                  - generic [ref=f498e2405]: 3.5 baths
+                  - generic [ref=f498e2406]:
+                    - generic [ref=f498e2407]: 1,781
+                    - text: sq ft
+                - 'link "373 Heritage Park Trce NW #4, Kennesaw, GA 30144" [ref=f498e2408]':
+                  - /url: /GA/Kennesaw/373-Heritage-Park-Trce-NW-30144/unit-4/home/25407942
+                - generic [ref=f498e2409]: Real hardwood floors • Minutes from i-75 • $250 HOA
+            - button "Property at 3946 Marquette Way NW, Kennesaw, GA 30144, 4 beds, 2.5 baths" [ref=f498e2412] [cursor=pointer]:
+              - generic [ref=f498e2413]:
+                - group "carousel" [ref=f498e2414]:
+                  - generic [ref=f498e2415]:
+                    - list [ref=f498e2416]:
+                      - listitem [aria-hidden] [ref=f498e2417]
+                    - button "previous" [ref=f498e2419]
+                    - button "next" [ref=f498e2423]
+                - img "First Multiple Listing Service (FMLS)" [ref=f498e2427]
+              - generic [ref=f498e2428]:
+                - generic [ref=f498e2429]: $600,000
+                - generic [ref=f498e2431]:
+                  - generic [ref=f498e2432]: 4 beds
+                  - generic [ref=f498e2433]: 2.5 baths
+                  - generic [ref=f498e2434]:
+                    - generic [ref=f498e2435]: 3,115
+                    - text: sq ft
+                - link "3946 Marquette Way NW, Kennesaw, GA 30144" [ref=f498e2436]:
+                  - /url: /GA/Kennesaw/3946-Marquette-Way-NW-30144/home/25445013
+                - generic [ref=f498e2437]: Walk-out basement • Refinished flooring • 0.32 acre lot
+            - button "Property at 3050 Wrens Way NW, Kennesaw, GA 30144, 4 beds, 3 baths" [ref=f498e2440] [cursor=pointer]:
+              - generic [ref=f498e2441]: HOT HOME
+              - generic [ref=f498e2445]:
+                - group "carousel" [ref=f498e2446]:
+                  - generic [ref=f498e2447]:
+                    - list [ref=f498e2448]:
+                      - listitem [aria-hidden] [ref=f498e2449]
+                    - button "previous" [ref=f498e2451]
+                    - button "next" [ref=f498e2455]
+                - img "First Multiple Listing Service (FMLS)" [ref=f498e2459]
+              - generic [ref=f498e2460]:
+                - generic [ref=f498e2461]: $439,900
+                - generic [ref=f498e2463]:
+                  - generic [ref=f498e2464]: 4 beds
+                  - generic [ref=f498e2465]: 3 baths
+                  - generic [ref=f498e2466]:
+                    - generic [ref=f498e2467]: 2,122
+                    - text: sq ft
+                - link "3050 Wrens Way NW, Kennesaw, GA 30144" [ref=f498e2468]:
+                  - /url: /GA/Kennesaw/3050-Wrens-Way-NW-30144/home/25291310
+                - generic [ref=f498e2469]: New roof • New kitchen • Full bathroom
+            - button "Property at 3243 Blue Springs Trce NW, Kennesaw, GA 30144, 3 beds, 2.5 baths" [ref=f498e2472] [cursor=pointer]:
+              - generic [ref=f498e2473]:
+                - group "carousel" [ref=f498e2474]:
+                  - generic [ref=f498e2475]:
+                    - list [ref=f498e2476]:
+                      - listitem [aria-hidden] [ref=f498e2477]
+                    - button "previous" [ref=f498e2479]
+                    - button "next" [ref=f498e2483]
+                - img "First Multiple Listing Service (FMLS)" [ref=f498e2487]
+              - generic [ref=f498e2488]:
+                - generic [ref=f498e2489]: $334,900
+                - generic [ref=f498e2491]:
+                  - generic [ref=f498e2492]: 3 beds
+                  - generic [ref=f498e2493]: 2.5 baths
+                  - generic [ref=f498e2494]:
+                    - generic [ref=f498e2495]: 1,918
+                    - text: sq ft
+                - link "3243 Blue Springs Trce NW, Kennesaw, GA 30144" [ref=f498e2496]:
+                  - /url: /GA/Kennesaw/3243-Blue-Springs-Trce-NW-30144/home/108278951
+                - generic [ref=f498e2497]: End-unit townhome • Large kitchen • Center island
+            - button "Property at Property in Kennesaw, GA 30144, 3 beds, 3.5 baths" [ref=f498e2500] [cursor=pointer]:
+              - generic [ref=f498e2501]:
+                - group "carousel" [ref=f498e2502]:
+                  - generic [ref=f498e2503]:
+                    - list [ref=f498e2504]:
+                      - listitem [aria-hidden] [ref=f498e2505]
+                    - button "previous" [ref=f498e2507]
+                    - button "next" [ref=f498e2511]
+                - img "First Multiple Listing Service (FMLS)" [ref=f498e2515]
+              - generic [ref=f498e2516]:
+                - generic [ref=f498e2517]: $439,900
+                - generic [ref=f498e2519]:
+                  - generic [ref=f498e2520]: 3 beds
+                  - generic [ref=f498e2521]: 3.5 baths
+                  - generic [ref=f498e2522]:
+                    - generic [ref=f498e2523]: 2,850
+                    - text: sq ft
+                - link "Kennesaw, GA 30144" [ref=f498e2524]:
+                  - /url: /GA/Kennesaw/Undisclosed-address-30144/home/25331295
+                - generic [ref=f498e2525]: Open floorplan • Cozy fireplace • Updated kitchen
+            - button "Property at 1045 Plantation Way NW, Kennesaw, GA 30144, 2 beds, 2.5 baths" [ref=f498e2528] [cursor=pointer]:
+              - generic [ref=f498e2529]:
+                - group "carousel" [ref=f498e2530]:
+                  - generic [ref=f498e2531]:
+                    - list [ref=f498e2532]:
+                      - listitem [aria-hidden] [ref=f498e2533]
+                    - button "previous" [ref=f498e2535]
+                    - button "next" [ref=f498e2539]
+                - img "First Multiple Listing Service (FMLS)" [ref=f498e2543]
+              - generic [ref=f498e2544]:
+                - generic [ref=f498e2545]: $229,900
+                - generic [ref=f498e2547]:
+                  - generic [ref=f498e2548]: 2 beds
+                  - generic [ref=f498e2549]: 2.5 baths
+                  - generic [ref=f498e2550]:
+                    - generic [ref=f498e2551]: 1,664
+                    - text: sq ft
+                - link "1045 Plantation Way NW, Kennesaw, GA 30144" [ref=f498e2552]:
+                  - /url: /GA/Kennesaw/1045-Plantation-Way-NW-30144/home/25400481
+                - generic [ref=f498e2553]: Brand new roof • Private entrance • Wood countertops
+            - button "Property at 4206 Lakes End Dr NW, Kennesaw, GA 30144, 4 beds, 3 baths" [ref=f498e2556] [cursor=pointer]:
+              - generic [ref=f498e2557]: FLOOR PLAN
+              - generic [ref=f498e2561]:
+                - group "carousel" [ref=f498e2562]:
+                  - generic [ref=f498e2563]:
+                    - list [ref=f498e2564]:
+                      - listitem [aria-hidden] [ref=f498e2565]
+                    - button "previous" [ref=f498e2567]
+                    - button "next" [ref=f498e2571]
+                - img "First Multiple Listing Service (FMLS)" [ref=f498e2575]
+              - generic [ref=f498e2576]:
+                - generic [ref=f498e2577]: $324,900
+                - generic [ref=f498e2579]:
+                  - generic [ref=f498e2580]: 4 beds
+                  - generic [ref=f498e2581]: 3 baths
+                  - generic [ref=f498e2582]:
+                    - generic [ref=f498e2583]: 2,591
+                    - text: sq ft
+                - link "4206 Lakes End Dr NW, Kennesaw, GA 30144" [ref=f498e2584]:
+                  - /url: /GA/Kennesaw/4206-Lakes-End-Dr-NW-30144/home/25351520
+                - generic [ref=f498e2585]: Huge windows • 2 parking spots • Built 1986
+        - generic [ref=f498e2589]:
+          - heading "Home values near 3073 Elmendorf Ln NW" [level=2] [ref=f498e2590]
+          - generic [ref=f498e2591]: Data from public records.
+          - generic [ref=f498e2592]:
+            - generic [ref=f498e2595]:
+              - table [ref=f498e2596]:
+                - rowgroup [ref=f498e2597]:
+                  - row [ref=f498e2598]:
+                    - columnheader [ref=f498e2599]: Address
+                    - columnheader [ref=f498e2600]: Redfin Estimate
+                - rowgroup [ref=f498e2601]:
+                  - row [ref=f498e2602]:
+                    - cell [ref=f498e2603]:
+                      - link [ref=f498e2605] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3145-Elmendorf-Dr-NW-30144/home/25277244
+                        - text: 3145 Elmendorf Dr NW
+                        - generic [ref=f498e2606]: Kennesaw, GA
+                      - generic [ref=f498e2607]: 4 Beds | 2.5 Baths | 2904 Sq. Ft.
+                    - cell [ref=f498e2608]: $397,492
+                  - row [ref=f498e2609]:
+                    - cell [ref=f498e2610]:
+                      - link [ref=f498e2612] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3070-Elmendorf-Ln-NW-30144/home/25368249
+                        - text: 3070 Elmendorf Ln NW
+                        - generic [ref=f498e2613]: Kennesaw, GA
+                      - generic [ref=f498e2614]: 4 Beds | 2.5 Baths | 2536 Sq. Ft.
+                    - cell [ref=f498e2615]: $428,004
+                  - row [ref=f498e2616]:
+                    - cell [ref=f498e2617]:
+                      - link [ref=f498e2619] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3143-Elmendorf-Dr-NW-30144/home/25450837
+                        - text: 3143 Elmendorf Dr NW
+                        - generic [ref=f498e2620]: Kennesaw, GA
+                      - generic [ref=f498e2621]: 4 Beds | 2.5 Baths | 2516 Sq. Ft.
+                    - cell [ref=f498e2622]: $416,544
+                  - row [ref=f498e2623]:
+                    - cell [ref=f498e2624]:
+                      - link [ref=f498e2626] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3077-Elmendorf-Ln-NW-30144/home/25450857
+                        - text: 3077 Elmendorf Ln NW
+                        - generic [ref=f498e2627]: Kennesaw, GA
+                      - generic [ref=f498e2628]: 4 Beds | 2.5 Baths | 2831 Sq. Ft.
+                    - cell [ref=f498e2629]: $473,709
+                  - row [ref=f498e2630]:
+                    - cell [ref=f498e2631]:
+                      - link [ref=f498e2633] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3069-Elmendorf-Ln-NW-30144/home/25450861
+                        - text: 3069 Elmendorf Ln NW
+                        - generic [ref=f498e2634]: Kennesaw, GA
+                      - generic [ref=f498e2635]: 4 Beds | 2.5 Baths | 2816 Sq. Ft.
+                    - cell [ref=f498e2636]: $441,124
+                  - row [ref=f498e2637]:
+                    - cell [ref=f498e2638]:
+                      - link [ref=f498e2640] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3072-Elmendorf-Ln-NW-30144/home/25460347
+                        - text: 3072 Elmendorf Ln NW
+                        - generic [ref=f498e2641]: Kennesaw, GA
+                      - generic [ref=f498e2642]: 4 Beds | 2.5 Baths | 2840 Sq. Ft.
+                    - cell [ref=f498e2643]: $452,179
+                  - row [ref=f498e2644]:
+                    - cell [ref=f498e2645]:
+                      - link [ref=f498e2647] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3568-Myrtlewood-Chase-NW-30144/home/25406309
+                        - text: 3568 Myrtlewood Chase NW
+                        - generic [ref=f498e2648]: Kennesaw, GA
+                      - generic [ref=f498e2649]: 4 Beds | 2.5 Baths | 2836 Sq. Ft.
+                    - cell [ref=f498e2650]: $446,410
+              - table [ref=f498e2651]:
+                - rowgroup [ref=f498e2652]:
+                  - row [ref=f498e2653]:
+                    - columnheader [ref=f498e2654]: Address
+                    - columnheader [ref=f498e2655]: Redfin Estimate
+                - rowgroup [ref=f498e2656]:
+                  - row [ref=f498e2657]:
+                    - cell [ref=f498e2658]:
+                      - link [ref=f498e2660] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3066-Elmendorf-Ln-NW-30144/home/25368247
+                        - text: 3066 Elmendorf Ln NW
+                        - generic [ref=f498e2661]: Kennesaw, GA
+                      - generic [ref=f498e2662]: 4 Beds | 2.5 Baths | 3146 Sq. Ft.
+                    - cell [ref=f498e2663]: $423,240
+                  - row [ref=f498e2664]:
+                    - cell [ref=f498e2665]:
+                      - link [ref=f498e2667] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3076-Elmendorf-Ln-NW-30144/home/25368252
+                        - text: 3076 Elmendorf Ln NW
+                        - generic [ref=f498e2668]: Kennesaw, GA
+                      - generic [ref=f498e2669]: 4 Beds | 2.5 Baths | - Sq. Ft.
+                    - cell [ref=f498e2670]: $430,616
+                  - row [ref=f498e2671]:
+                    - cell [ref=f498e2672]:
+                      - link [ref=f498e2674] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3079-Elmendorf-Ln-NW-30144/home/25450855
+                        - text: 3079 Elmendorf Ln NW
+                        - generic [ref=f498e2675]: Kennesaw, GA
+                      - generic [ref=f498e2676]: 5 Beds | 3.5 Baths | 3735 Sq. Ft.
+                    - cell [ref=f498e2677]: $468,407
+                  - row [ref=f498e2678]:
+                    - cell [ref=f498e2679]:
+                      - link [ref=f498e2681] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3075-Elmendorf-Ln-NW-30144/home/25450858
+                        - text: 3075 Elmendorf Ln NW
+                        - generic [ref=f498e2682]: Kennesaw, GA
+                      - generic [ref=f498e2683]: 4 Beds | 2.5 Baths | 3160 Sq. Ft.
+                    - cell [ref=f498e2684]: $450,861
+                  - row [ref=f498e2685]:
+                    - cell [ref=f498e2686]:
+                      - link [ref=f498e2688] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3067-Elmendorf-Ln-NW-30144/home/25450862
+                        - text: 3067 Elmendorf Ln NW
+                        - generic [ref=f498e2689]: Kennesaw, GA
+                      - generic [ref=f498e2690]: 4 Beds | 2.5 Baths | 2707 Sq. Ft.
+                    - cell [ref=f498e2691]: $472,367
+                  - row [ref=f498e2692]:
+                    - cell [ref=f498e2693]:
+                      - link [ref=f498e2695] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3074-Elmendorf-Ln-NW-30144/home/25484390
+                        - text: 3074 Elmendorf Ln NW
+                        - generic [ref=f498e2696]: Kennesaw, GA
+                      - generic [ref=f498e2697]: 4 Beds | 2.5 Baths | 2846 Sq. Ft.
+                    - cell [ref=f498e2698]: $416,612
+                  - row [ref=f498e2699]:
+                    - cell [ref=f498e2700]:
+                      - link [ref=f498e2702] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3566-Myrtlewood-Chase-NW-30144/home/25406310
+                        - text: 3566 Myrtlewood Chase NW
+                        - generic [ref=f498e2703]: Kennesaw, GA
+                      - generic [ref=f498e2704]: 4 Beds | 2.5 Baths | 2561 Sq. Ft.
+                    - cell [ref=f498e2705]: $417,718
+              - table [ref=f498e2706]:
+                - rowgroup [ref=f498e2707]:
+                  - row [ref=f498e2708]:
+                    - columnheader [ref=f498e2709]: Address
+                    - columnheader [ref=f498e2710]: Redfin Estimate
+                - rowgroup [ref=f498e2711]:
+                  - row [ref=f498e2712]:
+                    - cell [ref=f498e2713]:
+                      - link [ref=f498e2715] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3068-Elmendorf-Ln-NW-30144/home/25368248
+                        - text: 3068 Elmendorf Ln NW
+                        - generic [ref=f498e2716]: Kennesaw, GA
+                      - generic [ref=f498e2717]: 4 Beds | 2.5 Baths | 2707 Sq. Ft.
+                    - cell [ref=f498e2718]: $443,966
+                  - row [ref=f498e2719]:
+                    - cell [ref=f498e2720]:
+                      - link [ref=f498e2722] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3149-Elmendorf-Dr-NW-30144/home/25368253
+                        - text: 3149 Elmendorf Dr NW
+                        - generic [ref=f498e2723]: Kennesaw, GA
+                      - generic [ref=f498e2724]: 4 Beds | 2.5 Baths | 2516 Sq. Ft.
+                    - cell [ref=f498e2725]: $427,451
+                  - row [ref=f498e2726]:
+                    - cell [ref=f498e2727]:
+                      - link [ref=f498e2729] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3153-Elmendorf-Dr-NW-30144/home/25450856
+                        - text: 3153 Elmendorf Dr NW
+                        - generic [ref=f498e2730]: Kennesaw, GA
+                      - generic [ref=f498e2731]: 4 Beds | 2.5 Baths | 2536 Sq. Ft.
+                    - cell [ref=f498e2732]: $442,589
+                  - row [ref=f498e2733]:
+                    - cell [ref=f498e2734]:
+                      - link [ref=f498e2736] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3071-Elmendorf-Ln-NW-30144/home/25450860
+                        - text: 3071 Elmendorf Ln NW
+                        - generic [ref=f498e2737]: Kennesaw, GA
+                      - generic [ref=f498e2738]: 5 Beds | 3.5 Baths | 3636 Sq. Ft.
+                    - cell [ref=f498e2739]: $479,669
+                  - row [ref=f498e2740]:
+                    - cell [ref=f498e2741]:
+                      - link [ref=f498e2743] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3065-Elmendorf-Ln-NW-30144/home/25450863
+                        - text: 3065 Elmendorf Ln NW
+                        - generic [ref=f498e2744]: Kennesaw, GA
+                      - generic [ref=f498e2745]: 4 Beds | 2.5 Baths | 2763 Sq. Ft.
+                    - cell [ref=f498e2746]: $450,074
+                  - row [ref=f498e2747]:
+                    - cell [ref=f498e2748]:
+                      - link [ref=f498e2750] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/2619-Myrtlewood-Ln-NW-30144/home/25299269
+                        - text: 2619 Myrtlewood Ln NW
+                        - generic [ref=f498e2751]: Kennesaw, GA
+                      - generic [ref=f498e2752]: 5 Beds | 3.5 Baths | 3753 Sq. Ft.
+                    - cell [ref=f498e2753]: $483,794
+                  - row [ref=f498e2754]:
+                    - cell [ref=f498e2755]:
+                      - link [ref=f498e2757] [cursor=pointer]:
+                        - /url: /GA/Kennesaw/3562-Myrtlewood-Chase-NW-30144/home/25406311
+                        - text: 3562 Myrtlewood Chase NW
+                        - generic [ref=f498e2758]: Kennesaw, GA
+                      - generic [ref=f498e2759]: 4 Beds | 2.5 Baths | 2816 Sq. Ft.
+                    - cell [ref=f498e2760]: $418,027
+            - button "Show all content" [ref=f498e2763] [cursor=pointer]: Show more
+      - generic [ref=f498e2773]:
+        - heading "More real estate resources" [level=2] [ref=f498e2774]
+        - navigation "Breadcrumbs" [ref=f498e2775]:
+          - list [ref=f498e2776]:
+            - listitem [ref=f498e2777]:
+              - link "Redfin" [ref=f498e2778] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f498e2782]:
+              - link "Georgia" [ref=f498e2783] [cursor=pointer]:
+                - /url: /state/Georgia
+            - listitem [ref=f498e2787]:
+              - link "Kennesaw" [ref=f498e2788] [cursor=pointer]:
+                - /url: /city/10991/GA/Kennesaw
+            - listitem [ref=f498e2792]: 3073 Elmendorf Ln NW, Kennesaw, GA 30144
+        - tablist [ref=f498e2794]:
+          - tab "Neighborhoods" [ref=f498e2795] [cursor=pointer]
+          - tab "Zip Codes" [ref=f498e2797] [cursor=pointer]
+          - tab "Cities" [ref=f498e2799] [cursor=pointer]
+          - tab "Popular Searches" [ref=f498e2801] [cursor=pointer]
+          - tab "Homes for rent" [ref=f498e2803] [cursor=pointer]
+        - tabpanel "Neighborhoods" [ref=f498e2806]:
+          - list [ref=f498e2807]:
+            - listitem [ref=f498e2808]:
+              - link "Legacy Park homes for sale" [ref=f498e2809] [cursor=pointer]:
+                - /url: /neighborhood/147808/GA/Kennesaw/Legacy-Park
+            - listitem [ref=f498e2810]:
+              - link "McEver homes for sale" [ref=f498e2811] [cursor=pointer]:
+                - /url: /neighborhood/256327/GA/Acworth/McEver
+            - listitem [ref=f498e2812]:
+              - link "Kennesaw Acres homes for sale" [ref=f498e2813] [cursor=pointer]:
+                - /url: /neighborhood/255973/GA/Acworth/Kennesaw-Acres
+            - listitem [ref=f498e2814]:
+              - link "Cherokee Street Historic District homes for sale" [ref=f498e2815] [cursor=pointer]:
+                - /url: /neighborhood/767470/GA/Kennesaw/Cherokee-Street-Historic-District
+            - listitem [ref=f498e2816]:
+              - link "Pinetree Country Club homes for sale" [ref=f498e2817] [cursor=pointer]:
+                - /url: /neighborhood/191958/GA/Kennesaw/Pinetree-Country-Club
+            - listitem [ref=f498e2818]:
+              - link "Centennial Lakes homes for sale" [ref=f498e2819] [cursor=pointer]:
+                - /url: /neighborhood/203906/GA/Acworth/Centennial-Lakes
+            - listitem [ref=f498e2820]:
+              - link "Marietta Country Club homes for sale" [ref=f498e2821] [cursor=pointer]:
+                - /url: /neighborhood/209918/GA/Kennesaw/Marietta-Country-Club
+            - listitem [ref=f498e2822]:
+              - link "The Overlook homes for sale" [ref=f498e2823] [cursor=pointer]:
+                - /url: /neighborhood/267756/GA/Marietta/The-Overlook
+            - listitem [ref=f498e2824]:
+              - link "Chestnut Hill homes for sale" [ref=f498e2825] [cursor=pointer]:
+                - /url: /neighborhood/260917/GA/Kennesaw/Chestnut-Hill
+            - listitem [ref=f498e2826]:
+              - link "Barrett Greene homes for sale" [ref=f498e2827] [cursor=pointer]:
+                - /url: /neighborhood/149068/GA/Marietta/Barrett-Greene
+            - listitem [ref=f498e2828]:
+              - link "Ridenour homes for sale" [ref=f498e2829] [cursor=pointer]:
+                - /url: /neighborhood/147672/GA/Kennesaw/Ridenour
+            - listitem [ref=f498e2830]:
+              - link "East Cobb homes for sale" [ref=f498e2831] [cursor=pointer]:
+                - /url: /neighborhood/191517/GA/Marietta/East-Cobb
+            - listitem [ref=f498e2832]:
+              - link "Chastain homes for sale" [ref=f498e2833] [cursor=pointer]:
+                - /url: /neighborhood/211397/GA/Kennesaw-State-University/Chastain
+            - listitem [ref=f498e2834]:
+              - link "Bells Ferry homes for sale" [ref=f498e2835] [cursor=pointer]:
+                - /url: /neighborhood/211537/GA/Kennesaw-State-University/Bells-Ferry
+            - listitem [ref=f498e2836]:
+              - link "Brookstone I homes for sale" [ref=f498e2837] [cursor=pointer]:
+                - /url: /neighborhood/212191/GA/Acworth/Brookstone-I
+            - listitem [ref=f498e2838]:
+              - link "Brookstone homes for sale" [ref=f498e2839] [cursor=pointer]:
+                - /url: /neighborhood/211594/GA/Acworth/Brookstone
+            - listitem [ref=f498e2840]:
+              - link "Shiloh Valley homes for sale" [ref=f498e2841] [cursor=pointer]:
+                - /url: /neighborhood/194296/GA/Marietta/Shiloh-Valley
+            - listitem [ref=f498e2842]:
+              - link "Canterbury homes for sale" [ref=f498e2843] [cursor=pointer]:
+                - /url: /neighborhood/211802/GA/Woodstock/Canterbury
+            - listitem [ref=f498e2844]:
+              - link "Governors Towne Club homes for sale" [ref=f498e2845] [cursor=pointer]:
+                - /url: /neighborhood/260759/GA/Acworth/Governors-Towne-Club
+            - listitem [ref=f498e2846]:
+              - link "Brookstone II homes for sale" [ref=f498e2847] [cursor=pointer]:
+                - /url: /neighborhood/211463/GA/Acworth/Brookstone-II
+  - generic [ref=f498e2850]:
+    - generic [ref=f498e2851]:
+      - paragraph [ref=f498e2852]: Join us
+      - link "Become an Agent" [ref=f498e2854] [cursor=pointer]:
+        - /url: https://careers.redfin.com/real-estate
+      - link "Get referrals" [ref=f498e2856] [cursor=pointer]:
+        - /url: /partners
+      - link "Careers" [ref=f498e2858] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/
+      - generic [ref=f498e2859]:
+        - paragraph [ref=f498e2860]: Find homes faster
+        - link [ref=f498e2862] [cursor=pointer]:
+          - /url: https://redfin.onelink.me/iy7h/wk66abnm
+          - img "Download the Redfin App on the Apple App Store" [ref=f498e2863]
+        - link [ref=f498e2865] [cursor=pointer]:
+          - /url: https://redfin.onelink.me/iy7h/wk66abnm
+          - img "Download the Redfin App from the Google Play Store" [ref=f498e2866]
+    - generic [ref=f498e2867]:
+      - paragraph [ref=f498e2868]: About us
+      - link "Why Redfin?" [ref=f498e2870] [cursor=pointer]:
+        - /url: /why-redfin
+      - link "Community Impact" [ref=f498e2872] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/culture/community
+      - link "Inclusion" [ref=f498e2874] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/culture/inclusion
+      - link "Culture" [ref=f498e2876] [cursor=pointer]:
+        - /url: https://careers.rocket.com/us/en/culture/philosophies
+      - link "Press" [ref=f498e2878] [cursor=pointer]:
+        - /url: "/news/press-center/"
+      - link "Investors" [ref=f498e2880] [cursor=pointer]:
+        - /url: https://ir.rocketcompanies.com/
+      - link "Blog" [ref=f498e2882] [cursor=pointer]:
+        - /url: "/blog/"
+      - link "Real Estate News" [ref=f498e2884] [cursor=pointer]:
+        - /url: "/news/"
+    - generic [ref=f498e2885]:
+      - paragraph [ref=f498e2886]: Find us
+      - generic [ref=f498e2887]:
+        - link "Contact Us" [ref=f498e2889] [cursor=pointer]:
+          - /url: /about/contact-us
+        - link "Help Center" [ref=f498e2891] [cursor=pointer]:
+          - /url: https://support.redfin.com/hc/en-us
+        - button "Advertise" [ref=f498e2894] [cursor=pointer]
+      - list [ref=f498e2896]:
+        - listitem [ref=f498e2897]:
+          - link "Redfin Facebook" [ref=f498e2898] [cursor=pointer]:
+            - /url: https://www.facebook.com/redfin
+        - listitem [ref=f498e2903]:
+          - link "Redfin Twitter" [ref=f498e2904] [cursor=pointer]:
+            - /url: https://twitter.com/Redfin
+        - listitem [ref=f498e2908]:
+          - link "Redfin TikTok" [ref=f498e2909] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@redfinrealestate
+        - listitem [ref=f498e2913]:
+          - link "Redfin Instagram" [ref=f498e2914] [cursor=pointer]:
+            - /url: https://www.instagram.com/redfinrealestate/
+      - paragraph [ref=f498e2918]: Subsidiaries
+      - generic [ref=f498e2919]:
+        - link "Rent." [ref=f498e2921] [cursor=pointer]:
+          - /url: https://www.rent.com/
+        - link "ApartmentGuide" [ref=f498e2923] [cursor=pointer]:
+          - /url: https://www.apartmentguide.com/
+      - paragraph [ref=f498e2924]: Affiliated Business
+      - generic [ref=f498e2925]:
+        - link "Rocket Close" [ref=f498e2927] [cursor=pointer]:
+          - /url: https://www.rocketclose.com/
+        - link "Rocket Mortgage" [ref=f498e2929] [cursor=pointer]:
+          - /url: https://www.rocketmortgage.com/
+      - generic [ref=f498e2930]:
+        - paragraph [ref=f498e2931]: Countries
+        - paragraph [ref=f498e2932]:
+          - generic [ref=f498e2933]:
+            - img "US flag" [ref=f498e2934]
+            - text: United States
+        - paragraph [ref=f498e2935]:
+          - link [ref=f498e2936] [cursor=pointer]:
+            - /url: https://www.redfin.ca/
+            - img "Canadian flag" [ref=f498e2937]
+            - text: Canada
+    - generic [ref=f498e2939]:
+      - paragraph [ref=f498e2940]: "Copyright: © 2026 Redfin. All rights reserved."
+      - paragraph [ref=f498e2941]:
+        - text: "Updated September 2025: By searching, you agree to the"
+        - link "Terms of Use" [ref=f498e2942] [cursor=pointer]:
+          - /url: /about/terms-of-use
+        - text: ", and"
+        - link "Privacy Policy" [ref=f498e2943] [cursor=pointer]:
+          - /url: /about/privacy-policy
+        - text: .
+      - paragraph [ref=f498e2944]:
+        - link "Do not sell or share my personal information" [ref=f498e2945] [cursor=pointer]:
+          - /url: /about/privacy/cookie
+        - text: .
+      - paragraph [ref=f498e2946]: REDFIN and all REDFIN variants, WALK SCORE, and the R logos, are trademarks of Redfin Corporation, registered or pending in the USPTO.
+      - paragraph [ref=f498e2947]:
+        - link "Redfin Brokerage Licenses" [ref=f498e2948] [cursor=pointer]:
+          - /url: https://ssl.cdn-redfin.com/vLATEST/images/brokerage-licenses/State_Brokerage_License_Numbers.pdf
+      - paragraph [ref=f498e2949]: "California DRE #01521930"
+      - paragraph [ref=f498e2950]:
+        - text: Redfin is licensed to do business in New York as Redfin Real Estate.
+        - link "NY Standard Operating Procedures" [ref=f498e2951] [cursor=pointer]:
+          - /url: https://redfin.widen.net/s/c2njc52hnk/redfin_new-york-standardized-operating-procedures
+      - paragraph [ref=f498e2952]:
+        - text: New Mexico
+        - link "New Mexico Real Estate Licenses" [ref=f498e2953] [cursor=pointer]:
+          - /url: https://ssl.cdn-redfin.com/vLATEST/images/nm-licenses/redfin_new_mexico_licenses.pdf
+          - text: Real Estate Licenses
+      - paragraph [ref=f498e2954]:
+        - text: "TREC:"
+        - link "Info About Brokerage Services" [ref=f498e2955] [cursor=pointer]:
+          - /url: https://ssl.cdn-redfin.com/vLATEST/images/about/ibs-statement/texas.pdf
+        - text: ","
+        - link "Consumer Protection Notice" [ref=f498e2956] [cursor=pointer]:
+          - /url: https://www.trec.texas.gov/forms/consumer-protection-notice
+      - paragraph [ref=f498e2957]:
+        - text: "All mortgage lending products and information are provided by Rocket Mortgage, LLC | NMLS #3030;"
+        - link "www.NMLSConsumerAccess.org" [ref=f498e2958] [cursor=pointer]:
+          - /url: https://www.nmlsconsumeraccess.org/
+        - text: .
+        - link "Licensed in 50 states" [ref=f498e2959] [cursor=pointer]:
+          - /url: https://www.rocketmortgage.com/legal/disclosures-licenses
+        - text: . This site is not authorized by the New York State Department of Financial Services for mortgage solicitation or loan applications activities related to properties located in the State of New York.
+      - paragraph [ref=f498e2960]: Redfin Corporation is an affiliated business of Rocket Limited Partnership. Each company, and their subsidiaries, are separate legal entities operated and managed through its own management and governance structures.
+      - paragraph [ref=f498e2961]:
+        - text: If you are using a screen reader, or having trouble reading this website, please call Redfin Customer Support for help at
+        - link "1-844-759-7732" [ref=f498e2962] [cursor=pointer]:
+          - /url: tel:1-844-759-7732
+        - text: .
+      - paragraph [ref=f498e2963]:
+        - link [ref=f498e2965] [cursor=pointer]:
+          - /url: /about/terms-of-use#Equal_Housing_Opportunity
+          - img "Equal Housing Opportunity" [ref=f498e2966]
+        - generic [ref=f498e2967]:
+          - text: REDFIN IS COMMITTED TO AND ABIDES BY THE FAIR HOUSING ACT AND EQUAL OPPORTUNITY ACT. READ REDFIN'S
+          - link "FAIR HOUSING POLICY" [ref=f498e2968] [cursor=pointer]:
+            - /url: /about/fair-housing-policy
+          - text: AND THE
+          - link "NEW YORK STATE FAIR HOUSING NOTICE" [ref=f498e2969] [cursor=pointer]:
+            - /url: https://www.dos.ny.gov/licensing/docs/FairHousingNotice_new.pdf
+          - text: .
+    - generic [ref=f498e2971]:
+      - text: GreatSchools Ratings provided by
+      - link "GreatSchools.org" [ref=f498e2972] [cursor=pointer]:
+        - /url: http://www.greatschools.org/
+      - text: .

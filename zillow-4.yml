@@ -1,0 +1,2125 @@
+- region "200 Cliff Overlook, Sandy Springs, GA 30350" [ref=f37e55]:
+  - button "close" [ref=f37e56] [cursor=pointer]
+  - generic [ref=f37e59]:
+    - generic [ref=f37e61]:
+      - navigation [ref=f37e62]:
+        - link "Back to search" [ref=f37e65] [cursor=pointer]:
+          - /url: "/sandy-springs-ga/"
+        - img "Zillow logo" [ref=f37e69]
+        - generic [ref=f37e83]:
+          - button [ref=f37e84]:
+            - button "Save" [ref=f37e85] [cursor=pointer]
+          - button "Share" [ref=f37e90] [cursor=pointer]
+          - button "More" [ref=f37e96] [cursor=pointer]
+      - tablist "skip link list" [ref=f37e102]:
+        - tab "Home value" [ref=f37e103] [cursor=pointer]
+        - tab "Cost calculator" [ref=f37e105] [cursor=pointer]
+        - tab "Home details" [selected] [ref=f37e107] [cursor=pointer]
+        - tab "Neighborhood" [ref=f37e109] [cursor=pointer]
+    - generic [ref=f37e115]:
+      - generic [ref=f37e116]: Off market
+      - list "media gallery tiles" [ref=f37e122]:
+        - listitem [ref=f37e123] [cursor=pointer]:
+          - button "view larger view of the 1 photo of this home" [ref=f37e125]:
+            - img "1st image of 200 Cliff Overlook" [ref=f37e128]
+    - generic [ref=f37e130]:
+      - generic [ref=f37e133]:
+        - generic [ref=f37e138]:
+          - generic [ref=f37e141] [cursor=pointer]:
+            - img "Zillow Home logo" [ref=f37e142]
+            - strong [ref=f37e148]:
+              - text: Zestimate
+              - superscript [ref=f37e149]: ®
+          - generic [ref=f37e150]:
+            - generic [ref=f37e151]:
+              - generic [ref=f37e152]: $1,947,500
+              - heading "200 Cliff Overlook, Sandy Springs, GA 30350" [level=1] [ref=f37e157]
+            - list "Bed bath sqft facts" [ref=f37e159]:
+              - listitem [ref=f37e160]:
+                - generic [ref=f37e161]:
+                  - generic [ref=f37e162]: "5"
+                  - generic [ref=f37e163]: beds
+              - listitem [ref=f37e164]:
+                - button "9 baths" [ref=f37e165] [cursor=pointer]:
+                  - generic [ref=f37e166]:
+                    - generic [ref=f37e167]: "9"
+                    - generic [ref=f37e168]: baths
+              - listitem [ref=f37e169]:
+                - generic [ref=f37e170]:
+                  - generic [ref=f37e171]: 9,862
+                  - generic [ref=f37e172]: sqft
+        - generic [ref=f37e177]:
+          - generic [ref=f37e178]:
+            - generic [ref=f37e179]: "Est. refi payment:"
+            - text: $12,650/mo
+          - link "Refinance your loan" [ref=f37e181] [cursor=pointer]:
+            - /url: /mortgages/#/landing&loanType=refinance&zipCode=30350&propertyValue=1947500&propertyType=SingleFamilyHome&source=Z_NotForSaleHDP_Main&hdpSource=NFS_HDP
+        - list "At a glance facts" [ref=f37e188]:
+          - listitem [ref=f37e189]:
+            - generic [ref=f37e192]: SingleFamily
+          - listitem [ref=f37e193]:
+            - generic [ref=f37e196]: Built in 1985
+          - listitem [ref=f37e197]:
+            - generic [ref=f37e200]: 1.48 Acres Lot
+          - listitem [ref=f37e201]:
+            - generic [ref=f37e206]:
+              - text: $1,947,500 Zestimate
+              - superscript [ref=f37e207]: ®
+          - listitem [ref=f37e208]:
+            - generic [ref=f37e212]: $197/sqft
+          - listitem [ref=f37e213]:
+            - generic [ref=f37e218]:
+              - text: $6,918 Rent Zestimate
+              - superscript [ref=f37e219]: ®
+        - generic [ref=f37e222]:
+          - separator [ref=f37e223]
+          - heading "Home value" [level=2] [ref=f37e224]
+          - generic [ref=f37e225]:
+            - generic [ref=f37e226]:
+              - generic [ref=f37e230]:
+                - button [ref=f37e231] [cursor=pointer]:
+                  - paragraph [ref=f37e232]:
+                    - text: Zestimate
+                    - superscript [ref=f37e233]: ®
+                - paragraph [ref=f37e234]: $1,947,500
+              - generic [ref=f37e238]:
+                - button [ref=f37e239] [cursor=pointer]:
+                  - paragraph [ref=f37e240]: Estimated sales range
+                - paragraph [ref=f37e241]: $1.64M - $2.32M
+              - generic [ref=f37e245]:
+                - button [ref=f37e246] [cursor=pointer]:
+                  - paragraph [ref=f37e247]:
+                    - text: Rent Zestimate
+                    - superscript [ref=f37e248]: ®
+                - paragraph [ref=f37e249]: $6,918/mo
+            - generic [ref=f37e251]:
+              - generic [ref=f37e252]:
+                - text: Help make your
+                - generic [ref=f37e253]:
+                  - text: Zestimate
+                  - superscript [ref=f37e254]: ®
+                - text: more accurate
+              - link "Edit home facts" [ref=f37e255] [cursor=pointer]:
+                - /url: /claiming/ClaimProperty.htm?cid=1797711609048&zpid=35938135&entry=CorrectFacts&section=HomeFacts&action=EditHomeFacts
+            - generic [ref=f37e257]:
+              - generic [ref=f37e258]:
+                - generic [ref=f37e260]:
+                  - generic [ref=f37e261]:
+                    - text: Zestimate
+                    - superscript [ref=f37e262]: ®
+                    - text: history
+                  - button "Table view" [ref=f37e264] [cursor=pointer]
+                - strong [ref=f37e267]: +22% in last 10 years
+              - tablist "Metrics tabs" [ref=f37e270]:
+                - tab "Home values" [selected] [ref=f37e271] [cursor=pointer]
+                - tab "Rent Zestimate" [ref=f37e276] [cursor=pointer]
+                - tab "Tax paid" [ref=f37e281] [cursor=pointer]
+              - generic [ref=f37e287]:
+                - paragraph [ref=f37e290]: $1.9M
+                - img [ref=f37e291]:
+                  - generic [ref=f37e293]:
+                    - generic [ref=f37e294]: "2018"
+                    - generic [ref=f37e296]: "2020"
+                    - generic [ref=f37e298]: "2022"
+                    - generic [ref=f37e300]: "2024"
+                    - generic [ref=f37e302]: "2026"
+                  - generic [ref=f37e304]:
+                    - generic [ref=f37e305]: $1.2M
+                    - generic [ref=f37e307]: $1.4M
+                    - generic [ref=f37e309]: $1.6M
+                    - generic [ref=f37e311]: $1.8M
+                    - generic [ref=f37e313]: $2M
+                    - generic [ref=f37e315]: $2.2M
+                  - img "Sale" [ref=f37e320]
+            - button "Table view" [ref=f37e329] [cursor=pointer]
+        - generic [ref=f37e337]:
+          - heading "Market insights for 30350" [level=3] [ref=f37e338]
+          - generic [ref=f37e339]:
+            - generic [ref=f37e341]:
+              - generic [ref=f37e342]:
+                - generic [ref=f37e343]: Strong buyer market
+                - img [aria-hidden] [ref=f37e344] [cursor=pointer]
+              - generic [ref=f37e347]:
+                - generic [ref=f37e348]: "29"
+                - generic [ref=f37e349]: /100
+              - text: Market index
+              - meter "Market index 29 out of 100" [ref=f37e350]
+              - generic [ref=f37e357]:
+                - generic [ref=f37e358]: Buyers market
+                - generic [ref=f37e359]: Sellers market
+            - generic [ref=f37e361]:
+              - generic [ref=f37e362]:
+                - generic [ref=f37e363]: "-1.3%"
+                - generic [ref=f37e364]: 1-year price forecast
+              - generic [ref=f37e365]:
+                - generic [ref=f37e366]: N/A
+                - generic [ref=f37e367]: Median days to pending
+              - generic [ref=f37e368]:
+                - generic [ref=f37e369]: "33"
+                - generic [ref=f37e370]: New listings in the last 30 days
+              - generic [ref=f37e371]:
+                - generic [ref=f37e372]: "136"
+                - generic [ref=f37e373]: Active listings for sale
+          - button "Explore selling options" [ref=f37e376] [cursor=pointer]
+        - generic [ref=f37e386]:
+          - generic [ref=f37e387]:
+            - generic [ref=f37e388]: Listing agent matches for 30350
+            - generic [ref=f37e390]:
+              - button "Previous" [disabled] [ref=f37e391]:
+                - generic [ref=f37e392]: Previous items
+              - button "Next" [ref=f37e395] [cursor=pointer]:
+                - generic [ref=f37e396]: Next items
+          - generic [ref=f37e403]:
+            - text: These agent
+            - button "matches" [ref=f37e404] [cursor=pointer]
+            - text: are featured based on their recent sales in this area.
+          - list [ref=f37e405]:
+            - listitem [ref=f37e406]:
+              - button "John Woodtke profile photo John Woodtke 5.0 (303) Atlanta Communities 36 recent sales 22 sales near you" [ref=f37e407] [cursor=pointer]:
+                - generic [ref=f37e408]:
+                  - img "John Woodtke profile photo" [ref=f37e411]
+                  - generic [ref=f37e412]:
+                    - generic [ref=f37e413]:
+                      - generic [ref=f37e414]: John Woodtke
+                      - generic [ref=f37e416]:
+                        - generic [ref=f37e417]: "5.0"
+                        - generic [ref=f37e420]: (303)
+                    - generic [ref=f37e421]: Atlanta Communities
+                    - generic [ref=f37e422]:
+                      - generic [ref=f37e423]: "36"
+                      - generic [ref=f37e424]: recent sales
+                    - generic [ref=f37e425]:
+                      - generic [ref=f37e426]: "22"
+                      - generic [ref=f37e427]: sales near you
+            - listitem [ref=f37e428]:
+              - button "Unlock Realty profile photo Unlock Realty 4.9 (393) Unlock Realty 304 recent sales 19 sales near you" [ref=f37e429] [cursor=pointer]:
+                - generic [ref=f37e430]:
+                  - img "Unlock Realty profile photo" [ref=f37e433]
+                  - generic [ref=f37e434]:
+                    - generic [ref=f37e435]:
+                      - generic [ref=f37e436]: Unlock Realty
+                      - generic [ref=f37e438]:
+                        - generic [ref=f37e439]: "4.9"
+                        - generic [ref=f37e442]: (393)
+                    - generic [ref=f37e443]: Unlock Realty
+                    - generic [ref=f37e444]:
+                      - generic [ref=f37e445]: "304"
+                      - generic [ref=f37e446]: recent sales
+                    - generic [ref=f37e447]:
+                      - generic [ref=f37e448]: "19"
+                      - generic [ref=f37e449]: sales near you
+            - listitem [ref=f37e450]:
+              - button "Thomas Cooke profile photo Thomas Cooke 5.0 (16) Century 21 Results 14 recent sales 10 sales near you" [ref=f37e451] [cursor=pointer]:
+                - generic [ref=f37e452]:
+                  - img "Thomas Cooke profile photo" [ref=f37e455]
+                  - generic [ref=f37e456]:
+                    - generic [ref=f37e457]:
+                      - generic [ref=f37e458]: Thomas Cooke
+                      - generic [ref=f37e460]:
+                        - generic [ref=f37e461]: "5.0"
+                        - generic [ref=f37e464]: (16)
+                    - generic [ref=f37e465]: Century 21 Results
+                    - generic [ref=f37e466]:
+                      - generic [ref=f37e467]: "14"
+                      - generic [ref=f37e468]: recent sales
+                    - generic [ref=f37e469]:
+                      - generic [ref=f37e470]: "10"
+                      - generic [ref=f37e471]: sales near you
+        - group [ref=f37e476]:
+          - generic [ref=f37e477]:
+            - generic [ref=f37e478]:
+              - generic [ref=f37e479]: Estimated net proceeds
+              - generic [ref=f37e480]: $959,470
+            - generic [ref=f37e481]:
+              - generic [ref=f37e482]:
+                - generic [ref=f37e483]: Est. selling price of your home
+                - textbox [ref=f37e485]: $1,947,500
+              - slider [ref=f37e488]
+            - generic [ref=f37e489]:
+              - generic [ref=f37e490]:
+                - generic [ref=f37e492]:
+                  - generic [ref=f37e493]: Est. remaining mortgage
+                  - button [aria-hidden] [ref=f37e494] [cursor=pointer]
+                - textbox [ref=f37e498]: $832,796
+              - slider [ref=f37e501]
+            - separator [ref=f37e502]
+            - generic [ref=f37e504] [cursor=pointer]:
+              - generic [ref=f37e505]:
+                - generic [ref=f37e506]: Est. prep & repair costs
+                - button [aria-hidden] [ref=f37e507]
+              - generic [ref=f37e510]: $6,000
+            - separator [ref=f37e515]
+            - generic [ref=f37e517] [cursor=pointer]:
+              - generic [ref=f37e518]:
+                - generic [ref=f37e519]: Est. closing costs
+                - button [aria-hidden] [ref=f37e520]
+              - generic [ref=f37e523]: $149,234
+            - separator [ref=f37e528]
+            - generic [ref=f37e529]:
+              - generic [ref=f37e530]: Est. total selling costs (8%)
+              - generic [ref=f37e531]: $155,234
+          - generic [ref=f37e532]: All calculations are estimates and provided for informational purposes only. Actual amounts may vary.
+        - generic [ref=f37e535]:
+          - generic [ref=f37e538]:
+            - button "Skip carousel"
+            - generic [ref=f37e540]:
+              - generic [ref=f37e541]:
+                - generic [ref=f37e542]:
+                  - heading "Comparable homes" [level=2] [ref=f37e543]
+                  - paragraph [ref=f37e544]: These are recently sold homes with similar features to this home, such as bedrooms, bathrooms, location, and square footage.
+                - generic [ref=f37e545]:
+                  - button "Previous" [disabled] [ref=f37e546]:
+                    - generic [ref=f37e547]: Previous items
+                  - button "Next" [disabled] [ref=f37e550]:
+                    - generic [ref=f37e551]: Next items
+              - list [ref=f37e554]:
+                - listitem [ref=f37e555]:
+                  - link [ref=f37e556] [cursor=pointer]:
+                    - /url: "/homedetails/105-Wilderbluff-Ct-Sandy-Springs-GA-30328/35939025_zpid/"
+                    - group "105 Wilderbluff Ct, Sandy Springs, GA 30328" [ref=f37e559]:
+                      - generic [ref=f37e560]:
+                        - generic [ref=f37e561]: $2,550,000
+                        - generic [ref=f37e566]:
+                          - generic [ref=f37e567]:
+                            - generic [ref=f37e568]: "5"
+                            - text: bd
+                          - separator [ref=f37e570]
+                          - generic [ref=f37e571]:
+                            - generic [ref=f37e572]: "7"
+                            - text: ba
+                          - separator [ref=f37e574]
+                          - generic [ref=f37e575]:
+                            - generic [ref=f37e576]: 9.1k
+                            - text: sqft
+                        - generic [ref=f37e578]: 105 Wilderbluff Ct, Sandy Springs, GA 30328
+                        - generic [ref=f37e580]: Closed
+                      - generic [ref=f37e584]:
+                        - button "Save" [ref=f37e586]
+                        - img "105 Wilderbluff Ct, Sandy Springs, GA 30328" [ref=f37e593]
+                        - img "GAMLS" [ref=f37e596]
+                      - generic [ref=f37e597]: "MLS ID #10773929, Michelle H Robinson, Ansley RE | Christie's Int'l RE. GAMLS"
+                - listitem [ref=f37e598]:
+                  - link [ref=f37e599] [cursor=pointer]:
+                    - /url: "/homedetails/1450-Northwold-Dr-Sandy-Springs-GA-30350/35951213_zpid/"
+                    - group "1450 Northwold Dr, Sandy Springs, GA 30350" [ref=f37e602]:
+                      - generic [ref=f37e603]:
+                        - generic [ref=f37e604]: $2,450,000
+                        - generic [ref=f37e609]:
+                          - generic [ref=f37e610]:
+                            - generic [ref=f37e611]: "5"
+                            - text: bd
+                          - separator [ref=f37e613]
+                          - generic [ref=f37e614]:
+                            - generic [ref=f37e615]: "7"
+                            - text: ba
+                          - separator [ref=f37e617]
+                          - generic [ref=f37e618]:
+                            - generic [ref=f37e619]: 8.8k
+                            - text: sqft
+                        - generic [ref=f37e621]: 1450 Northwold Dr, Sandy Springs, GA 30350
+                        - generic [ref=f37e623]: Closed
+                      - generic [ref=f37e627]:
+                        - button "Save" [ref=f37e629]
+                        - img "1450 Northwold Dr, Sandy Springs, GA 30350" [ref=f37e636]
+                        - img "GAMLS" [ref=f37e639]
+                      - generic [ref=f37e640]: "MLS ID #10685641, Karen C Cannon, Karen Cannon REALTORS Inc.. GAMLS"
+                - listitem [ref=f37e641]:
+                  - link [ref=f37e642] [cursor=pointer]:
+                    - /url: "/homedetails/8965-River-Run-Sandy-Springs-GA-30350/35950813_zpid/"
+                    - group "8965 River Run, Sandy Springs, GA 30350" [ref=f37e645]:
+                      - generic [ref=f37e646]:
+                        - generic [ref=f37e647]: $1,835,000
+                        - generic [ref=f37e652]:
+                          - generic [ref=f37e653]:
+                            - generic [ref=f37e654]: "5"
+                            - text: bd
+                          - separator [ref=f37e656]
+                          - generic [ref=f37e657]:
+                            - generic [ref=f37e658]: "7"
+                            - text: ba
+                          - separator [ref=f37e660]
+                          - generic [ref=f37e661]:
+                            - generic [ref=f37e662]: 6k
+                            - text: sqft
+                        - generic [ref=f37e664]: 8965 River Run, Sandy Springs, GA 30350
+                        - generic [ref=f37e666]: Closed
+                      - generic [ref=f37e670]:
+                        - button "Save" [ref=f37e672]
+                        - img "8965 River Run, Sandy Springs, GA 30350" [ref=f37e679]
+                        - img "GAMLS" [ref=f37e682]
+                      - generic [ref=f37e683]: "MLS ID #10812217, Karen C Cannon, Karen Cannon REALTORS Inc.. GAMLS"
+            - button "Skip carousel"
+          - generic [ref=f37e685]:
+            - generic [ref=f37e686]: Comparative value
+            - paragraph [ref=f37e687]: Here's how this home's value estimate compares to similar homes nearby.
+            - generic [ref=f37e688]:
+              - generic:
+                - generic [ref=f37e695]: "1"
+                - generic [ref=f37e698]: "2"
+                - generic [ref=f37e701]: "3"
+            - generic [ref=f37e704]:
+              - generic [ref=f37e705]: $1.80m
+              - generic [ref=f37e706]: $2.20m
+              - generic [ref=f37e707]: $2.60m
+          - separator [ref=f37e708]
+        - generic [ref=f37e713]:
+          - heading "Owner options" [level=2] [ref=f37e714]
+          - generic [ref=f37e715]:
+            - generic [ref=f37e716]:
+              - generic [ref=f37e720]:
+                - generic [ref=f37e721]: List your home for rent
+                - paragraph [ref=f37e725]: Find your next renter with Zillow Rental Manager. Plus, with online applications, you can quickly screen prospective tenants – for free.
+                - link "Learn more" [ref=f37e726] [cursor=pointer]:
+                  - /url: /rental-manager/?itc=NFSHDP_Rent
+              - generic [ref=f37e728]:
+                - paragraph [ref=f37e729]: $6,918/mo
+                - paragraph [ref=f37e730]:
+                  - generic [ref=f37e731]:
+                    - text: Rent Zestimate
+                    - superscript [ref=f37e732]: ®
+            - generic [ref=f37e733]:
+              - generic [ref=f37e737]:
+                - generic [ref=f37e738]: Refinance and save
+                - paragraph [ref=f37e741]: Refinancing to a lower rate could help reduce your monthly payments and save thousands over the life of the loan.
+                - link "See today's rates" [ref=f37e742] [cursor=pointer]:
+                  - /url: /refinance/?auto=true&zip=30350&value=1947500&loantype=refinance#/location
+              - generic [ref=f37e744]:
+                - paragraph [ref=f37e745]: $12,650/mo
+                - paragraph [ref=f37e746]: Est. payment
+        - generic [ref=f37e751]:
+          - heading "Explore your selling options" [level=2] [ref=f37e752]
+          - generic [ref=f37e753]:
+            - generic [ref=f37e758]:
+              - paragraph [ref=f37e759]: Work with a Zillow partner agent
+              - paragraph [ref=f37e760]: Leverage their expertise and Zillow's premium Showcase listings to get your home seen by more buyers.
+              - link "Get started" [ref=f37e761] [cursor=pointer]:
+                - /url: "/professionals/real-estate-agent-reviews/"
+            - generic [ref=f37e768]:
+              - paragraph [ref=f37e769]: List with your own agent
+              - paragraph [ref=f37e770]: Get your home in front of millions of buyers by listing it on Zillow.
+              - link "Learn how to do it" [ref=f37e771] [cursor=pointer]:
+                - /url: "/sell/seller-resources/"
+            - generic [ref=f37e778]:
+              - paragraph [ref=f37e779]: Sell it yourself
+              - paragraph [ref=f37e780]: Take full control of how buyers see your home on Zillow by listing For Sale by Owner (FSBO).
+              - link "List your home" [ref=f37e781] [cursor=pointer]:
+                - /url: /for-sale-by-owner/?zpid=35938135
+        - generic:
+          - generic:
+            - contentinfo "MLS information"
+        - generic [ref=f37e786]:
+          - separator [ref=f37e787]
+          - heading "Facts & features" [level=2] [ref=f37e788]
+          - generic [ref=f37e789]:
+            - generic [ref=f37e790]:
+              - generic [ref=f37e791]:
+                - heading "Interior" [level=3] [ref=f37e793]
+                - generic [ref=f37e794]:
+                  - generic [ref=f37e795]:
+                    - heading "Bedrooms & bathrooms" [level=6] [ref=f37e796]
+                    - list [ref=f37e797]:
+                      - listitem [ref=f37e798]:
+                        - generic [ref=f37e799]: "Bedrooms: 5"
+                      - listitem [ref=f37e800]:
+                        - generic [ref=f37e801]: "Bathrooms: 9"
+                      - listitem [ref=f37e802]:
+                        - generic [ref=f37e803]: "Full bathrooms: 7"
+                      - listitem [ref=f37e804]:
+                        - generic [ref=f37e805]: "1/2 bathrooms: 2"
+                  - generic [ref=f37e806]:
+                    - heading "Heating" [level=6] [ref=f37e807]
+                    - list [ref=f37e808]:
+                      - listitem [ref=f37e809]: Forced air, Gas
+                  - generic [ref=f37e810]:
+                    - heading "Cooling" [level=6] [ref=f37e811]
+                    - list [ref=f37e812]:
+                      - listitem [ref=f37e813]: Central
+                  - generic [ref=f37e814]:
+                    - heading "Appliances" [level=6] [ref=f37e815]
+                    - list [ref=f37e816]:
+                      - listitem [ref=f37e817]:
+                        - generic [ref=f37e818]: "Included: Dishwasher"
+                  - generic [ref=f37e819]:
+                    - heading "Features" [level=6] [ref=f37e820]
+                    - list [ref=f37e821]:
+                      - listitem [ref=f37e822]:
+                        - generic [ref=f37e823]: "Flooring: Hardwood"
+                      - listitem [ref=f37e824]:
+                        - generic [ref=f37e825]: "Has fireplace: Yes"
+                  - generic [ref=f37e826]:
+                    - heading "Interior area" [level=6] [ref=f37e827]
+                    - list [ref=f37e828]:
+                      - listitem [ref=f37e829]:
+                        - generic [ref=f37e830]: "Total interior livable area: 9,862 sqft"
+              - generic [ref=f37e831]:
+                - heading "Property" [level=3] [ref=f37e833]
+                - generic [ref=f37e834]:
+                  - generic [ref=f37e835]:
+                    - heading "Parking" [level=6] [ref=f37e836]
+                    - list [ref=f37e837]:
+                      - listitem [ref=f37e838]:
+                        - generic [ref=f37e839]: "Total spaces: 3"
+                      - listitem [ref=f37e840]:
+                        - generic [ref=f37e841]: "Parking features: Garage - Attached"
+                  - generic [ref=f37e842]:
+                    - heading "Features" [level=6] [ref=f37e843]
+                    - list [ref=f37e844]:
+                      - listitem [ref=f37e845]:
+                        - generic [ref=f37e846]: "Exterior features: Stucco"
+                      - listitem [ref=f37e847]:
+                        - generic [ref=f37e848]: "Has spa: Yes"
+                  - generic [ref=f37e849]:
+                    - heading "Lot" [level=6] [ref=f37e850]
+                    - list [ref=f37e851]:
+                      - listitem [ref=f37e852]:
+                        - generic [ref=f37e853]: "Size: 1.48 Acres"
+                  - generic [ref=f37e854]:
+                    - heading "Details" [level=6] [ref=f37e855]
+                    - list [ref=f37e856]:
+                      - listitem [ref=f37e857]:
+                        - generic [ref=f37e858]: "Parcel number: 17007800020140"
+              - generic [ref=f37e859]:
+                - heading "Construction" [level=3] [ref=f37e861]
+                - generic [ref=f37e862]:
+                  - generic [ref=f37e863]:
+                    - heading "Type & style" [level=6] [ref=f37e864]
+                    - list [ref=f37e865]:
+                      - listitem [ref=f37e866]:
+                        - generic [ref=f37e867]: "Home type: SingleFamily"
+                      - listitem [ref=f37e868]:
+                        - generic [ref=f37e869]: "Architectural style: Conventional"
+                  - generic [ref=f37e870]:
+                    - heading "Materials" [level=6] [ref=f37e871]
+                    - list [ref=f37e872]:
+                      - listitem [ref=f37e873]: masonry
+                      - listitem [ref=f37e874]:
+                        - generic [ref=f37e875]: "Roof: Shake / Shingle"
+                  - generic [ref=f37e876]:
+                    - heading "Condition" [level=6] [ref=f37e877]
+                    - list [ref=f37e878]:
+                      - listitem [ref=f37e879]:
+                        - generic [ref=f37e880]: "Year built: 1985"
+              - generic [ref=f37e881]:
+                - heading "Utilities & green energy" [level=3] [ref=f37e883]
+                - list [ref=f37e886]:
+                  - listitem [ref=f37e887]:
+                    - generic [ref=f37e888]: "Water: Public Water"
+              - generic [ref=f37e889]:
+                - heading "Community & HOA" [level=3] [ref=f37e891]
+                - generic [ref=f37e892]:
+                  - generic [ref=f37e893]:
+                    - heading "HOA" [level=6] [ref=f37e894]
+                    - list [ref=f37e895]:
+                      - listitem [ref=f37e896]:
+                        - generic [ref=f37e897]: "Has HOA: Yes"
+                      - listitem [ref=f37e898]:
+                        - generic [ref=f37e899]: "HOA fee: $50 monthly"
+                  - generic [ref=f37e900]:
+                    - heading "Location" [level=6] [ref=f37e901]
+                    - list [ref=f37e902]:
+                      - listitem [ref=f37e903]:
+                        - generic [ref=f37e904]: "Region: Sandy Springs"
+              - generic [ref=f37e905]:
+                - heading "Financial & listing details" [level=3] [ref=f37e907]
+                - list [ref=f37e910]:
+                  - listitem [ref=f37e911]:
+                    - generic [ref=f37e912]: "Price per square foot: $197/sqft"
+                  - listitem [ref=f37e913]:
+                    - generic [ref=f37e914]: "Tax assessed value: $1,608,800"
+                  - listitem [ref=f37e915]:
+                    - generic [ref=f37e916]: "Annual tax amount: $19,853"
+            - button "Hide" [ref=f37e2658] [cursor=pointer]
+        - generic [ref=f37e926]:
+          - heading "Services availability" [level=5] [ref=f37e928]
+          - iframe [ref=f37e932]:
+            - /baseURI: https://94baa0fce802f57c41517df4e4bbac23.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+            - generic [ref=f63e1]:
+              - link "Hyper-fast internet " [ref=f63e3] [cursor=pointer]:
+                - /url: https://adclick.g.doubleclick.net/pcs/click%253Fxai%253DAKAOjssUb_mKjkjNNIIlI0sbhAIQ8nWccYCm-POuzN_im1n4VjUBWrBl9XjfSz6LVd16fIQS9JR4DS73IyTzRKH7aiIMpwRIrpkP_whBDScp4h3fZ4SsBGf0uPUOpAAE-ioOKtDJ1TwQGVE0lJkL4Q63Jayx4g1JY8TI5xNz9LYc4khO007wJ-7sw2aCwYHbU2vyCcN9ql5yox6AiLYDNckMZVDJ4I8ogP-i8Dm-EKMQqh-x4IFrhwe86DHxLzU0Gs579UUiS9Kpd5pF_HY8vkasBnfwPzBoDH0LMxUjLhPSmNwgI-PTpdU1fyc3ZAEYwtbQbGIlAw_w31LxDwrZCq0s_MUHCf7-z3vVvDQ7Pk4JdENtuTF4vzokfuQINEkk-XXsbylYFwoD25YDSQt5hoiW6uyQGJBB5SLZj_rbfZOY-sx8WcSZKHNC%2526sai%253DAMfl-YSRkPwTfI1EcTIvI5E7rZ8R6dbZU5nxmjukyd6JkwaSORcZhdZGiMgCZArW86LmJDndDCIJkp4r9nvm96x8jUp6nnMXJ_BhKKutDuqu3_pcFlW9EScX2hdWJyuB4CAzZhzpREhcSI65eYWF_HARqhC4rOZD9PdGMZpzLYWXGI999vBm54iUIxyZOAkw2hk08Te3spirZ0NQSZQBe6mVXz5vpxhWqLffWsrZ2VsmYQc0W_vwZb3_hxlA4B7esITcKqeeBYrHmKu6UWnvfIJLZS5-helnXnGSpkhgZlvbT61gv3q9xLM9ZkY4q3wmojBopA1dc9EJilxG56O2zbaWR9fzstvB4c9iWlJKRkSEIKGtZBw1ZIi7mp8XcDf5iVds_nF9vFsxRJl8qKb4ewPB0kQm48lpUQbKt5EmNDTr%2526sig%253DCg0ArKJSzLSS-JmUao-oEAE%2526fbs_aeid%253D%25255Bgw_fbsaeid%25255D%2526urlfix%253D1%2526adurl%253Dhttps://ad.doubleclick.net/ddm/trackclk/N424004.127722ZILLOWINC/B34834059.459136881;dc_trk_aid=653280585;dc_trk_cid=266097277;u=__AP1_np_ia_1135653260PA__;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=;gdpr_consent=;ltd=;dc_tdv=1
+                - generic [ref=f63e5]:
+                  - generic [ref=f63e7]:
+                    - text: Hyper-fast internet
+                    - generic [ref=f63e8]: 
+                  - text: 
+              - iframe
+        - generic [ref=f37e2663]:
+          - separator [ref=f37e2664]
+          - heading "Price history" [level=2] [ref=f37e2665]
+          - table [ref=f37e2668]:
+            - rowgroup [ref=f37e2669]:
+              - row [ref=f37e2670]:
+                - columnheader "Date" [ref=f37e2671]
+                - columnheader "Event" [ref=f37e2672]
+                - columnheader "Price" [ref=f37e2673]
+            - rowgroup [ref=f37e2674]:
+              - row [ref=f37e2675]:
+                - cell "11/6/2017" [ref=f37e2676]
+                - cell "Sold" [ref=f37e2678]
+                - cell "$1,280,000 +6.8% $130/sqft" [ref=f37e2680]:
+                  - generic [ref=f37e2681]:
+                    - generic [ref=f37e2682]: $1,280,000
+                    - generic [ref=f37e2683]: +6.8%
+                  - generic [ref=f37e2684]: $130/sqft
+              - row [ref=f37e2685]:
+                - 'cell "Source: FMLS GA #5827060 Report a problem" [ref=f37e2686]':
+                  - generic [ref=f37e2687]:
+                    - generic [ref=f37e2688]:
+                      - text: "Source:"
+                      - generic [ref=f37e2689]:
+                        - generic [ref=f37e2691]: FMLS GA
+                        - generic [ref=f37e2692]: "#5827060"
+                    - link "Report a problem" [ref=f37e2694] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e2695]: a problem
+              - row [ref=f37e2696]:
+                - cell "11/2/2017" [ref=f37e2697]
+                - cell "Pending sale" [ref=f37e2699]
+                - cell "$1,199,000 $122/sqft" [ref=f37e2701]:
+                  - generic [ref=f37e2702]: $1,199,000
+                  - generic [ref=f37e2704]: $122/sqft
+              - row [ref=f37e2705]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5827060 Report a problem" [ref=f37e2706]':
+                  - generic [ref=f37e2707]:
+                    - generic [ref=f37e2708]:
+                      - text: "Source:"
+                      - generic [ref=f37e2709]:
+                        - generic [ref=f37e2710]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e2711]: "#5827060"
+                    - link "Report a problem" [ref=f37e2713] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e2714]: a problem
+              - row [ref=f37e2715]:
+                - cell "8/30/2017" [ref=f37e2716]
+                - cell "Price change" [ref=f37e2718]
+                - cell "$1,199,000 -4% $122/sqft" [ref=f37e2720]:
+                  - generic [ref=f37e2721]:
+                    - generic [ref=f37e2722]: $1,199,000
+                    - generic [ref=f37e2723]: "-4%"
+                  - generic [ref=f37e2724]: $122/sqft
+              - row [ref=f37e2725]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5827060 Report a problem" [ref=f37e2726]':
+                  - generic [ref=f37e2727]:
+                    - generic [ref=f37e2728]:
+                      - text: "Source:"
+                      - generic [ref=f37e2729]:
+                        - generic [ref=f37e2730]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e2731]: "#5827060"
+                    - link "Report a problem" [ref=f37e2733] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e2734]: a problem
+              - row [ref=f37e2735]:
+                - cell "7/14/2017" [ref=f37e2736]
+                - cell "Price change" [ref=f37e2738]
+                - cell "$1,249,000 -3.8% $127/sqft" [ref=f37e2740]:
+                  - generic [ref=f37e2741]:
+                    - generic [ref=f37e2742]: $1,249,000
+                    - generic [ref=f37e2743]: "-3.8%"
+                  - generic [ref=f37e2744]: $127/sqft
+              - row [ref=f37e2745]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5827060 Report a problem" [ref=f37e2746]':
+                  - generic [ref=f37e2747]:
+                    - generic [ref=f37e2748]:
+                      - text: "Source:"
+                      - generic [ref=f37e2749]:
+                        - generic [ref=f37e2750]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e2751]: "#5827060"
+                    - link "Report a problem" [ref=f37e2753] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e2754]: a problem
+              - row [ref=f37e2755]:
+                - cell "5/8/2017" [ref=f37e2756]
+                - cell "Price change" [ref=f37e2758]
+                - cell "$1,299,000 -10.4% $132/sqft" [ref=f37e2760]:
+                  - generic [ref=f37e2761]:
+                    - generic [ref=f37e2762]: $1,299,000
+                    - generic [ref=f37e2763]: "-10.4%"
+                  - generic [ref=f37e2764]: $132/sqft
+              - row [ref=f37e2765]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5827060 Report a problem" [ref=f37e2766]':
+                  - generic [ref=f37e2767]:
+                    - generic [ref=f37e2768]:
+                      - text: "Source:"
+                      - generic [ref=f37e2769]:
+                        - generic [ref=f37e2770]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e2771]: "#5827060"
+                    - link "Report a problem" [ref=f37e2773] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e2774]: a problem
+              - row [ref=f37e3369]:
+                - cell "4/1/2017" [ref=f37e3370]
+                - cell "Price change" [ref=f37e3372]
+                - cell "$1,449,000 -3.3% $147/sqft" [ref=f37e3374]:
+                  - generic [ref=f37e3375]:
+                    - generic [ref=f37e3376]: $1,449,000
+                    - generic [ref=f37e3377]: "-3.3%"
+                  - generic [ref=f37e3378]: $147/sqft
+              - row [ref=f37e3379]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5827060 Report a problem" [ref=f37e3380]':
+                  - generic [ref=f37e3381]:
+                    - generic [ref=f37e3382]:
+                      - text: "Source:"
+                      - generic [ref=f37e3383]:
+                        - generic [ref=f37e3384]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e3385]: "#5827060"
+                    - link "Report a problem" [ref=f37e3387] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3388]: a problem
+              - row [ref=f37e3389]:
+                - cell "12/9/2016" [ref=f37e3390]
+                - cell "Listed for sale" [ref=f37e3392]
+                - cell "$1,499,000 $152/sqft" [ref=f37e3394]:
+                  - generic [ref=f37e3395]: $1,499,000
+                  - generic [ref=f37e3397]: $152/sqft
+              - row [ref=f37e3398]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5760859 Report a problem" [ref=f37e3399]':
+                  - generic [ref=f37e3400]:
+                    - generic [ref=f37e3401]:
+                      - text: "Source:"
+                      - generic [ref=f37e3402]:
+                        - generic [ref=f37e3403]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e3404]: "#5760859"
+                    - link "Report a problem" [ref=f37e3406] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3407]: a problem
+              - row [ref=f37e3408]:
+                - cell "12/9/2016" [ref=f37e3409]
+                - cell "Pending sale" [ref=f37e3411]
+                - cell "$1,499,000 $152/sqft" [ref=f37e3413]:
+                  - generic [ref=f37e3414]: $1,499,000
+                  - generic [ref=f37e3416]: $152/sqft
+              - row [ref=f37e3417]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5760859 Report a problem" [ref=f37e3418]':
+                  - generic [ref=f37e3419]:
+                    - generic [ref=f37e3420]:
+                      - text: "Source:"
+                      - generic [ref=f37e3421]:
+                        - generic [ref=f37e3422]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e3423]: "#5760859"
+                    - link "Report a problem" [ref=f37e3425] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3426]: a problem
+              - row [ref=f37e3427]:
+                - cell "11/7/2016" [ref=f37e3428]
+                - cell "Price change" [ref=f37e3430]
+                - cell "$1,499,000 +11% $152/sqft" [ref=f37e3432]:
+                  - generic [ref=f37e3433]:
+                    - generic [ref=f37e3434]: $1,499,000
+                    - generic [ref=f37e3435]: +11%
+                  - generic [ref=f37e3436]: $152/sqft
+              - row [ref=f37e3437]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5760859 Report a problem" [ref=f37e3438]':
+                  - generic [ref=f37e3439]:
+                    - generic [ref=f37e3440]:
+                      - text: "Source:"
+                      - generic [ref=f37e3441]:
+                        - generic [ref=f37e3442]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e3443]: "#5760859"
+                    - link "Report a problem" [ref=f37e3445] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3446]: a problem
+              - row [ref=f37e3447]:
+                - cell "9/1/2016" [ref=f37e3448]
+                - cell "Listed for sale" [ref=f37e3450]
+                - cell "$1,350,000 $137/sqft" [ref=f37e3452]:
+                  - generic [ref=f37e3453]: $1,350,000
+                  - generic [ref=f37e3455]: $137/sqft
+              - row [ref=f37e3456]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5760859 Report a problem" [ref=f37e3457]':
+                  - generic [ref=f37e3458]:
+                    - generic [ref=f37e3459]:
+                      - text: "Source:"
+                      - generic [ref=f37e3460]:
+                        - generic [ref=f37e3461]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e3462]: "#5760859"
+                    - link "Report a problem" [ref=f37e3464] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3465]: a problem
+              - row [ref=f37e3466]:
+                - cell "7/31/2016" [ref=f37e3467]
+                - cell "Pending sale" [ref=f37e3469]
+                - cell "$1,350,000 $137/sqft" [ref=f37e3471]:
+                  - generic [ref=f37e3472]: $1,350,000
+                  - generic [ref=f37e3474]: $137/sqft
+              - row [ref=f37e3475]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5760859 Report a problem" [ref=f37e3476]':
+                  - generic [ref=f37e3477]:
+                    - generic [ref=f37e3478]:
+                      - text: "Source:"
+                      - generic [ref=f37e3479]:
+                        - generic [ref=f37e3480]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e3481]: "#5760859"
+                    - link "Report a problem" [ref=f37e3483] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3484]: a problem
+              - row [ref=f37e3485]:
+                - cell "6/13/2016" [ref=f37e3486]
+                - cell "Price change" [ref=f37e3488]
+                - cell "$1,350,000 -10% $137/sqft" [ref=f37e3490]:
+                  - generic [ref=f37e3491]:
+                    - generic [ref=f37e3492]: $1,350,000
+                    - generic [ref=f37e3493]: "-10%"
+                  - generic [ref=f37e3494]: $137/sqft
+              - row [ref=f37e3495]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5760859 Report a problem" [ref=f37e3496]':
+                  - generic [ref=f37e3497]:
+                    - generic [ref=f37e3498]:
+                      - text: "Source:"
+                      - generic [ref=f37e3499]:
+                        - generic [ref=f37e3500]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e3501]: "#5760859"
+                    - link "Report a problem" [ref=f37e3503] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3504]: a problem
+              - row [ref=f37e3505]:
+                - cell "5/6/2016" [ref=f37e3506]
+                - cell "Price change" [ref=f37e3508]
+                - cell "$1,500,000 -9.1% $152/sqft" [ref=f37e3510]:
+                  - generic [ref=f37e3511]:
+                    - generic [ref=f37e3512]: $1,500,000
+                    - generic [ref=f37e3513]: "-9.1%"
+                  - generic [ref=f37e3514]: $152/sqft
+              - row [ref=f37e3515]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5624985 Report a problem" [ref=f37e3516]':
+                  - generic [ref=f37e3517]:
+                    - generic [ref=f37e3518]:
+                      - text: "Source:"
+                      - generic [ref=f37e3519]:
+                        - generic [ref=f37e3520]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e3521]: "#5624985"
+                    - link "Report a problem" [ref=f37e3523] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3524]: a problem
+              - row [ref=f37e3525]:
+                - cell "4/25/2016" [ref=f37e3526]
+                - cell "Price change" [ref=f37e3528]
+                - cell "$1,650,000 -8.3% $167/sqft" [ref=f37e3530]:
+                  - generic [ref=f37e3531]:
+                    - generic [ref=f37e3532]: $1,650,000
+                    - generic [ref=f37e3533]: "-8.3%"
+                  - generic [ref=f37e3534]: $167/sqft
+              - row [ref=f37e3535]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5624985 Report a problem" [ref=f37e3536]':
+                  - generic [ref=f37e3537]:
+                    - generic [ref=f37e3538]:
+                      - text: "Source:"
+                      - generic [ref=f37e3539]:
+                        - generic [ref=f37e3540]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e3541]: "#5624985"
+                    - link "Report a problem" [ref=f37e3543] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3544]: a problem
+              - row [ref=f37e3545]:
+                - cell "4/4/2016" [ref=f37e3546]
+                - cell "Listed for sale" [ref=f37e3548]
+                - cell "$1,799,900 $183/sqft" [ref=f37e3550]:
+                  - generic [ref=f37e3551]: $1,799,900
+                  - generic [ref=f37e3553]: $183/sqft
+              - row [ref=f37e3554]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5624985 Report a problem" [ref=f37e3555]':
+                  - generic [ref=f37e3556]:
+                    - generic [ref=f37e3557]:
+                      - text: "Source:"
+                      - generic [ref=f37e3558]:
+                        - generic [ref=f37e3559]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e3560]: "#5624985"
+                    - link "Report a problem" [ref=f37e3562] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3563]: a problem
+              - row [ref=f37e3564]:
+                - cell "3/12/2016" [ref=f37e3565]
+                - cell "Pending sale" [ref=f37e3567]
+                - cell "$1,799,900 $183/sqft" [ref=f37e3569]:
+                  - generic [ref=f37e3570]: $1,799,900
+                  - generic [ref=f37e3572]: $183/sqft
+              - row [ref=f37e3573]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5624985 Report a problem" [ref=f37e3574]':
+                  - generic [ref=f37e3575]:
+                    - generic [ref=f37e3576]:
+                      - text: "Source:"
+                      - generic [ref=f37e3577]:
+                        - generic [ref=f37e3578]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e3579]: "#5624985"
+                    - link "Report a problem" [ref=f37e3581] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3582]: a problem
+              - row [ref=f37e3583]:
+                - cell "12/10/2015" [ref=f37e3584]
+                - cell "Price change" [ref=f37e3586]
+                - cell "$1,799,900 -10% $183/sqft" [ref=f37e3588]:
+                  - generic [ref=f37e3589]:
+                    - generic [ref=f37e3590]: $1,799,900
+                    - generic [ref=f37e3591]: "-10%"
+                  - generic [ref=f37e3592]: $183/sqft
+              - row [ref=f37e3593]:
+                - 'cell "Source: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry #5624985 Report a problem" [ref=f37e3594]':
+                  - generic [ref=f37e3595]:
+                    - generic [ref=f37e3596]:
+                      - text: "Source:"
+                      - generic [ref=f37e3597]:
+                        - generic [ref=f37e3598]: Coldwell Banker Residential Brokerage - Buckhead West Paces Ferry
+                        - generic [ref=f37e3599]: "#5624985"
+                    - link "Report a problem" [ref=f37e3601] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3602]: a problem
+              - row [ref=f37e3603]:
+                - cell "12/9/2015" [ref=f37e3604]
+                - cell "Listing removed" [ref=f37e3606]
+                - cell "$12,000 $1/sqft" [ref=f37e3608]:
+                  - generic [ref=f37e3609]: $12,000
+                  - generic [ref=f37e3611]: $1/sqft
+              - row [ref=f37e3612]:
+                - 'cell "Source: Keller Williams - Atlanta - Perimeter North #5594896 Report a problem" [ref=f37e3613]':
+                  - generic [ref=f37e3614]:
+                    - generic [ref=f37e3615]:
+                      - text: "Source:"
+                      - generic [ref=f37e3616]:
+                        - generic [ref=f37e3617]: Keller Williams - Atlanta - Perimeter North
+                        - generic [ref=f37e3618]: "#5594896"
+                    - link "Report a problem" [ref=f37e3620] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3621]: a problem
+              - row [ref=f37e3622]:
+                - cell "11/30/2015" [ref=f37e3623]
+                - cell "Listed for rent" [ref=f37e3625]
+                - cell "$12,000 $1/sqft" [ref=f37e3627]:
+                  - generic [ref=f37e3628]: $12,000
+                  - generic [ref=f37e3630]: $1/sqft
+              - row [ref=f37e3631]:
+                - 'cell "Source: Keller Williams - Atlanta - Perimeter North #5594896 Report a problem" [ref=f37e3632]':
+                  - generic [ref=f37e3633]:
+                    - generic [ref=f37e3634]:
+                      - text: "Source:"
+                      - generic [ref=f37e3635]:
+                        - generic [ref=f37e3636]: Keller Williams - Atlanta - Perimeter North
+                        - generic [ref=f37e3637]: "#5594896"
+                    - link "Report a problem" [ref=f37e3639] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3640]: a problem
+              - row [ref=f37e3641]:
+                - cell "11/17/2015" [ref=f37e3642]
+                - cell "Listed for sale" [ref=f37e3644]
+                - cell "$1,999,000 +199899900% $203/sqft" [ref=f37e3646]:
+                  - generic [ref=f37e3647]:
+                    - generic [ref=f37e3648]: $1,999,000
+                    - generic [ref=f37e3649]: +199899900%
+                  - generic [ref=f37e3650]: $203/sqft
+              - row [ref=f37e3651]:
+                - 'cell "Source: Keller Williams - Atlanta - Perimeter North #5538382 Report a problem" [ref=f37e3652]':
+                  - generic [ref=f37e3653]:
+                    - generic [ref=f37e3654]:
+                      - text: "Source:"
+                      - generic [ref=f37e3655]:
+                        - generic [ref=f37e3656]: Keller Williams - Atlanta - Perimeter North
+                        - generic [ref=f37e3657]: "#5538382"
+                    - link "Report a problem" [ref=f37e3659] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3660]: a problem
+              - row [ref=f37e3661]:
+                - cell "9/19/2015" [ref=f37e3662]
+                - cell "Sold" [ref=f37e3664]
+                - cell "$1 -100%" [ref=f37e3666]:
+                  - generic [ref=f37e3667]:
+                    - generic [ref=f37e3668]: $1
+                    - generic [ref=f37e3669]: "-100%"
+              - row [ref=f37e3670]:
+                - 'cell "Source: Agent Provided Report a problem" [ref=f37e3671]':
+                  - generic [ref=f37e3672]:
+                    - generic [ref=f37e3673]: "Source: Agent Provided"
+                    - link "Report a problem" [ref=f37e3675] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3676]: a problem
+              - row [ref=f37e3677]:
+                - cell "5/12/2015" [ref=f37e3678]
+                - cell "Price change" [ref=f37e3680]
+                - cell "$2,599,000 +20.9% $264/sqft" [ref=f37e3682]:
+                  - generic [ref=f37e3683]:
+                    - generic [ref=f37e3684]: $2,599,000
+                    - generic [ref=f37e3685]: +20.9%
+                  - generic [ref=f37e3686]: $264/sqft
+              - row [ref=f37e3687]:
+                - 'cell "Source: KELLER WILLIAMS REALTY ATL PERIM #5538382 Report a problem" [ref=f37e3688]':
+                  - generic [ref=f37e3689]:
+                    - generic [ref=f37e3690]:
+                      - text: "Source:"
+                      - generic [ref=f37e3691]:
+                        - generic [ref=f37e3692]: KELLER WILLIAMS REALTY ATL PERIM
+                        - generic [ref=f37e3693]: "#5538382"
+                    - link "Report a problem" [ref=f37e3695] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3696]: a problem
+              - row [ref=f37e3697]:
+                - cell "3/13/2015" [ref=f37e3698]
+                - cell "Price change" [ref=f37e3700]
+                - cell "$2,150,000 -5.5% $218/sqft" [ref=f37e3702]:
+                  - generic [ref=f37e3703]:
+                    - generic [ref=f37e3704]: $2,150,000
+                    - generic [ref=f37e3705]: "-5.5%"
+                  - generic [ref=f37e3706]: $218/sqft
+              - row [ref=f37e3707]:
+                - 'cell "Source: Beacham & Company, REALTORS #5365495 Report a problem" [ref=f37e3708]':
+                  - generic [ref=f37e3709]:
+                    - generic [ref=f37e3710]:
+                      - text: "Source:"
+                      - generic [ref=f37e3711]:
+                        - generic [ref=f37e3712]: Beacham & Company, REALTORS
+                        - generic [ref=f37e3713]: "#5365495"
+                    - link "Report a problem" [ref=f37e3715] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3716]: a problem
+              - row [ref=f37e3717]:
+                - cell "11/11/2014" [ref=f37e3718]
+                - cell "Listed for sale" [ref=f37e3720]
+                - cell "$2,275,000 -15.7% $231/sqft" [ref=f37e3722]:
+                  - generic [ref=f37e3723]:
+                    - generic [ref=f37e3724]: $2,275,000
+                    - generic [ref=f37e3725]: "-15.7%"
+                  - generic [ref=f37e3726]: $231/sqft
+              - row [ref=f37e3727]:
+                - 'cell "Source: Beacham & Company, REALTORS #5365495 Report a problem" [ref=f37e3728]':
+                  - generic [ref=f37e3729]:
+                    - generic [ref=f37e3730]:
+                      - text: "Source:"
+                      - generic [ref=f37e3731]:
+                        - generic [ref=f37e3732]: Beacham & Company, REALTORS
+                        - generic [ref=f37e3733]: "#5365495"
+                    - link "Report a problem" [ref=f37e3735] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3736]: a problem
+              - row [ref=f37e3737]:
+                - cell "3/29/2014" [ref=f37e3738]
+                - cell "Listing removed" [ref=f37e3740]
+                - cell "$2,700,000 $274/sqft" [ref=f37e3742]:
+                  - generic [ref=f37e3743]: $2,700,000
+                  - generic [ref=f37e3745]: $274/sqft
+              - row [ref=f37e3746]:
+                - 'cell "Source: Pinnacle Realty GA, LLC #07191613 Report a problem" [ref=f37e3747]':
+                  - generic [ref=f37e3748]:
+                    - generic [ref=f37e3749]:
+                      - text: "Source:"
+                      - generic [ref=f37e3750]:
+                        - generic [ref=f37e3751]: Pinnacle Realty GA, LLC
+                        - generic [ref=f37e3752]: "#07191613"
+                    - link "Report a problem" [ref=f37e3754] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3755]: a problem
+              - row [ref=f37e3756]:
+                - cell "12/4/2013" [ref=f37e3757]
+                - cell "Listed for sale" [ref=f37e3759]
+                - cell "$2,700,000 +100% $274/sqft" [ref=f37e3761]:
+                  - generic [ref=f37e3762]:
+                    - generic [ref=f37e3763]: $2,700,000
+                    - generic [ref=f37e3764]: +100%
+                  - generic [ref=f37e3765]: $274/sqft
+              - row [ref=f37e3766]:
+                - 'cell "Source: Pinnacle Realty GA, LLC #07191613 Report a problem" [ref=f37e3767]':
+                  - generic [ref=f37e3768]:
+                    - generic [ref=f37e3769]:
+                      - text: "Source:"
+                      - generic [ref=f37e3770]:
+                        - generic [ref=f37e3771]: Pinnacle Realty GA, LLC
+                        - generic [ref=f37e3772]: "#07191613"
+                    - link "Report a problem" [ref=f37e3774] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3775]: a problem
+              - row [ref=f37e3776]:
+                - cell "12/9/2011" [ref=f37e3777]
+                - cell "Sold" [ref=f37e3779]
+                - cell "$1,350,000 -2.9% $137/sqft" [ref=f37e3781]:
+                  - generic [ref=f37e3782]:
+                    - generic [ref=f37e3783]: $1,350,000
+                    - generic [ref=f37e3784]: "-2.9%"
+                  - generic [ref=f37e3785]: $137/sqft
+              - row [ref=f37e3786]:
+                - 'cell "Source: Public Record Report a problem" [ref=f37e3787]':
+                  - generic [ref=f37e3788]:
+                    - generic [ref=f37e3789]:
+                      - text: "Source:"
+                      - generic [ref=f37e3790]: Public Record
+                    - link "Report a problem" [ref=f37e3793] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3794]: a problem
+              - row [ref=f37e3795]:
+                - cell "5/2/2002" [ref=f37e3796]
+                - cell "Sold" [ref=f37e3798]
+                - cell "$1,390,000 -36.7% $141/sqft" [ref=f37e3800]:
+                  - generic [ref=f37e3801]:
+                    - generic [ref=f37e3802]: $1,390,000
+                    - generic [ref=f37e3803]: "-36.7%"
+                  - generic [ref=f37e3804]: $141/sqft
+              - row [ref=f37e3805]:
+                - 'cell "Source: Public Record Report a problem" [ref=f37e3806]':
+                  - generic [ref=f37e3807]:
+                    - generic [ref=f37e3808]:
+                      - text: "Source:"
+                      - generic [ref=f37e3809]: Public Record
+                    - link "Report a problem" [ref=f37e3812] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3813]: a problem
+              - row [ref=f37e3814]:
+                - cell "2/23/1995" [ref=f37e3815]
+                - cell "Sold" [ref=f37e3817]
+                - cell "$2,195,000 $223/sqft" [ref=f37e3819]:
+                  - generic [ref=f37e3820]: $2,195,000
+                  - generic [ref=f37e3822]: $223/sqft
+              - row [ref=f37e3823]:
+                - 'cell "Source: Public Record Report a problem" [ref=f37e3824]':
+                  - generic [ref=f37e3825]:
+                    - generic [ref=f37e3826]:
+                      - text: "Source:"
+                      - generic [ref=f37e3827]: Public Record
+                    - link "Report a problem" [ref=f37e3830] [cursor=pointer]:
+                      - /url: https://www.zillow.help/article/How-do-I-report-an-issue-with-a-Zillow-listing
+                      - text: Report
+                      - generic [ref=f37e3831]: a problem
+            - rowgroup [ref=f37e2775]:
+              - row [ref=f37e3832]:
+                - cell [ref=f37e3833]:
+                  - button "Hide" [ref=f37e3834] [cursor=pointer]
+        - generic [ref=f37e2784]:
+          - separator [ref=f37e2785]
+          - heading "Public tax history" [level=2] [ref=f37e2786]
+          - generic [ref=f37e2787]:
+            - table [ref=f37e2789]:
+              - rowgroup [ref=f37e2790]:
+                - row [ref=f37e2791]:
+                  - columnheader "Year" [ref=f37e2792]
+                  - columnheader "Property taxes" [ref=f37e2793]
+                  - columnheader "Tax assessment" [ref=f37e2794]
+              - rowgroup [ref=f37e2795]:
+                - row [ref=f37e2796]:
+                  - cell "2025" [ref=f37e2797]
+                  - cell "$19,853 +14.2%" [ref=f37e2799]
+                  - cell "$643,520 +14.2%" [ref=f37e2801]
+                - row [ref=f37e2803]:
+                  - cell "2024" [ref=f37e2804]
+                  - cell "$17,380 -0.2%" [ref=f37e2806]
+                  - cell "$563,360" [ref=f37e2808]
+                - row [ref=f37e2810]:
+                  - cell "2023" [ref=f37e2811]
+                  - cell "$17,420 -0.4%" [ref=f37e2813]
+                  - cell "$563,360" [ref=f37e2815]
+                - row [ref=f37e3837]:
+                  - cell "2022" [ref=f37e3838]
+                  - cell "$17,487 +0.3%" [ref=f37e3840]
+                  - cell "$563,360 +3%" [ref=f37e3842]
+                - row [ref=f37e3844]:
+                  - cell "2021" [ref=f37e3845]
+                  - cell "$17,427 -1.1%" [ref=f37e3847]
+                  - cell "$546,960 -12.4%" [ref=f37e3849]
+                - row [ref=f37e3851]:
+                  - cell "2020" [ref=f37e3852]
+                  - cell "$17,622 +22.9%" [ref=f37e3854]
+                  - cell "$624,320 +14.5%" [ref=f37e3856]
+                - row [ref=f37e3858]:
+                  - cell "2019" [ref=f37e3859]
+                  - cell "$14,343" [ref=f37e3861]
+                  - cell "$545,400 +6.5%" [ref=f37e3863]
+                - row [ref=f37e3865]:
+                  - cell "2018" [ref=f37e3866]
+                  - cell "$14,343" [ref=f37e3868]
+                  - cell "$512,000 -1.5%" [ref=f37e3870]
+                - row [ref=f37e3872]:
+                  - cell "2017" [ref=f37e3873]
+                  - cell "$14,343 -18.7%" [ref=f37e3875]
+                  - cell "$519,880" [ref=f37e3877]
+                - row [ref=f37e3879]:
+                  - cell "2016" [ref=f37e3880]
+                  - cell "$17,631 -6.1%" [ref=f37e3882]
+                  - cell "$519,880 -5.7%" [ref=f37e3884]
+                - row [ref=f37e3886]:
+                  - cell "2015" [ref=f37e3887]
+                  - cell "$18,767 +4.4%" [ref=f37e3889]
+                  - cell "$551,440 +8.5%" [ref=f37e3891]
+                - row [ref=f37e3893]:
+                  - cell "2014" [ref=f37e3894]
+                  - cell "$17,979 +4.5%" [ref=f37e3896]
+                  - cell "$508,120" [ref=f37e3898]
+                - row [ref=f37e3900]:
+                  - cell "2013" [ref=f37e3901]
+                  - cell "$17,207 +2.1%" [ref=f37e3903]
+                  - cell "$508,120" [ref=f37e3905]
+                - row [ref=f37e3907]:
+                  - cell "2012" [ref=f37e3908]
+                  - cell "$16,851" [ref=f37e3910]
+                  - cell "$508,120 -30.5%" [ref=f37e3912]
+                - row [ref=f37e3914]:
+                  - cell "2011" [ref=f37e3915]
+                  - cell "--" [ref=f37e3917]
+                  - cell "$730,880 -6.9%" [ref=f37e3919]
+                - row [ref=f37e3921]:
+                  - cell "2010" [ref=f37e3922]
+                  - cell "$22,158" [ref=f37e3924]
+                  - cell "$784,800 -5.7%" [ref=f37e3926]
+                - row [ref=f37e3928]:
+                  - cell "2009" [ref=f37e3929]
+                  - cell "--" [ref=f37e3931]
+                  - cell "$832,120" [ref=f37e3933]
+                - row [ref=f37e3935]:
+                  - cell "2008" [ref=f37e3936]
+                  - cell "--" [ref=f37e3938]
+                  - cell "$832,120 +28.8%" [ref=f37e3940]
+                - row [ref=f37e3942]:
+                  - cell "2007" [ref=f37e3943]
+                  - cell "$21,029" [ref=f37e3945]
+                  - cell "$646,000" [ref=f37e3947]
+              - rowgroup [ref=f37e2817]:
+                - row [ref=f37e3949]:
+                  - cell [ref=f37e3950]:
+                    - button "Hide" [active] [ref=f37e3951] [cursor=pointer]
+            - generic [ref=f37e2826]:
+              - text: Find assessor info on the
+              - link "county website" [ref=f37e2827] [cursor=pointer]:
+                - /url: /county-assessor-redirect-page?COUNTY_ID=13121&FORCE_GENERIC=false&PARCEL_NUM=17007800020140
+        - generic [ref=f37e2829]:
+          - separator [ref=f37e2830]
+          - generic [ref=f37e2831]:
+            - 'heading "Neighborhood: Huntcliff" [level=2] [ref=f37e2832]'
+            - generic [ref=f37e2833]:
+              - button [ref=f37e2834] [cursor=pointer]
+              - generic [ref=f37e2838]:
+                - group "zoom buttons" [ref=f37e2840]:
+                  - button "zoom in" [ref=f37e2841] [cursor=pointer]
+                  - button "zoom out" [ref=f37e2844] [cursor=pointer]
+                - group "Map view toggle buttons" [ref=f37e2848]:
+                  - button "Lot lines" [pressed] [ref=f37e2849] [cursor=pointer]
+                  - button "Road" [ref=f37e2853] [cursor=pointer]
+                  - button "Satellite" [ref=f37e2858] [cursor=pointer]
+                - button "neighborhood-street-view-tile" [ref=f37e2862]:
+                  - button "Open street view dialog" [ref=f37e2863] [cursor=pointer]:
+                    - generic [ref=f37e2865]: Street view
+                - generic [ref=f37e2870]:
+                  - generic:
+                    - button "Keyboard shortcuts"
+                  - region "Map" [ref=f37e3954]
+                  - generic [ref=f37e3955]:
+                    - generic [ref=f37e3981]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic [ref=f37e3983] [cursor=pointer]
+                            - generic [ref=f37e3987] [cursor=pointer]
+                            - generic [ref=f37e3991] [cursor=pointer]
+                            - generic [ref=f37e3995] [cursor=pointer]
+                            - generic [ref=f37e3999] [cursor=pointer]
+                            - generic [ref=f37e4003] [cursor=pointer]
+                            - generic [ref=f37e4007] [cursor=pointer]
+                            - generic [ref=f37e4011] [cursor=pointer]
+                            - generic [ref=f37e4015] [cursor=pointer]
+                            - generic [ref=f37e4019] [cursor=pointer]
+                            - generic [ref=f37e4023] [cursor=pointer]
+                            - generic [ref=f37e4027] [cursor=pointer]
+                            - generic [ref=f37e4031] [cursor=pointer]
+                            - generic [ref=f37e4035] [cursor=pointer]
+                            - generic [ref=f37e4039] [cursor=pointer]
+                            - generic [ref=f37e4043] [cursor=pointer]
+                            - generic [ref=f37e4047] [cursor=pointer]
+                            - generic [ref=f37e4051] [cursor=pointer]
+                            - generic [ref=f37e4055] [cursor=pointer]
+                            - generic [ref=f37e4059] [cursor=pointer]
+                            - generic [ref=f37e4063] [cursor=pointer]
+                            - generic [ref=f37e4067] [cursor=pointer]
+                            - generic [ref=f37e4071] [cursor=pointer]
+                            - generic [ref=f37e4075] [cursor=pointer]
+                            - generic [ref=f37e4079] [cursor=pointer]
+                            - generic [ref=f37e4083] [cursor=pointer]
+                            - generic [ref=f37e4087] [cursor=pointer]
+                            - generic [ref=f37e4091] [cursor=pointer]
+                            - generic [ref=f37e4095] [cursor=pointer]
+                            - generic [ref=f37e4099] [cursor=pointer]
+                            - generic [ref=f37e4103] [cursor=pointer]
+                            - generic [ref=f37e4107] [cursor=pointer]
+                            - generic [ref=f37e4111] [cursor=pointer]
+                            - generic [ref=f37e4115] [cursor=pointer]
+                            - generic [ref=f37e4119] [cursor=pointer]
+                            - generic [ref=f37e4123] [cursor=pointer]
+                            - generic [ref=f37e4127] [cursor=pointer]
+                            - generic [ref=f37e4131] [cursor=pointer]
+                            - generic [ref=f37e4135] [cursor=pointer]
+                            - generic [ref=f37e4139] [cursor=pointer]
+                            - generic [ref=f37e4143] [cursor=pointer]
+                            - generic [ref=f37e4147] [cursor=pointer]
+                            - generic [ref=f37e4151] [cursor=pointer]
+                            - generic [ref=f37e4155] [cursor=pointer]
+                            - generic [ref=f37e4159] [cursor=pointer]
+                            - generic [ref=f37e4163] [cursor=pointer]
+                            - generic [ref=f37e4167] [cursor=pointer]
+                            - generic [ref=f37e4171] [cursor=pointer]
+                            - generic [ref=f37e4175] [cursor=pointer]
+                            - generic [ref=f37e4179] [cursor=pointer]
+                            - generic [ref=f37e4183] [cursor=pointer]
+                            - generic [ref=f37e4187] [cursor=pointer]
+                            - generic [ref=f37e4191] [cursor=pointer]
+                            - generic [ref=f37e4195] [cursor=pointer]
+                            - generic [ref=f37e4199] [cursor=pointer]
+                            - generic [ref=f37e4203] [cursor=pointer]
+                            - generic [ref=f37e4207] [cursor=pointer]
+                            - generic [ref=f37e4211] [cursor=pointer]
+                            - generic [ref=f37e4215] [cursor=pointer]
+                            - generic [ref=f37e4219] [cursor=pointer]
+                            - generic [ref=f37e4223] [cursor=pointer]
+                            - generic [ref=f37e4227] [cursor=pointer]
+                            - generic [ref=f37e4231] [cursor=pointer]
+                            - generic [ref=f37e4235] [cursor=pointer]
+                            - generic [ref=f37e4239] [cursor=pointer]
+                            - generic [ref=f37e4243] [cursor=pointer]
+                            - generic [ref=f37e4247] [cursor=pointer]
+                            - generic [ref=f37e4251] [cursor=pointer]
+                            - generic [ref=f37e4255] [cursor=pointer]
+                            - generic [ref=f37e4259] [cursor=pointer]
+                            - generic [ref=f37e4263] [cursor=pointer]
+                            - generic [ref=f37e4267] [cursor=pointer]
+                            - generic [ref=f37e4271] [cursor=pointer]
+                            - generic [ref=f37e4275] [cursor=pointer]
+                            - generic [ref=f37e4279] [cursor=pointer]
+                            - generic [ref=f37e4283] [cursor=pointer]
+                            - generic [ref=f37e4287] [cursor=pointer]
+                            - generic [ref=f37e4291] [cursor=pointer]
+                            - generic [ref=f37e4295] [cursor=pointer]
+                            - generic [ref=f37e4299] [cursor=pointer]
+                            - generic [ref=f37e4303] [cursor=pointer]
+                            - generic [ref=f37e4307] [cursor=pointer]
+                            - generic [ref=f37e4311] [cursor=pointer]
+                            - generic [ref=f37e4315] [cursor=pointer]
+                            - generic [ref=f37e4319] [cursor=pointer]
+                            - generic [ref=f37e4323] [cursor=pointer]
+                            - generic [ref=f37e4327] [cursor=pointer]
+                            - generic [ref=f37e4331] [cursor=pointer]
+                            - generic [ref=f37e4335] [cursor=pointer]
+                            - generic [ref=f37e4339] [cursor=pointer]
+                            - generic [ref=f37e4343] [cursor=pointer]
+                            - generic [ref=f37e4347] [cursor=pointer]
+                            - generic [ref=f37e4351] [cursor=pointer]
+                            - generic [ref=f37e4355] [cursor=pointer]
+                            - generic [ref=f37e4359] [cursor=pointer]
+                            - generic [ref=f37e4363] [cursor=pointer]
+                            - generic [ref=f37e4367] [cursor=pointer]
+                            - generic [ref=f37e4371] [cursor=pointer]
+                            - generic [ref=f37e4375] [cursor=pointer]
+                            - generic [ref=f37e4379] [cursor=pointer]
+                            - generic [ref=f37e4383] [cursor=pointer]
+                            - generic [ref=f37e4387] [cursor=pointer]
+                            - generic [ref=f37e4391] [cursor=pointer]
+                            - generic [ref=f37e4395] [cursor=pointer]
+                            - generic [ref=f37e4399] [cursor=pointer]
+                            - generic [ref=f37e4403] [cursor=pointer]
+                            - generic [ref=f37e4407] [cursor=pointer]
+                            - generic [ref=f37e4411] [cursor=pointer]
+                            - generic [ref=f37e4415] [cursor=pointer]
+                            - generic [ref=f37e4419] [cursor=pointer]
+                            - generic [ref=f37e4423] [cursor=pointer]
+                            - generic [ref=f37e4427] [cursor=pointer]
+                            - generic [ref=f37e4431] [cursor=pointer]
+                            - generic [ref=f37e4435] [cursor=pointer]
+                            - generic [ref=f37e4439] [cursor=pointer]
+                            - generic [ref=f37e4443] [cursor=pointer]
+                            - generic [ref=f37e4447] [cursor=pointer]
+                            - generic [ref=f37e4451] [cursor=pointer]
+                            - generic [ref=f37e4455] [cursor=pointer]
+                            - generic [ref=f37e4459] [cursor=pointer]
+                            - generic [ref=f37e4463] [cursor=pointer]
+                            - generic [ref=f37e4467] [cursor=pointer]
+                            - generic [ref=f37e4471] [cursor=pointer]
+                            - generic [ref=f37e4475] [cursor=pointer]
+                            - generic [ref=f37e4479] [cursor=pointer]
+                            - generic [ref=f37e4483] [cursor=pointer]
+                            - generic [ref=f37e4487] [cursor=pointer]
+                            - generic [ref=f37e4491] [cursor=pointer]
+                            - generic [ref=f37e4495] [cursor=pointer]
+                            - generic [ref=f37e4499] [cursor=pointer]
+                            - generic [ref=f37e4503] [cursor=pointer]
+                            - generic [ref=f37e4507] [cursor=pointer]
+                            - generic [ref=f37e4511] [cursor=pointer]
+                            - generic [ref=f37e4515] [cursor=pointer]
+                            - generic [ref=f37e4519] [cursor=pointer]
+                            - generic [ref=f37e4523] [cursor=pointer]
+                            - generic [ref=f37e4527] [cursor=pointer]
+                            - generic [ref=f37e4531] [cursor=pointer]
+                            - generic [ref=f37e4535] [cursor=pointer]
+                            - generic [ref=f37e4539] [cursor=pointer]
+                            - generic [ref=f37e4543] [cursor=pointer]
+                            - generic [ref=f37e4547] [cursor=pointer]
+                            - generic [ref=f37e4551] [cursor=pointer]
+                            - generic [ref=f37e4555] [cursor=pointer]
+                            - generic [ref=f37e4559] [cursor=pointer]
+                            - generic [ref=f37e4563] [cursor=pointer]
+                            - generic [ref=f37e4567] [cursor=pointer]
+                            - generic [ref=f37e4571] [cursor=pointer]
+                            - generic [ref=f37e4575] [cursor=pointer]
+                            - generic [ref=f37e4579] [cursor=pointer]
+                            - generic [ref=f37e4583] [cursor=pointer]
+                            - generic [ref=f37e4587] [cursor=pointer]
+                            - generic [ref=f37e4591] [cursor=pointer]
+                            - generic [ref=f37e4595] [cursor=pointer]
+                            - generic [ref=f37e4599] [cursor=pointer]
+                            - generic [ref=f37e4603] [cursor=pointer]
+                            - generic [ref=f37e4607] [cursor=pointer]
+                            - generic [ref=f37e4611] [cursor=pointer]
+                            - generic [ref=f37e4615] [cursor=pointer]
+                            - generic [ref=f37e4619] [cursor=pointer]
+                            - generic [ref=f37e4623] [cursor=pointer]
+                            - generic [ref=f37e4627] [cursor=pointer]
+                            - generic [ref=f37e4631] [cursor=pointer]
+                            - generic [ref=f37e4635] [cursor=pointer]
+                            - generic [ref=f37e4639] [cursor=pointer]
+                            - generic [ref=f37e4643] [cursor=pointer]
+                            - generic [ref=f37e4647] [cursor=pointer]
+                            - generic [ref=f37e4651] [cursor=pointer]
+                            - generic [ref=f37e4655] [cursor=pointer]
+                            - generic [ref=f37e4659] [cursor=pointer]
+                            - generic [ref=f37e4663] [cursor=pointer]
+                            - generic [ref=f37e4667] [cursor=pointer]
+                            - generic [ref=f37e4671] [cursor=pointer]
+                            - generic [ref=f37e4675] [cursor=pointer]
+                            - generic [ref=f37e4679] [cursor=pointer]
+                            - generic [ref=f37e4683] [cursor=pointer]
+                            - generic [ref=f37e4687] [cursor=pointer]
+                            - generic [ref=f37e4691] [cursor=pointer]
+                            - generic [ref=f37e4695] [cursor=pointer]
+                            - generic [ref=f37e4699] [cursor=pointer]
+                            - generic [ref=f37e4703] [cursor=pointer]
+                            - generic [ref=f37e4707] [cursor=pointer]
+                            - generic [ref=f37e4711] [cursor=pointer]
+                            - generic [ref=f37e4715] [cursor=pointer]
+                            - generic [ref=f37e4719] [cursor=pointer]
+                            - generic [ref=f37e4723] [cursor=pointer]
+                            - generic [ref=f37e4727] [cursor=pointer]
+                            - generic [ref=f37e4731] [cursor=pointer]
+                            - generic [ref=f37e4735] [cursor=pointer]
+                            - generic [ref=f37e4739] [cursor=pointer]
+                            - generic [ref=f37e4743] [cursor=pointer]
+                            - generic [ref=f37e4747] [cursor=pointer]
+                            - generic [ref=f37e4751] [cursor=pointer]
+                            - generic [ref=f37e4755] [cursor=pointer]
+                            - generic [ref=f37e4759] [cursor=pointer]
+                            - generic [ref=f37e4763] [cursor=pointer]
+                            - generic [ref=f37e4767] [cursor=pointer]
+                            - generic [ref=f37e4771] [cursor=pointer]
+                            - generic [ref=f37e4775] [cursor=pointer]
+                            - generic [ref=f37e4779] [cursor=pointer]
+                            - generic [ref=f37e4783] [cursor=pointer]
+                            - generic [ref=f37e4787] [cursor=pointer]
+                            - generic [ref=f37e4791] [cursor=pointer]
+                            - generic [ref=f37e4795] [cursor=pointer]
+                            - generic [ref=f37e4799] [cursor=pointer]
+                            - generic [ref=f37e4803] [cursor=pointer]
+                            - generic [ref=f37e4807] [cursor=pointer]
+                            - generic [ref=f37e4811] [cursor=pointer]
+                            - generic [ref=f37e4815] [cursor=pointer]
+                            - generic [ref=f37e4819] [cursor=pointer]
+                            - generic [ref=f37e4823] [cursor=pointer]
+                            - generic [ref=f37e4827] [cursor=pointer]
+                            - generic [ref=f37e4831] [cursor=pointer]
+                            - generic [ref=f37e4835] [cursor=pointer]
+                            - generic [ref=f37e4839] [cursor=pointer]
+                            - generic [ref=f37e4843] [cursor=pointer]
+                            - generic [ref=f37e4847] [cursor=pointer]
+                            - generic [ref=f37e4851] [cursor=pointer]
+                            - generic [ref=f37e4855] [cursor=pointer]
+                            - generic [ref=f37e4859] [cursor=pointer]
+                            - generic [ref=f37e4863] [cursor=pointer]
+                            - generic [ref=f37e4867] [cursor=pointer]
+                            - generic [ref=f37e4871] [cursor=pointer]
+                            - generic [ref=f37e4875] [cursor=pointer]
+                            - generic [ref=f37e4879] [cursor=pointer]
+                            - generic [ref=f37e4883] [cursor=pointer]
+                            - generic [ref=f37e4887] [cursor=pointer]
+                            - generic [ref=f37e4891] [cursor=pointer]
+                            - generic [ref=f37e4895] [cursor=pointer]
+                            - generic [ref=f37e4899] [cursor=pointer]
+                            - generic [ref=f37e4903] [cursor=pointer]
+                            - generic [ref=f37e4907] [cursor=pointer]
+                            - generic [ref=f37e4911] [cursor=pointer]
+                            - generic [ref=f37e4915] [cursor=pointer]
+                            - generic [ref=f37e4919] [cursor=pointer]
+                            - generic [ref=f37e4923] [cursor=pointer]
+                            - generic [ref=f37e4927] [cursor=pointer]
+                            - generic [ref=f37e4931] [cursor=pointer]
+                            - generic [ref=f37e4935] [cursor=pointer]
+                            - generic [ref=f37e4939] [cursor=pointer]
+                            - generic [ref=f37e4943] [cursor=pointer]
+                            - generic [ref=f37e4947] [cursor=pointer]
+                            - generic [ref=f37e4951] [cursor=pointer]
+                            - generic [ref=f37e4955] [cursor=pointer]
+                            - generic [ref=f37e4959] [cursor=pointer]
+                            - generic [ref=f37e4963] [cursor=pointer]
+                            - generic [ref=f37e4967] [cursor=pointer]
+                            - generic [ref=f37e4971] [cursor=pointer]
+                            - generic [ref=f37e4975] [cursor=pointer]
+                            - generic [ref=f37e4979] [cursor=pointer]
+                            - generic [ref=f37e4983] [cursor=pointer]
+                            - generic [ref=f37e4987] [cursor=pointer]
+                            - generic [ref=f37e4991] [cursor=pointer]
+                            - generic [ref=f37e4995] [cursor=pointer]
+                            - generic [ref=f37e4999] [cursor=pointer]
+                            - generic [ref=f37e5003] [cursor=pointer]
+                            - generic [ref=f37e5007] [cursor=pointer]
+                            - generic [ref=f37e5011] [cursor=pointer]
+                            - generic [ref=f37e5015] [cursor=pointer]
+                            - generic [ref=f37e5019] [cursor=pointer]
+                            - generic [ref=f37e5023] [cursor=pointer]
+                            - generic [ref=f37e5027] [cursor=pointer]
+                            - generic [ref=f37e5031] [cursor=pointer]
+                            - generic [ref=f37e5035] [cursor=pointer]
+                            - generic [ref=f37e5039] [cursor=pointer]
+                            - generic [ref=f37e5043] [cursor=pointer]
+                            - generic [ref=f37e5047] [cursor=pointer]
+                            - generic [ref=f37e5051] [cursor=pointer]
+                            - generic [ref=f37e5055] [cursor=pointer]
+                            - generic [ref=f37e5059] [cursor=pointer]
+                            - generic [ref=f37e5063] [cursor=pointer]
+                            - generic [ref=f37e5067] [cursor=pointer]
+                            - generic [ref=f37e5071] [cursor=pointer]
+                            - generic [ref=f37e5075] [cursor=pointer]
+                            - generic [ref=f37e5079] [cursor=pointer]
+                            - generic [ref=f37e5083] [cursor=pointer]
+                            - generic [ref=f37e5087] [cursor=pointer]
+                            - generic [ref=f37e5091] [cursor=pointer]
+                            - generic [ref=f37e5095] [cursor=pointer]
+                            - generic [ref=f37e5099] [cursor=pointer]
+                            - generic [ref=f37e5103] [cursor=pointer]
+                            - generic [ref=f37e5107] [cursor=pointer]
+                            - generic [ref=f37e5111] [cursor=pointer]
+                            - generic [ref=f37e5115] [cursor=pointer]
+                            - generic [ref=f37e5119] [cursor=pointer]
+                            - generic [ref=f37e5123] [cursor=pointer]
+                            - generic [ref=f37e5127] [cursor=pointer]
+                            - generic [ref=f37e5131] [cursor=pointer]
+                            - generic [ref=f37e5135] [cursor=pointer]
+                            - generic [ref=f37e5139] [cursor=pointer]
+                            - generic [ref=f37e5143] [cursor=pointer]
+                            - generic [ref=f37e5147] [cursor=pointer]
+                            - generic [ref=f37e5151] [cursor=pointer]
+                            - generic [ref=f37e5155] [cursor=pointer]
+                            - generic [ref=f37e5159] [cursor=pointer]
+                            - generic [ref=f37e5163] [cursor=pointer]
+                            - generic [ref=f37e5167] [cursor=pointer]
+                            - generic [ref=f37e5171] [cursor=pointer]
+                            - generic [ref=f37e5175] [cursor=pointer]
+                            - generic [ref=f37e5179] [cursor=pointer]
+                            - generic [ref=f37e5183] [cursor=pointer]
+                            - generic [ref=f37e5187] [cursor=pointer]
+                            - generic [ref=f37e5191] [cursor=pointer]
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic [ref=f37e5195] [cursor=pointer]
+                                - generic [ref=f37e5196] [cursor=pointer]
+                                - generic [ref=f37e5197] [cursor=pointer]
+                                - generic [ref=f37e5198] [cursor=pointer]
+                                - generic [ref=f37e5199] [cursor=pointer]
+                                - generic [ref=f37e5200] [cursor=pointer]
+                                - generic [ref=f37e5201] [cursor=pointer]
+                                - link "$1.1M $1.1M" [ref=f37e5203] [cursor=pointer]:
+                                  - generic: $1.1M
+                                  - generic [ref=f37e5205]: $1.1M
+                                - link "$765K $765K" [ref=f37e5207] [cursor=pointer]:
+                                  - generic: $765K
+                                  - generic [ref=f37e5209]: $765K
+                                - generic [ref=f37e5210] [cursor=pointer]
+                    - iframe [aria-hidden] [ref=f37e5211]:
+                      - /baseURI: https://www.zillow.com/homedetails/200-Cliff-Overlook-Sandy-Springs-GA-30350/35938135_zpid/
+                    - link "Open this area in Google Maps (opens a new window)" [ref=f37e5213] [cursor=pointer]:
+                      - /url: https://maps.google.com/maps?ll=33.978935,-84.3715&z=18&t=h&hl=en-US&gl=US&mapclient=apiv3
+                      - img "Google" [ref=f37e5215]
+                    - generic [ref=f37e5216]:
+                      - button "Keyboard shortcuts" [ref=f37e5222] [cursor=pointer]
+                      - generic [ref=f37e5223]: Map data ©2026 Google Imagery ©2026 Airbus, Maxar Technologies, Vexcel Imaging US, Inc.
+                      - link "Terms (opens in new tab)" [ref=f37e5232] [cursor=pointer]:
+                        - /url: https://www.google.com/intl/en-US_US/help/terms_maps.html
+                        - text: Terms
+                      - link "Report a map error (opens in new tab)" [ref=f37e5237] [cursor=pointer]:
+                        - /url: https://www.google.com/maps/@33.978935,-84.3715,18z/data=!3m1!1e3!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3
+                        - text: Report a map error
+        - generic [ref=f37e2872]:
+          - separator [ref=f37e2873]
+          - heading "Getting around" [level=2] [ref=f37e2874]
+          - generic [ref=f37e2875]:
+            - generic [ref=f37e2881]:
+              - button [ref=f37e2882] [cursor=pointer]:
+                - generic [ref=f37e2883]:
+                  - text: Walk Score
+                  - superscript [ref=f37e2884]: ®
+              - generic [ref=f37e2885]:
+                - link "2" [ref=f37e2886] [cursor=pointer]:
+                  - /url: https://www.walkscore.com/score/loc/lat=33.978935/lng=-84.3715/?utm_source=zillow2.com&utm_medium=ws_api&utm_campaign=ws_api
+                - text: / 100
+              - generic [ref=f37e2888]: Car-Dependent
+            - generic [ref=f37e2895]:
+              - button [ref=f37e2896] [cursor=pointer]:
+                - generic [ref=f37e2897]:
+                  - text: Transit Score
+                  - superscript [ref=f37e2898]: ®
+              - generic [ref=f37e2899]:
+                - link "14" [ref=f37e2900] [cursor=pointer]:
+                  - /url: https://www.walkscore.com/score/loc/lat=33.9789/lng=-84.3715/?utm_source=zillow2.com&utm_medium=ts_api&utm_campaign=ts_api
+                - text: / 100
+              - generic [ref=f37e2902]: Minimal Transit
+            - generic [ref=f37e2908]:
+              - button [ref=f37e2909] [cursor=pointer]:
+                - generic [ref=f37e2910]:
+                  - text: Bike Score
+                  - superscript [ref=f37e2911]: ®
+              - generic [ref=f37e2912]:
+                - link "1" [ref=f37e2913] [cursor=pointer]:
+                  - /url: https://www.walkscore.com/score/loc/lat=33.978935/lng=-84.3715/?utm_source=zillow2.com&utm_medium=ws_api&utm_campaign=ws_api
+                - text: / 100
+              - generic [ref=f37e2915]: Somewhat Bikeable
+        - generic [ref=f37e2917]:
+          - separator [ref=f37e2918]
+          - button "Skip carousel"
+          - generic [ref=f37e2920]:
+            - generic [ref=f37e2921]:
+              - heading "Nearby homes" [level=2] [ref=f37e2923]
+              - generic [ref=f37e2924]:
+                - button "Previous" [disabled] [ref=f37e2925]:
+                  - generic [ref=f37e2926]: Previous items
+                - button "Next" [ref=f37e2929] [cursor=pointer]:
+                  - generic [ref=f37e2930]: Next items
+            - list [ref=f37e2933]:
+              - listitem [ref=f37e2934]:
+                - link [ref=f37e2935] [cursor=pointer]:
+                  - /url: "/homedetails/200-Cliff-Overlook-Atlanta-GA-30350/2107588660_zpid/"
+                  - group "200 Cliff Overlook, Atlanta, GA 30350" [ref=f37e2938]:
+                    - generic [ref=f37e2939]:
+                      - generic [ref=f37e2940]: $2,081,300
+                      - generic [ref=f37e2945]:
+                        - generic [ref=f37e2946]:
+                          - generic [ref=f37e2947]: "5"
+                          - text: bd
+                        - separator [ref=f37e2949]
+                        - generic [ref=f37e2950]:
+                          - generic [ref=f37e2951]: "9"
+                          - text: ba
+                        - separator [ref=f37e2953]
+                        - generic [ref=f37e2954]:
+                          - generic [ref=f37e2955]: 7.1k
+                          - text: sqft
+                      - generic [ref=f37e2957]: 200 Cliff Overlook, Atlanta, GA 30350
+                      - generic [ref=f37e2959]: Off Market
+                    - generic [ref=f37e2963]:
+                      - button "Save" [ref=f37e2965]
+                      - img "200 Cliff Overlook, Atlanta, GA 30350" [ref=f37e2972]
+              - listitem [ref=f37e2973]:
+                - link [ref=f37e2974] [cursor=pointer]:
+                  - /url: "/homedetails/205-Cliff-Overlook-Sandy-Springs-GA-30350/35938136_zpid/"
+                  - group "205 Cliff Overlook, Sandy Springs, GA 30350" [ref=f37e2977]:
+                    - generic [ref=f37e2978]:
+                      - generic [ref=f37e2979]: $1,456,000
+                      - generic [ref=f37e2984]:
+                        - generic [ref=f37e2985]:
+                          - generic [ref=f37e2986]: "7"
+                          - text: bd
+                        - separator [ref=f37e2988]
+                        - generic [ref=f37e2989]:
+                          - generic [ref=f37e2990]: "7"
+                          - text: ba
+                        - separator [ref=f37e2992]
+                        - generic [ref=f37e2993]:
+                          - generic [ref=f37e2994]: 7k
+                          - text: sqft
+                      - generic [ref=f37e2996]: 205 Cliff Overlook, Sandy Springs, GA 30350
+                      - generic [ref=f37e2998]: Off Market
+                    - generic [ref=f37e3002]:
+                      - button "Save" [ref=f37e3004]
+                      - img "205 Cliff Overlook, Sandy Springs, GA 30350" [ref=f37e3011]
+              - listitem [ref=f37e3012]:
+                - link [ref=f37e3013] [cursor=pointer]:
+                  - /url: "/homedetails/8205-Landing-S-Sandy-Springs-GA-30350/35938138_zpid/"
+                  - group "8205 Landing S, Sandy Springs, GA 30350" [ref=f37e3016]:
+                    - generic [ref=f37e3017]:
+                      - generic [ref=f37e3018]: $840,300
+                      - generic [ref=f37e3023]:
+                        - generic [ref=f37e3024]:
+                          - generic [ref=f37e3025]: "4"
+                          - text: bd
+                        - separator [ref=f37e3027]
+                        - generic [ref=f37e3028]:
+                          - generic [ref=f37e3029]: "4"
+                          - text: ba
+                        - separator [ref=f37e3031]
+                        - generic [ref=f37e3032]:
+                          - generic [ref=f37e3033]: 3.5k
+                          - text: sqft
+                      - generic [ref=f37e3035]: 8205 Landing S, Sandy Springs, GA 30350
+                      - generic [ref=f37e3037]: Off Market
+                    - generic [ref=f37e3041]:
+                      - button "Save" [ref=f37e3043]
+                      - img "8205 Landing S, Sandy Springs, GA 30350" [ref=f37e3050]
+              - listitem [ref=f37e3051]:
+                - link [ref=f37e3052] [cursor=pointer]:
+                  - /url: "/homedetails/8195-Landing-South-NE-Sandy-Springs-GA-30350/35938139_zpid/"
+                  - group "8195 Landing South NE, Sandy Springs, GA 30350" [ref=f37e3055]:
+                    - generic [ref=f37e3056]:
+                      - generic [ref=f37e3057]: $1,154,900
+                      - generic [ref=f37e3062]:
+                        - generic [ref=f37e3063]:
+                          - generic [ref=f37e3064]: "5"
+                          - text: bd
+                        - separator [ref=f37e3066]
+                        - generic [ref=f37e3067]:
+                          - generic [ref=f37e3068]: "4"
+                          - text: ba
+                        - separator [ref=f37e3070]
+                        - generic [ref=f37e3071]:
+                          - generic [ref=f37e3072]: 4k
+                          - text: sqft
+                      - generic [ref=f37e3074]: 8195 Landing South NE, Sandy Springs, GA 30350
+                      - generic [ref=f37e3076]: Off Market
+                    - generic [ref=f37e3080]:
+                      - button "Save" [ref=f37e3082]
+                      - img "8195 Landing South NE, Sandy Springs, GA 30350" [ref=f37e3089]
+              - listitem [ref=f37e3090]:
+                - link [ref=f37e3091] [cursor=pointer]:
+                  - /url: "/homedetails/8200-Landing-S-Sandy-Springs-GA-30350/35938142_zpid/"
+                  - group "8200 Landing S, Sandy Springs, GA 30350" [ref=f37e3094]:
+                    - generic [ref=f37e3095]:
+                      - generic [ref=f37e3096]: $765,000
+                      - generic [ref=f37e3101]:
+                        - generic [ref=f37e3102]:
+                          - generic [ref=f37e3103]: "5"
+                          - text: bd
+                        - separator [ref=f37e3105]
+                        - generic [ref=f37e3106]:
+                          - generic [ref=f37e3107]: "3"
+                          - text: ba
+                        - separator [ref=f37e3109]
+                        - generic [ref=f37e3110]:
+                          - generic [ref=f37e3111]: 5.3k
+                          - text: sqft
+                      - generic [ref=f37e3113]: 8200 Landing S, Sandy Springs, GA 30350
+                      - generic [ref=f37e3115]: Sold
+                    - generic [ref=f37e3119]:
+                      - button "Save" [ref=f37e3121]
+                      - img "8200 Landing S, Sandy Springs, GA 30350" [ref=f37e3128]
+              - listitem [ref=f37e3129]:
+                - link [ref=f37e3130] [cursor=pointer]:
+                  - /url: "/homedetails/8225-Landing-S-Sandy-Springs-GA-30350/35938137_zpid/"
+                  - group "8225 Landing S, Sandy Springs, GA 30350" [ref=f37e3133]:
+                    - generic [ref=f37e3134]:
+                      - generic [ref=f37e3135]: $1,097,800
+                      - generic [ref=f37e3140]:
+                        - generic [ref=f37e3141]:
+                          - generic [ref=f37e3142]: "3"
+                          - text: bd
+                        - separator [ref=f37e3144]
+                        - generic [ref=f37e3145]:
+                          - generic [ref=f37e3146]: "3"
+                          - text: ba
+                        - separator [ref=f37e3148]
+                        - generic [ref=f37e3149]:
+                          - generic [ref=f37e3150]: 3.8k
+                          - text: sqft
+                      - generic [ref=f37e3152]: 8225 Landing S, Sandy Springs, GA 30350
+                      - generic [ref=f37e3154]: Off Market
+                    - generic [ref=f37e3158]:
+                      - button "Save" [ref=f37e3160]
+                      - img "8225 Landing S, Sandy Springs, GA 30350" [ref=f37e3167]
+              - listitem [ref=f37e3168]:
+                - link [ref=f37e3169] [cursor=pointer]:
+                  - /url: "/homedetails/8235-Landing-S-Sandy-Springs-GA-30350/35938130_zpid/"
+                  - group "8235 Landing S, Sandy Springs, GA 30350" [ref=f37e3172]:
+                    - generic [ref=f37e3173]:
+                      - generic [ref=f37e3174]: $1,135,000
+                      - generic [ref=f37e3179]:
+                        - generic [ref=f37e3180]:
+                          - generic [ref=f37e3181]: "5"
+                          - text: bd
+                        - separator [ref=f37e3183]
+                        - generic [ref=f37e3184]:
+                          - generic [ref=f37e3185]: "7"
+                          - text: ba
+                        - separator [ref=f37e3187]
+                        - generic [ref=f37e3188]:
+                          - generic [ref=f37e3189]: 7.6k
+                          - text: sqft
+                      - generic [ref=f37e3191]: 8235 Landing S, Sandy Springs, GA 30350
+                      - generic [ref=f37e3193]: Sold
+                    - generic [ref=f37e3197]:
+                      - button "Save" [ref=f37e3199]
+                      - img "No image available for this property" [ref=f37e3206]
+              - listitem [ref=f37e3208]:
+                - link [ref=f37e3209] [cursor=pointer]:
+                  - /url: "/homedetails/9661-Huntcliff-Trce-Sandy-Springs-GA-30350/35938131_zpid/"
+                  - group "9661 Huntcliff Trce, Sandy Springs, GA 30350" [ref=f37e3212]:
+                    - generic [ref=f37e3213]:
+                      - generic [ref=f37e3214]: $1,199,000
+                      - generic [ref=f37e3219]:
+                        - generic [ref=f37e3220]:
+                          - generic [ref=f37e3221]: "5"
+                          - text: bd
+                        - separator [ref=f37e3223]
+                        - generic [ref=f37e3224]:
+                          - generic [ref=f37e3225]: "5"
+                          - text: ba
+                        - separator [ref=f37e3227]
+                        - generic [ref=f37e3228]:
+                          - generic [ref=f37e3229]: 6.7k
+                          - text: sqft
+                      - generic [ref=f37e3231]: 9661 Huntcliff Trce, Sandy Springs, GA 30350
+                      - generic [ref=f37e3233]: Off Market
+                    - generic [ref=f37e3237]:
+                      - button "Save" [ref=f37e3239]
+                      - img "No image available for this property" [ref=f37e3246]
+          - button "Skip carousel"
+        - generic [ref=f37e3249]:
+          - separator [ref=f37e3250]
+          - heading "Nearby schools" [level=2] [ref=f37e3251]
+          - generic [ref=f37e3253]:
+            - button [ref=f37e3258] [cursor=pointer]:
+              - generic [ref=f37e3259]:
+                - text: "Source: GreatSchools"
+                - superscript [ref=f37e3260]: ®
+            - generic [ref=f37e3261]:
+              - generic [ref=f37e3262] [cursor=pointer]:
+                - generic [ref=f37e3263]:
+                  - generic [ref=f37e3265]:
+                    - generic [ref=f37e3266]: Ison Springs Elementary School
+                    - generic [ref=f37e3267]: Grades PK-5 • 1 miles
+                  - generic [ref=f37e3268]:
+                    - generic [ref=f37e3269]:
+                      - generic [ref=f37e3270]: "6"
+                      - generic [ref=f37e3271]: /10
+                    - generic [ref=f37e3273]:
+                      - text: GreatSchools
+                      - superscript [ref=f37e3274]: ®
+                      - text: Rating
+                - generic [ref=f37e3275]:
+                  - generic [ref=f37e3276]:
+                    - generic [ref=f37e3277]: Test score
+                    - generic [ref=f37e3278]: 5/10
+                  - generic [ref=f37e3279]:
+                    - generic [ref=f37e3280]: Student progress
+                    - generic [ref=f37e3281]: 7/10
+              - generic [ref=f37e3282] [cursor=pointer]:
+                - generic [ref=f37e3283]:
+                  - generic [ref=f37e3285]:
+                    - generic [ref=f37e3286]: Sandy Springs Charter Middle School
+                    - generic [ref=f37e3287]: Grades 6-8 • 2.2 miles
+                  - generic [ref=f37e3288]:
+                    - generic [ref=f37e3289]:
+                      - generic [ref=f37e3290]: "6"
+                      - generic [ref=f37e3291]: /10
+                    - generic [ref=f37e3293]:
+                      - text: GreatSchools
+                      - superscript [ref=f37e3294]: ®
+                      - text: Rating
+                - generic [ref=f37e3295]:
+                  - generic [ref=f37e3296]:
+                    - generic [ref=f37e3297]: Test score
+                    - generic [ref=f37e3298]: 6/10
+                  - generic [ref=f37e3299]:
+                    - generic [ref=f37e3300]: Student progress
+                    - generic [ref=f37e3301]: 6/10
+              - generic [ref=f37e3302] [cursor=pointer]:
+                - generic [ref=f37e3303]:
+                  - generic [ref=f37e3305]:
+                    - generic [ref=f37e3306]: North Springs Charter High School
+                    - generic [ref=f37e3307]: Grades 9-12 • 1.5 miles
+                  - generic [ref=f37e3308]:
+                    - generic [ref=f37e3309]:
+                      - generic [ref=f37e3310]: "7"
+                      - generic [ref=f37e3311]: /10
+                    - generic [ref=f37e3313]:
+                      - text: GreatSchools
+                      - superscript [ref=f37e3314]: ®
+                      - text: Rating
+                - generic [ref=f37e3315]:
+                  - generic [ref=f37e3316]:
+                    - generic [ref=f37e3317]: Test score
+                    - generic [ref=f37e3318]: 6/10
+                  - generic [ref=f37e3319]:
+                    - generic [ref=f37e3320]: College readiness
+                    - generic [ref=f37e3321]: 7/10
+            - button "More school details" [ref=f37e3324] [cursor=pointer]
+        - generic [ref=f37e3329]:
+          - separator [ref=f37e3330]
+          - generic [ref=f37e3334]:
+            - heading "Local legal protections" [level=4] [ref=f37e3336]
+            - generic [ref=f37e3337]:
+              - generic [ref=f37e3341]:
+                - text: Current
+                - button "legal protections" [ref=f37e3342] [cursor=pointer]
+                - text: at the county level in Fulton County
+              - button "See more" [ref=f37e3344] [cursor=pointer]
+        - group [ref=f37e3353]:
+          - generic [ref=f37e3354]:
+            - heading "Get a cash offer in 3 minutes" [level=5] [ref=f37e3355]
+            - generic [ref=f37e3356]:
+              - generic [ref=f37e3357]: Find out how much your home could sell for in as little as 3 minutes with a no-obligation cash offer.
+              - generic [ref=f37e3358]:
+                - generic [ref=f37e3359]:
+                  - generic [ref=f37e3360]: Estimated market value
+                  - heading "$1,947,500" [level=4] [ref=f37e3362]
+                - button "What is this number?" [ref=f37e3365] [cursor=pointer]
+            - button "Unlock your offer" [ref=f37e3367] [cursor=pointer]
+      - generic [ref=f37e943]:
+        - group [ref=f37e946]:
+          - generic [ref=f37e947]:
+            - heading "Get a cash offer in 3 minutes" [level=5] [ref=f37e948]
+            - generic [ref=f37e949]:
+              - generic [ref=f37e950]: Find out how much your home could sell for in as little as 3 minutes with a no-obligation cash offer.
+              - generic [ref=f37e951]:
+                - generic [ref=f37e952]: Estimated market value
+                - heading "$1,947,500" [level=4] [ref=f37e956]
+                - button "What is this number?" [ref=f37e959] [cursor=pointer]
+            - button "Start now" [ref=f37e961] [cursor=pointer]
+        - button "Claim home" [ref=f37e964] [cursor=pointer]
+    - generic [ref=f37e968]:
+      - generic [ref=f37e970]:
+        - iframe [ref=f37e974]:
+          - /baseURI: https://94baa0fce802f57c41517df4e4bbac23.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+          - iframe [ref=f51e3]:
+            - /baseURI: https://aax-events-cell02-cf.us-west.3px.axp.amazon-adsystem.com/e/is/857fd431bfdc8db7f637dfd614014caf/creative?b2aax=V1_CCASEJna5l_gR5W10JR2JN9QoDcYofnY_6g0IAYo_Q4wAThBQgwzcHhfdHhuX2JpZDJKDDNweF90eG5faW1wMQ&w=aybm-QAAAAB5wjWLTzd4PgG7w3lkgVRO8aZ7cg&bi=cfv1_aXZfZGItgf6j7nW7C2jec5m2lHQvz8kvUzaG1KvRM8xRt9-cRiryjU0bV8iBxp6IMWPrrg63JCPBptRIKEM0EJr1FZteH2RPGacbkkqBh4_koH3AkhApXGFZcquVghELdqEMW96PmCota_YpkL7p_1v9TqXHNozwCmHhQ3jFxynkxq4ePoo94SMJ1T3jaJOk8NK02hEfWg2qc0oKrj37p1UQqBVGQynTSnozTtCDu_pnumlQwoinjVQgS1PahkqBBN9uVMqi33Sdf1nayIYeJv2RYmGHcGFPfHwX-L7_VVCbVvGbZBB9DbUDrxOwJr6qHgb2qRfXBV_qAPXamuzdtrNsoOiOC4GsVDfv-wPMT5sEg29JzzVN5ShQkRn3a6k_-6QvQaR4q6NCDV1tJO4RUmmKEHxr8_9z5z-E3LqjBuovQcS9AyPMV74jNZbfCTI03bauuRRZg9O_S2I4zIMtoPQGtebYHUp61OnkCCQ260sOV5dhltsvxg_OaPUUZYjpOdhBGGHoVWDLRqaqOjrVQNByIxgo2AqPmpK7dZL71Aqk_Yv5oBPzN3xfkBWf41UkJE3ZA56rN10vAD2Todyd-1wjhBA2mbKn6HG__DeROSUNMF1JLgvd3YF_GNpIOY6AU1iLhivfxoPw2h62ZsccLFs_GWsypqwRPDg-maPZnxQN-UhTFmzeblvCTCFUOx_h8sIyE6GRbLRs8-wCkEwP56zqeajVjFF4zXJ0Vys7kURynTHR9uH6Sg
+            - generic [ref=f52e4]:
+              - generic [aria-hidden] [ref=f52e5]: "Click to navigate to product detail page Sponsored Ad. Product image. Branded image. PROHEAR 037 Bluetooth 6.0 Hearing Protection Headphones with Rechargeable 1100mAh Battery, 30dB SNR Safety Noise Reduction Ear Muffs 120H Playtime for Mowing, Workshops, Snowblowing - Black. Price: $35.99."
+              - generic [ref=f52e8]:
+                - generic [ref=f52e18]:
+                  - generic [ref=f52e19]: PROHEAR037 Bluetooth 6.0 Hearing Protection Headphones with Rechargeable 1100mAh Battery, 30dB SNR Safety Noise Reduction Ear Muffs 120H Playtime for Mowing, Workshops, Snowblowing - Black
+                  - img "4.3 out of 5 stars., 6,606 customer reviews." [ref=f52e22]:
+                    - generic [ref=f52e23]: "4.3"
+                    - generic [aria-hidden] [ref=f52e50]: 6,606
+                  - generic [ref=f52e52]:
+                    - generic [ref=f52e53]: 10% off
+                    - generic [ref=f52e56]: Limited time deal
+                  - generic [ref=f52e59]:
+                    - generic [ref=f52e60]: "Price: $35.99"
+                    - generic [ref=f52e62]: $35.99
+                  - img "Eligible for Amazon Prime." [ref=f52e64]
+                - img "Product image" [ref=f52e14]
+              - generic [ref=f52e15]:
+                - link "Click to navigate to product detail page" [ref=f52e16] [cursor=pointer]:
+                  - /url: https://www.amazon.com/dp/B08PXXHBDX?aref=qOkvi6OdTK&aaxitk=0730fe03cd0c742f6e8932837df70569&language=en_US&tag=ss-us-20&ref=dacx_dp_591235467245287640_590709849352771062
+                - link:
+                  - /url: https://www.amazon.com/adprefs/
+                  - generic [ref=f52e17] [cursor=pointer]
+        - iframe [ref=f37e978]:
+          - /baseURI: https://94baa0fce802f57c41517df4e4bbac23.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+          - generic [ref=f54e2]:
+            - iframe [ref=f54e3] [cursor=pointer]:
+              - /baseURI: https://94baa0fce802f57c41517df4e4bbac23.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+            - link [ref=f54e4] [cursor=pointer]:
+              - /url: https://rtb.adentifi.com/Clicks?crId=1000465322;sId=1000028521;lId=1000005322;cId=1000001528;adExchange=Index;action=click;adId=9614bfd8-fbe9-11f1-a50b-42010ab2016d;adThdId=d8472980b16f0c0e93ac6ef33cbbebd4;engineId=7878521967368196338;dIp=NzMuMTM3LjI0My4w;dIpv6=;adThdIdCode=WEB_MD5_V4;dealId=0;geoId=54515;inventoryId=322257;rtdmIndicator=1;timestamp=1797711608;lat=MzMuOTc;long=LTg0LjQ0;dma=NTI0;stateCode=;zip=MzAwNzE;redir=https%3A%2F%2Fwww.copart.com%2Fcontent%2Fus%2Fen%2Fhow-it-works%3Futm_source%3Dother-advertising%26utm_campaign%3Dadth%26utm_medium%3Dexternal%26utm_term%3Ddigital-ads%26utm_content%3Dcloser-look-1
+      - list [ref=f37e980]:
+        - listitem [ref=f37e981]:
+          - link "Georgia" [ref=f37e982] [cursor=pointer]:
+            - /url: "/ga/"
+        - listitem [ref=f37e983]:
+          - generic [aria-hidden] [ref=f37e984]: •
+          - link "Fulton County" [ref=f37e985] [cursor=pointer]:
+            - /url: "/fulton-county-ga/"
+        - listitem [ref=f37e986]:
+          - generic [aria-hidden] [ref=f37e987]: •
+          - link "Sandy Springs" [ref=f37e988] [cursor=pointer]:
+            - /url: "/sandy-springs-ga/"
+        - listitem [ref=f37e989]:
+          - generic [aria-hidden] [ref=f37e990]: •
+          - link "30350" [ref=f37e991] [cursor=pointer]:
+            - /url: "/sandy-springs-ga-30350/"
+        - listitem [ref=f37e992]:
+          - generic [aria-hidden] [ref=f37e993]: •
+          - link "Huntcliff" [ref=f37e994] [cursor=pointer]:
+            - /url: "/huntcliff-sandy-springs-ga/"
+        - listitem [ref=f37e995]:
+          - generic [aria-hidden] [ref=f37e996]: •
+          - strong [ref=f37e997]: 200 Cliff Overlook
+      - generic [ref=f37e998]:
+        - generic [ref=f37e999]:
+          - heading "Nearby cities" [level=2] [ref=f37e1000]
+          - list [ref=f37e1002]:
+            - listitem [ref=f37e1003]:
+              - link "Alpharetta Real estate" [ref=f37e1004] [cursor=pointer]:
+                - /url: "/alpharetta-ga/"
+            - listitem [ref=f37e1006]:
+              - link "Atlanta Real estate" [ref=f37e1007] [cursor=pointer]:
+                - /url: "/atlanta-ga/"
+            - listitem [ref=f37e1009]:
+              - link "East Point Real estate" [ref=f37e1010] [cursor=pointer]:
+                - /url: "/east-point-ga/"
+            - listitem [ref=f37e1012]:
+              - link "Fairburn Real estate" [ref=f37e1013] [cursor=pointer]:
+                - /url: "/fairburn-ga/"
+            - listitem [ref=f37e1015]:
+              - link "Johns Creek Real estate" [ref=f37e1016] [cursor=pointer]:
+                - /url: "/johns-creek-ga/"
+            - listitem [ref=f37e1018]:
+              - link "Milton Real estate" [ref=f37e1019] [cursor=pointer]:
+                - /url: "/milton-ga/"
+            - listitem [ref=f37e1021]:
+              - link "Riverdale Real estate" [ref=f37e1022] [cursor=pointer]:
+                - /url: "/riverdale-ga/"
+            - listitem [ref=f37e1024]:
+              - link "Roswell Real estate" [ref=f37e1025] [cursor=pointer]:
+                - /url: "/roswell-ga/"
+            - listitem [ref=f37e1027]:
+              - link "Sandy Springs Real estate" [ref=f37e1028] [cursor=pointer]:
+                - /url: "/sandy-springs-ga/"
+            - listitem [ref=f37e1030]:
+              - link "Union City Real estate" [ref=f37e1031] [cursor=pointer]:
+                - /url: "/union-city-ga/"
+          - button "Show more" [ref=f37e1034] [cursor=pointer]
+        - contentinfo [ref=f37e1040]:
+          - navigation [ref=f37e1042]:
+            - list [ref=f37e1043]:
+              - listitem [ref=f37e1044]:
+                - link "About" [ref=f37e1045] [cursor=pointer]:
+                  - /url: "/z/corp/about/"
+              - listitem [ref=f37e1046]:
+                - link "Zestimates" [ref=f37e1047] [cursor=pointer]:
+                  - /url: "/zestimate/"
+              - listitem [ref=f37e1048]:
+                - link "News" [ref=f37e1049] [cursor=pointer]:
+                  - /url: "/news/"
+              - listitem [ref=f37e1050]:
+                - link "Research" [ref=f37e1051] [cursor=pointer]:
+                  - /url: "/research/"
+              - listitem [ref=f37e1052]:
+                - link "Careers" [ref=f37e1053] [cursor=pointer]:
+                  - /url: "/careers/"
+              - listitem [ref=f37e1054]:
+                - link "Applicant Privacy Notice" [ref=f37e1055] [cursor=pointer]:
+                  - /url: "/careers/global-applicant-privacy-notice/"
+              - listitem [ref=f37e1056]:
+                - link "Help" [ref=f37e1057] [cursor=pointer]:
+                  - /url: https://www.zillow.help/
+              - listitem [ref=f37e1058]:
+                - link "Advertise" [ref=f37e1059] [cursor=pointer]:
+                  - /url: "/partners/advertise/"
+              - listitem [ref=f37e1060]:
+                - link "Fair Housing Guide" [ref=f37e1061] [cursor=pointer]:
+                  - /url: "/rental-manager/resources/fair-housing-guide/"
+              - listitem [ref=f37e1062]:
+                - link "Advocacy" [ref=f37e1063] [cursor=pointer]:
+                  - /url: https://advocacy.zillowgroup.com/
+              - listitem [ref=f37e1064]:
+                - link "Terms of use" [ref=f37e1065] [cursor=pointer]:
+                  - /url: "/z/corp/terms/"
+              - listitem [ref=f37e1066]:
+                - link "Privacy Notice" [ref=f37e1067] [cursor=pointer]:
+                  - /url: https://www.zillowgroup.com/zg-privacy-policy/
+              - listitem [ref=f37e1068]:
+                - link "Ad Choices" [ref=f37e1069] [cursor=pointer]:
+                  - /url: https://www.zillowgroup.com/zg-privacy-policy/#third-party
+              - listitem [ref=f37e1070]:
+                - link "Cookie Preference" [ref=f37e1071] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f37e1072]:
+                - link "Learn" [ref=f37e1073] [cursor=pointer]:
+                  - /url: "/learn/"
+              - listitem [ref=f37e1074]:
+                - link "AI" [ref=f37e1075] [cursor=pointer]:
+                  - /url: "/tech/"
+              - listitem [ref=f37e1076]:
+                - link "Mobile Apps" [ref=f37e1077] [cursor=pointer]:
+                  - /url: "/buy/app-download/"
+            - list [ref=f37e1078]:
+              - listitem [ref=f37e1079]:
+                - link "Trulia" [ref=f37e1080] [cursor=pointer]:
+                  - /url: https://www.trulia.com/
+              - listitem [ref=f37e1081]:
+                - link "StreetEasy" [ref=f37e1082] [cursor=pointer]:
+                  - /url: https://streeteasy.com/
+              - listitem [ref=f37e1083]:
+                - link "HotPads" [ref=f37e1084] [cursor=pointer]:
+                  - /url: https://hotpads.com/
+              - listitem [ref=f37e1085]:
+                - link "Out East" [ref=f37e1086] [cursor=pointer]:
+                  - /url: https://outeast.com/
+            - link "Do not sell or share my personal information" [ref=f37e1088] [cursor=pointer]:
+              - /url: https://privacy.zillowgroup.com/cookie
+              - text: Do Not Sell or Share My Personal Information
+              - generic [aria-hidden] [ref=f37e1089]: →
+          - generic [ref=f37e1090]:
+            - paragraph [ref=f37e1092]:
+              - text: Zillow Group is committed to ensuring digital accessibility for individuals with disabilities. We are continuously working to improve the accessibility of our web experience for everyone, and we welcome feedback and accommodation requests. If you wish to report an issue or seek an accommodation, please
+              - link "let us know" [ref=f37e1093] [cursor=pointer]:
+                - /url: https://www.zillow.help/contact-us
+              - text: .
+            - paragraph [ref=f37e1095]:
+              - link "Affiliated Business Arrangement Disclosure" [ref=f37e1096] [cursor=pointer]:
+                - /url: "/affiliated-business-arrangement-disclosure/"
+              - text: Zillow, Inc. holds real estate brokerage
+              - link "licenses" [ref=f37e1097] [cursor=pointer]:
+                - /url: "/c/info/real-estate-licenses/"
+              - text: in multiple states. Zillow (Canada), Inc. holds real estate brokerage
+              - link "licenses" [ref=f37e1098] [cursor=pointer]:
+                - /url: "/c/info/real-estate-licenses/"
+              - text: "in multiple provinces.All mortgage lending products and information provided by Zillow Home Loans, LLC, NMLS #10287."
+              - link "NMLS Consumer Access" [ref=f37e1099] [cursor=pointer]:
+                - /url: https://www.nmlsconsumeraccess.org/
+              - text: Licensed Mortgage Banker, N.Y.S. Department of Financial Services2600 Michelson Drive, Suite 1201, Irvine, CA 92612 | Equal Housing Lender |
+              - link "Licensing Information" [ref=f37e1100] [cursor=pointer]:
+                - /url: "/homeloans/licensing/"
+              - link "§ 442-H New York Standard Operating Procedures" [ref=f37e1101] [cursor=pointer]:
+                - /url: https://www.zillowstatic.com/s3/pfs/static/SOP_NYS_10-4-23.pdf
+              - link "§ New York Fair Housing Notice" [ref=f37e1102] [cursor=pointer]:
+                - /url: https://www.zillowstatic.com/s3/pfs/static/fairhousingnotice_10-4-23.pdf
+              - text: "TREC:"
+              - link "Information about brokerage services" [ref=f37e1103] [cursor=pointer]:
+                - /url: https://delivery.digitallibrary.zillowgroup.com/public/TRECNO.IABS1-1INFORMATIONABOUTBROKERAGESERVICES_pdf_Original.pdf
+              - text: ","
+              - link "Consumer protection notice" [ref=f37e1104] [cursor=pointer]:
+                - /url: https://www.trec.texas.gov/forms/consumer-protection-notice
+              - text: "California DRE #1522444"
+              - link "Contact Zillow, Inc. Brokerage" [ref=f37e1105] [cursor=pointer]:
+                - /url: "/c/info/contact-us/"
+            - paragraph [ref=f37e1107]: For listings in Canada, the trademarks REALTOR®, REALTORS®, and the REALTOR® logo are controlled by The Canadian Real Estate Association (CREA) and identify real estate professionals who are members of CREA. The trademarks MLS®, Multiple Listing Service® and the associated logos are owned by CREA and identify the quality of services provided by real estate professionals who are members of CREA. Used under license.
+            - list [ref=f37e1108]:
+              - listitem [ref=f37e1109]:
+                - link "Download on the App Store" [ref=f37e1110] [cursor=pointer]:
+                  - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_ios-download
+                  - img "App store logo" [ref=f37e1111]
+              - listitem [ref=f37e1112]:
+                - link "Get it on Google play" [ref=f37e1113] [cursor=pointer]:
+                  - /url: /buy/app-download/?itc=zw_zw_zw_zillow-footer_btn_android-download
+                  - img "Google play logo" [ref=f37e1114]
+            - list [ref=f37e1115]:
+              - listitem [ref=f37e1116]:
+                - link "Zillow.com homepage" [ref=f37e1117] [cursor=pointer]:
+                  - /url: /
+                  - img "Zillow logo" [ref=f37e1118]
+              - listitem [ref=f37e1119]:
+                - generic [ref=f37e1120]:
+                  - text: "Follow us:"
+                  - link "Visit us on Facebook" [ref=f37e1121] [cursor=pointer]:
+                    - /url: http://www.facebook.com/Zillow
+                    - generic [ref=f37e1125]: Visit us on facebook
+                  - link "Visit us on Instagram" [ref=f37e1126] [cursor=pointer]:
+                    - /url: https://www.instagram.com/zillow
+                    - generic [ref=f37e1133]: Visit us on instagram
+                  - link "Visit us on TikTok" [ref=f37e1134] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@zillow
+                    - generic [ref=f37e1138]: Visit us on tiktok
+              - listitem [ref=f37e1139]:
+                - generic [ref=f37e1140]: © 2006 to 2026 Zillow
+                - generic [aria-hidden] [ref=f37e1141]: © 2006-2026 Zillow
+                - link "Equal Housing Opportunity" [ref=f37e1143] [cursor=pointer]:
+                  - /url: https://www.hud.gov/program_offices/fair_housing_equal_opp
+          - img "Footer art" [ref=f37e1151]

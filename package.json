@@ -1,0 +1,19 @@
+{
+  "name": "orbit-property-agent",
+  "private": true,
+  "type": "module",
+  "description": "agent project: orbit-property-agent",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "agent-sdk dev",
+    "serve": "agent-sdk serve --dir . --mode single --host 127.0.0.1 --port 3700"
+  },
+  "dependencies": {
+    "@grok/agent-sdk": "^0.8.4",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "6.0.3"
+  }
+}

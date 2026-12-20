@@ -1,0 +1,22 @@
+- generic [ref=f79e1563]:
+  - heading "Public record" [level=2] [ref=f79e1568]
+  - generic [ref=f79e1571]:
+    - tablist [ref=f79e1573]:
+      - tab "Public record" [ref=f79e1574] [cursor=pointer]
+      - tab "Zoning" [active] [ref=f79e1576] [cursor=pointer]
+    - tabpanel [ref=f79e2965]:
+      - generic [ref=f79e2966]:
+        - paragraph [ref=f79e2968]: RD-27
+        - generic [ref=f79e2969]:
+          - paragraph [ref=f79e2970]: Residential Detached District 27
+          - text: The Residential Detached districts are intended for detached single unit residences on typical suburban lot sizes. The districts also allow for limited civic, open space and park uses.
+        - generic [ref=f79e2971]:
+          - generic [ref=f79e2972]: Permitted uses
+          - paragraph [ref=f79e2973]: "Include but are not limited to:"
+          - list [ref=f79e2974]:
+            - listitem [ref=f79e2975]: Garden center
+            - listitem [ref=f79e2976]: Housing-Single unit
+            - listitem [ref=f79e2977]: Infrastructure
+            - listitem [ref=f79e2978]: Educational/school
+            - listitem [ref=f79e2979]: Communications tower
+        - button "Learn more on municipality website" [ref=f79e2980] [cursor=pointer]
